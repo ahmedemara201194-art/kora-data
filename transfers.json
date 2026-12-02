@@ -1,171 +1,7 @@
 {
- "updated": "2026-11-23T12:15:00+02:00",
- "updatedLabel": "الاتنين 12:15 م",
+ "updated": "2026-12-02T20:15:00+02:00",
+ "updatedLabel": "الأربع 8:15 م",
  "items": [
-  {
-   "id": "pochettino-new-mun",
-   "player": "ماوريسيو بوكيتينو",
-   "position": "مدرب",
-   "age": 54,
-   "from": "منتخب أمريكا",
-   "fromColor": "#0A3161",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "حوالي 7.5 مليون إسترليني (الشرط الجزائي مع الاتحاد الأمريكي)",
-   "status": "official",
-   "summary": "مانشستر يونايتد أعلن رسمياً يوم الجمعة تعيين بوكيتينو مدرب للفريق الأول خلفاً لكاريك، بعقد سنتين ونص. يونايتد فعّل الشرط الجزائي في عقده مع الاتحاد الأمريكي (حوالي 10 مليون دولار). هيستلم التدريب في كارينجتون الأربع الجاي، وأول ماتش له قدام ليفربول في أنفيلد يوم 22 نوفمبر. كيرندولو هيمسك منتخب أمريكا مؤقتاً.",
-   "timeline": [
-    {
-     "date": "10 نوفمبر",
-     "text": "بوكيتينو في مقدمة المرشحين لخلافة كاريك"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "أورنستين: يونايتد بيقفل الاتفاق وبيظبط الشروط الشخصية"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "سكاي سبورتس: اتفاق شفهي مبدئي بين يونايتد وبوكيتينو"
-    },
-    {
-     "date": "12 نوفمبر",
-     "text": "رومانو: الاتفاق الشفهي خلص والإعلان متوقع خلال أيام، وسكاي: الكلام مع الاتحاد الأمريكي هيتسرّع"
-    },
-    {
-     "date": "12 نوفمبر",
-     "text": "سكاي: اتفاق مبدئي كامل، والكلام مع الاتحاد الأمريكي في مرحلة الورق، والبداية متوقعة الخميس الجاي"
-    },
-    {
-     "date": "13 نوفمبر",
-     "text": "سكاي: عقد لحد 2029 والإعلان الرسمي متوقع النهارده، وأول ماتش قدام ليفربول 22 نوفمبر"
-    },
-    {
-     "date": "13 نوفمبر",
-     "text": "رسمي: يونايتد أعلن تعيين بوكيتينو بعقد سنتين ونص"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50469660/man-united-mauricio-pochettino-manager-michael-carrick"
-    },
-    {
-     "name": "Manchester United (البيان الرسمي عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/articles/manchester-united-confirm-mauricio-pochettino-121500717.html"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13611745/mauricio-pochettino-manchester-united-agree-two-and-a-half-year-deal-with-usa-manager-to-replace-michael-carrick"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50452966/mauricio-pochettino-man-united-deal-sources"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13611501/gary-neville-man-utds-treatment-of-michael-carrick-disgusting-as-mauricio-pochettino-prepares-to-take-over-at-old-trafford"
-    },
-    {
-     "name": "David Ornstein (عبر Football365)",
-     "url": "https://www.football365.com/news/ornstein-reveals-man-utd-now-finalising-deal-chosen-carrick-replacement-ultimate-decision"
-    },
-    {
-     "name": "The Telegraph (عبر HITC / Yahoo Sports)",
-     "url": "https://sports.yahoo.com/articles/much-manchester-united-pay-usmnt-094338690.html"
-    },
-    {
-     "name": "Sky Sports (via Yahoo/AFP)",
-     "url": "https://sports.yahoo.com/articles/man-utd-reach-verbal-agreement-173951371.html"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13610949/mauricio-pochettino-man-utd-strike-agreement-with-michael-carricks-potential-successor"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers / LiveScore)",
-     "url": "https://www.livescore.com/en/news/football/premier-league/man-utd-make-pochettino-decision-as-romano-reveals-carricks-fate-footballtransfers/"
-    }
-   ],
-   "updatedLabel": "13 نوفمبر"
-  },
-  {
-   "id": "carrick-exit-mun",
-   "player": "مايكل كاريك",
-   "position": "مدرب",
-   "age": 45,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "إقالة متوقعة (بوكيتينو البديل المختار)",
-   "toColor": "#6B7280",
-   "fee": "",
-   "status": "official",
-   "summary": "مانشستر يونايتد أعلن رسمياً الصبح يوم الخميس إقالة مايكل كاريك، وقال في بيانه إن التغيير بقى ضروري. القرار اتصدّق عليه من راتكليف في اجتماع موناكو بناءً على توصية برادة وويلكوكس، بعد أسوأ بداية للفريق في البريميرليج. النادي ما سمّاش مدرب مؤقت لحد دلوقتي، وبوكيتينو هو المرشح الأول لخلافته.",
-   "timeline": [
-    {
-     "date": "9 نوفمبر",
-     "text": "The Athletic: كاريك متوقع يتقال بعد نقاشات طويلة في الإدارة"
-    },
-    {
-     "date": "10 نوفمبر",
-     "text": "اجتماع الإدارة مع الملاك، وبوكيتينو في مقدمة المرشحين"
-    },
-    {
-     "date": "10 نوفمبر",
-     "text": "ESPN: اجتماع مع راتكليف في موناكو، والقرار متوقع الأربع، وكونتي انضم للمرشحين"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "أورنستين: يونايتد بيقفل الاتفاق مع بوكيتينو، والإقالة مستنية قرار الاجتماع"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "اجتماع موناكو اتعمل ولسه مفيش بيان رسمي، وسكاي: اتفاق شفهي مع بوكيتينو"
-    },
-    {
-     "date": "12 نوفمبر",
-     "text": "رومانو: الإقالة شبه أكيدة، وسكاي: متوقع يمشي قبل آخر الأسبوع"
-    },
-    {
-     "date": "12 نوفمبر",
-     "text": "رسمي: يونايتد أعلن إقالة كاريك في بيان الخميس الصبح"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13606106/man-utd-sack-michael-carrick-with-mauricio-pochettino-set-to-be-appointed-after-worst-start-to-premier-league-season"
-    },
-    {
-     "name": "David Ornstein (عبر Football365)",
-     "url": "https://www.football365.com/news/ornstein-reveals-man-utd-now-finalising-deal-chosen-carrick-replacement-ultimate-decision"
-    },
-    {
-     "name": "The Athletic (عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/articles/michael-carrick-expected-pochettino-named-234037973.html"
-    },
-    {
-     "name": "The Athletic / talkSPORT (عبر Sports Illustrated)",
-     "url": "https://www.si.com/soccer/man-utd-fire-michael-carrick-relegation-zone-humiliation-report"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50441594/man-united-michael-carrick-sir-jim-ratcliffe-future-talks"
-    },
-    {
-     "name": "beIN Sports (عن EFE)",
-     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/michael-carrick-could-be-sacked-by-manchester-united-as-ratcliffe-set-to-decide-his-future-on-wednesday-2026-11-10"
-    },
-    {
-     "name": "Sky Sports (via Yahoo/AFP)",
-     "url": "https://sports.yahoo.com/articles/man-utd-reach-verbal-agreement-173951371.html"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13610949/mauricio-pochettino-man-utd-strike-agreement-with-michael-carricks-potential-successor"
-    }
-   ],
-   "updatedLabel": "12 نوفمبر"
-  },
   {
    "id": "gabriel-new-rma",
    "player": "جي جي جابرييل",
@@ -177,7 +13,7 @@
    "toColor": "#FEBE10",
    "fee": "",
    "status": "advanced",
-   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد رسمياً، ورومانو بيقول الاتفاق الشفهي مع ريال مدريد جاهز والـ\"here we go\" جاية. الصحافة الإسبانية بتتكلم عن عقد 3 سنين، وهيلعب مع فريق الشباب لحد ما الكاستيا يقدر يسجّله في يناير. ريال مدريد لسه معلنش رسمياً. Sport قدّرت التكلفة الكاملة بحوالي 10 مليون يورو، وتقارير تانية بتقول التعويض ليونايتد أقل بكتير.",
+   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد رسمياً، ورومانو بيقول الاتفاق الشفهي مع ريال مدريد جاهز والـ\"here we go\" جاية. الصحافة الإسبانية بتتكلم عن عقد 3 سنين، وهيلعب مع فريق الشباب لحد ما الكاستيا يقدر يسجّله في يناير. ريال مدريد لسه معلنش رسمياً. Sport قدّرت التكلفة الكاملة بحوالي 10 مليون يورو، وتقارير تانية بتقول التعويض ليونايتد أقل بكتير. وآخر الأخبار إن مدريد بدأ كلام رسمي مع يونايتد عشان يخلّص الورق قريب.",
    "timeline": [
     {
      "date": "سبتمبر",
@@ -198,6 +34,10 @@
     {
      "date": "19 نوفمبر",
      "text": "تقارير إسبانية: عقد 3 سنين ويبدأ مع الشباب لحد يناير، والإعلان الرسمي لسه"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "تقارير: مدريد فتح مفاوضات رسمية مع يونايتد وعايز يقفل الصفقة الأسبوع ده"
     }
    ],
    "sources": [
@@ -216,9 +56,13 @@
     {
      "name": "Mundo Deportivo / Sport (عبر GOAL)",
      "url": "https://www.goal.com/en/news/jj-gabriel-makes-a-new-move-before-finalising-his-real-madrid-signing/blt0c2a77ff123221a9"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-chelsea-man-utd-transfer-news-vinicius-jr-nico-paz-igor-matanovic-antonio-nusa-jason-wilcox-footballtransfers-recap"
     }
    ],
-   "updatedLabel": "22 نوفمبر"
+   "updatedLabel": "2 ديسمبر"
   },
   {
    "id": "rice-renewal-ars",
@@ -523,20 +367,32 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "سكاي سبورتس بتقول إن أرسنال بيدوّر على جناح/مهاجم شمال في يناير، وبيتابع نوسا جناح لايبزيج وكمان كيفن شاده بتاع برينتفورد. أرسنال على ما يبدو صرف نظر عن خوليان ألفاريز. لحد دلوقتي ده اهتمام بس، من غير مفاوضات أو رقم.",
+   "summary": "أرسنال بيدوّر على جناح شمال، ونوسا على رأس القايمة جنب كيفن شاده. تقارير بتقول إن اللاعب نفسه موافق على النقلة، بس Bulinews بيقول إن لايبزيج مش ناوي يبيعه في يناير وعايزه يكمّل لحد الصيف على الأقل، وممكن يطلب أكتر من 80 مليون يورو. عقده لحد 2029. يعني لو حصلت، الأقرب في الصيف.",
    "timeline": [
     {
      "date": "18 نوفمبر",
      "text": "سكاي: أرسنال بيتابع نوسا وشاده لمركز الجناح الشمال"
+    },
+    {
+     "date": "أواخر نوفمبر",
+     "text": "Bulinews: لايبزيج رافض البيع في الشتا، والسعر ممكن يعدّي 80 مليون"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
     }
    ],
    "sources": [
     {
      "name": "Sky Sports",
      "url": "https://www.skysports.com/football/news/13613290"
+    },
+    {
+     "name": "Bulinews",
+     "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
     }
    ],
-   "updatedLabel": "22 نوفمبر"
+   "updatedLabel": "2 ديسمبر"
   },
   {
    "id": "bassey-new-mun",
@@ -635,7 +491,7 @@
    "toColor": "#DA291C",
    "fee": "",
    "status": "rumour",
-   "summary": "تقارير بتقول إن بوكيتينو عايز نيكو باز يبقى أول صفقة كبيرة ليه في يونايتد. فابريزيو رومانو قال إن فيه حوالي 20 نادي كبير في أوروبا معجبين باللاعب، بس ريال مدريد هو اللي متحكم في مستقبله. مدريد عنده بند إعادة شراء بـ80 مليون يورو يتفعّل من 1 لـ15 يوليو 2027. مفيش عرض رسمي ولا مفاوضات مؤكدة لحد دلوقتي. والنهارده عمود شائعات BBC قال إن أرسنال كمان بيراقب اللاعب، يعني المنافسة عليه بتزيد.",
+   "summary": "talkSPORT بيقول إن يونايتد سأل كومو رسمياً عن إمكانية التعاقد مع باز، وبوكيتينو عايزه. تشيلسي وأرسنال كمان بيراقبوه. بس ريال مدريد هو المتحكم: عنده بند إعادة شراء بـ80 مليون يورو يتفعّل من 1 لـ15 يوليو 2027. لسه مفيش عرض رسمي.",
    "timeline": [
     {
      "date": "14 نوفمبر",
@@ -644,6 +500,10 @@
     {
      "date": "16 نوفمبر",
      "text": "BBC Gossip: أرسنال دخل على الخط وبيراقب باز"
+    },
+    {
+     "date": "30 نوفمبر",
+     "text": "talkSPORT: يونايتد سأل كومو عن إمكانية ضمه، وتشيلسي ومدريد مهتمين"
     }
    ],
    "sources": [
@@ -658,9 +518,13 @@
     {
      "name": "BBC Sport Gossip",
      "url": "https://sports.yahoo.com/articles/gossip-arsenal-monitor-ex-real-073442228.html"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
     }
    ],
-   "updatedLabel": "16 نوفمبر"
+   "updatedLabel": "2 ديسمبر"
   },
   {
    "id": "scott-new-che",
@@ -795,7 +659,7 @@
    "toColor": "#DC052D",
    "fee": "",
    "status": "rumour",
-   "summary": "Bild بيقول إن بايرن لسه مهتم بنجوموها وكان مستعد يدفع 70 مليون يورو في الصيف. بس فابريزيو رومانو بيقول إن ليفربول مش هيبيع ومعملش أي تفاوض على سعر، وبيشتغل على تجديد عقد اللاعب بسرعة. يعني الصفقة بعيدة لحد دلوقتي.",
+   "summary": "بايرن رجع يتحرك تاني لضم نجوموها حسب ESPN، وكان مستعد يدفع 70 مليون يورو في الصيف حسب Bild. ليفربول قال قبل كده إنه مش بايع وعايز يجدد عقده بسرعة، بس فيه تقارير عن قلق في النادي إن مفاوضات التجديد مش ماشية زي ما هو عايز.",
    "timeline": [
     {
      "date": "11 نوفمبر",
@@ -804,6 +668,10 @@
     {
      "date": "12 نوفمبر",
      "text": "رومانو: ليفربول مش بايع وبيشتغل على تجديد عقده بسرعة"
+    },
+    {
+     "date": "2 ديسمبر",
+     "text": "ESPN: بايرن بيتحرك لضمه، وقلق في ليفربول من تعثر مفاوضات التجديد"
     }
    ],
    "sources": [
@@ -814,9 +682,13 @@
     {
      "name": "Fabrizio Romano (عبر FootballTransfers)",
      "url": "https://www.livescore.com/en/news/football/premier-league/fabrizio-romano-transfer-news-madrid-signing-confirmed-spurs-paz-bid-ngumoha-panic-footballtransfers/"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espnradio941.com/2026/12/02/transfer-rumors-news-bayern-move-for-liverpools-ngumoha/"
     }
    ],
-   "updatedLabel": "12 نوفمبر"
+   "updatedLabel": "2 ديسمبر"
   },
   {
    "id": "evanilson-new-ars",
@@ -941,6 +813,92 @@
     }
    ],
    "updatedLabel": "16 نوفمبر"
+  },
+  {
+   "id": "richarlison-new-mun",
+   "player": "ريتشارليسون",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "توتنهام",
+   "fromColor": "#132257",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "talkSPORT بيقول إن يونايتد بيفكر يضم ريتشارليسون في يناير كحل سريع للهجوم. اللاعب ملعبش مع توتنهام في الفريق الأول من أغسطس. يونايتد لسه ماخدش قرار يقدّم اهتمام رسمي.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    }
+   ],
+   "updatedLabel": "2 ديسمبر"
+  },
+  {
+   "id": "vandijk-exit-liv",
+   "player": "فيرجيل فان دايك",
+   "position": "مدافع",
+   "age": 35,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "ميلان",
+   "toColor": "#FB090B",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تقارير بتقول إن ميلان حط فان دايك في قايمة المرشحين لتدعيم الدفاع، وطرابزون سبور كمان. وفيه كلام إن اسمه اتعرض على برشلونة. مفيش مفاوضات مؤكدة، والكلام لسه في إطار الشائعات.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "إكرم كونور: ميلان وطرابزون سبور حاطين فان دايك في القايمة"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "ESPN: ميلان بيفكر في ضربة لفان دايك"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espnwilmington.com/2026/12/01/transfer-rumors-news-ac-milan-eye-swoop-for-van-dijk-fernandes/"
+    }
+   ],
+   "updatedLabel": "2 ديسمبر"
+  },
+  {
+   "id": "garnacho-exit-che",
+   "player": "أليخاندرو جارناتشو",
+   "position": "جناح",
+   "age": 22,
+   "from": "تشيلسي",
+   "fromColor": "#034694",
+   "to": "خيتافي",
+   "toColor": "#005999",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جارناتشو معار لأستون فيلا من تشيلسي، وTEAMtalk بيقول إن تشيلسي عايز يلاقيله نادي جديد ومستعد ينهي الإعارة بدري. خيتافي بيستكشف الصفقة، وفيه أندية في فرنسا وإيطاليا والسعودية بتتابع.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "TEAMtalk: تشيلسي عايز ينهي إعارة فيلا، وخيتافي مهتم"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    }
+   ],
+   "updatedLabel": "2 ديسمبر"
   }
  ]
 }
