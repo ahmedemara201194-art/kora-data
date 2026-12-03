@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-03",
+ "label": "الخميس 3 ديسمبر",
+ "short": "الخميس 3",
+ "pressers": [],
+ "news": [
+  {
+   "id": "newcastle-man-utd",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "نيوكاسل يكسب اليونايتد واللعنة مستمرة",
+   "summary": "هارفي بارنز جاب جولين ونيوكاسل كسب 2-1، ولوك شو قلّل في الآخر. اليونايتد بقاله 11 ماتش في الدوري من غير فوز وبقى قبل الأخير.",
+   "source": "ESPN",
+   "time": "1:38 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50614643/premier-league-live-updates-newcastle-united-manchester-united"
+  },
+  {
+   "id": "pochettino-january",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو عايز صفقات في يناير",
+   "summary": "بعد أسوأ بداية لليونايتد من 105 سنة، بوكيتينو قال إنه هيطلب من الإدارة تكون حاسمة في سوق يناير وتجيب لعيبة جاهزة للبريميرليج.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle"
+  },
+  {
+   "id": "barca-atletico",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "برشلونة يكسب أتلتيكو ويامال يطمّن",
+   "summary": "برشلونة كسب 2-1 بجول رافينيا من بلنتي ويامال، وجوناثان ديفيد قلّل. يامال خرج بإجهاد عضلي وفليك قال إنه تغيير احتياطي.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50668020/lamine-yamal-injured-scoring-barcelona-atletico-madrid"
+  },
+  {
+   "id": "sociedad-real-madrid",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد يكتسح سوسيداد برباعية",
+   "summary": "كامافينجا وروديجر وجولر وفينيسيوس جابوا الأهداف في الشوط التاني، ومورينيو وصف الفوز بالرائع رغم غياب بيلينجهام الموقوف.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50666437/mourinho-real-madrid-win-bellingham"
+  },
+  {
+   "id": "brentford-arsenal",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "برينتفورد يخطف تعادل من أرسنال",
+   "summary": "إيزي قدّم أرسنال في الدقيقة 29، لكن دانجو واتارا عادل في الدقيقة 88. أرتيتا قال إنه متضايق جداً من لعيبته.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50668399/mikel-arteta-arsenal-brentford-premier-league"
+  },
+  {
+   "id": "liverpool-sunderland",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "باركولا يكسّب ليفربول في الدقيقة 95",
+   "summary": "فيرتس سجل بدري وإيزيدور عادل لسندرلاند، وباركولا خطف جول الفوز 2-1 في الوقت بدل الضايع على أنفيلد.",
+   "source": "ESPN",
+   "time": "1:38 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+  },
+  {
+   "id": "chelsea-palace",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي يقلب الماتش على بالاس في الآخر",
+   "summary": "ماتيتا قدّم بالاس، وفي الوقت بدل الضايع كولويل وإستيفاو سجلوا في دقيقتين وتشيلسي كسب 2-1.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879222"
+  },
+  {
+   "id": "city-leeds",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يعدّي ليدز بهدفين",
+   "summary": "إنزو فيرنانديز وهالاند سجلوا ومانشستر سيتي كسب ليدز 2-0 في الاتحاد وفضل في المركز التاني.",
+   "source": "ESPN",
+   "time": "1:38 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+  },
+  {
+   "id": "villa-everton-madjo",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "ابن 17 سنة يكسّب أستون فيلا",
+   "summary": "إيفرتون اتقدم قبل الاستراحة، وجواو جوميز عادل، والصغير براين ماجو جاب جول الفوز 2-1 لفيلا.",
+   "source": "ESPN",
+   "time": "1:38 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+  },
+  {
+   "id": "ngumoha-bayern",
+   "comp": "سوق الانتقالات",
+   "color": "#C8102E",
+   "title": "شائعة: بايرن عينه على نجوما",
+   "summary": "حسب تقرير شائعات ESPN، بايرن ميونخ بيتحرك ناحية ريو نجوما جناح ليفربول الشاب، واليونايتد مهتم بمدافع لاتسيو بروفستجارد.",
+   "source": "ESPN",
+   "time": "11:30 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha"
+  },
+  {
+   "id": "tevez-farewell",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "تيفيز عايز رونالدو جنب ميسي في اعتزاله",
+   "summary": "كارلوس تيفيز بيتمنى كريستيانو رونالدو يلعب في ماتش اعتزاله في بوينس آيرس آخر الشهر، رغم ارتباطه بماتش مع النصر.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50664703/carlos-tevez-cristiano-ronaldo-lionel-messi"
+  },
+  {
+   "id": "usa-jamaica-women",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "جامايكا تكسب أمريكا لأول مرة في التاريخ",
+   "summary": "سيدات جامايكا كسبوا أمريكا 1-0 وطلعوا نهائي بطولة كونكاكاف للسيدات، في أول خسارة تاريخية للأمريكان قدامهم.",
+   "source": "ESPN",
+   "time": "1:42 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50660043/usa-women-historic-first-loss-jamaica-concacaf-w-championship"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "ليفربول",
+   "away": "سندرلاند",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "مانشستر سيتي",
+   "away": "ليدز يونايتد",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "تشيلسي",
+   "away": "كريستال بالاس",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "برينتفورد",
+   "away": "أرسنال",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "نيوكاسل",
+   "away": "مانشستر يونايتد",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "أستون فيلا",
+   "away": "إيفرتون",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "بورنموث",
+   "away": "برايتون",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني",
+   "home": "برشلونة",
+   "away": "أتلتيكو مدريد",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني",
+   "home": "ريال سوسيداد",
+   "away": "ريال مدريد",
+   "hs": 0,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 13",
+   "home": "توتنهام",
+   "away": "فولهام",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي (قبل جولة الأربعاء)",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 29
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 23
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 22
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 22
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني (قبل جولة الأربعاء)",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 36
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 33
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 31
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 27
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "ماتش الليلة · الدوري الإنجليزي",
+  "time": "10:00 م",
+  "home": "توتنهام",
+  "homeCode": "TOT",
+  "homeColor": "#132257",
+  "homeNote": "على أرضه · ختام الجولة 13",
+  "away": "فولهام",
+  "awayCode": "FUL",
+  "awayColor": "#000000",
+  "awayNote": "ضيف · ختام الجولة 13"
+ },
+ "updatedLabel": "الخميس 9:20 ص"
+}
