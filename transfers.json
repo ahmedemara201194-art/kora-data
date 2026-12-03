@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T20:15:00+02:00",
- "updatedLabel": "الأربع 8:15 م",
+ "updated": "2026-12-03T12:15:00+02:00",
+ "updatedLabel": "الخميس 12:15 م",
  "items": [
   {
    "id": "gabriel-new-rma",
@@ -255,46 +255,56 @@
    "updatedLabel": "20 نوفمبر"
   },
   {
-   "id": "guler-renewal-rma",
-   "player": "أردا جولر",
-   "position": "وسط هجومي",
-   "age": 21,
+   "id": "bellingham-renewal-rma",
+   "player": "جود بيلينجهام",
+   "position": "وسط",
+   "age": 23,
    "from": "ريال مدريد",
    "fromColor": "#FEBE10",
    "to": "ريال مدريد (تجديد)",
    "toColor": "#00529F",
    "fee": "",
    "status": "advanced",
-   "summary": "حسب فابريزيو رومانو، جولر مضى فعلاً على عقد جديد مع ريال مدريد لحد يونيو 2032، والاتفاق كان اتقفل من سبتمبر. الورق اتمضى وفاضل بس الإعلان الرسمي من النادي. جولر أساسي مع مورينيو الموسم ده.",
+   "summary": "حسب فابريزيو رومانو، بيلينجهام اتفق على عقد جديد مع ريال مدريد والموضوع محسوم ومفيش أي شك فيه. فاضل بس الإعلان الرسمي من النادي. رومانو قال كمان إن فالفيردي وإبراهيم دياز مستنيين إعلان تجديداتهم هما كمان. مدة العقد الجديد والتفاصيل المالية مش معروفة.",
    "timeline": [
     {
-     "date": "سبتمبر",
-     "text": "اتفاق مبدئي على التجديد"
-    },
-    {
-     "date": "23 أكتوبر",
-     "text": "رومانو: جولر مضى العقد لحد 2032"
-    },
-    {
-     "date": "8 نوفمبر",
-     "text": "لسه مستنيين الإعلان الرسمي من ريال مدريد"
-    },
-    {
-     "date": "10 نوفمبر",
-     "text": "رومانو أكّد تاني: العقد اتمضى وفاضل البيان الرسمي بس"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "رومانو: الورق خلص والإعلان الرسمي لسه مستني"
+     "date": "24 نوفمبر",
+     "text": "رومانو: تجديد بيلينجهام اتفق عليه وفاضل الإعلان"
     }
    ],
    "sources": [
     {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2113316213732651157"
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
     }
    ],
-   "updatedLabel": "11 نوفمبر"
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "ndiaye-new-liv",
+   "player": "سيدي نداي",
+   "position": "جناح",
+   "age": 16,
+   "from": "السنغال (أكاديمية)",
+   "fromColor": "#00853F",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "advanced",
+   "summary": "رومانو بيقول إن ليفربول قفل الاتفاق مع الجناح السنغالي الصغير ووكلائه وناديه، والورق متجهز والصفقة هتتعلن رسمي. اللاعب مش هينضم دلوقتي، هيوصل ليفربول سنة 2028 لما يكمّل 18 سنة. المبلغ مش معروف.",
+   "timeline": [
+    {
+     "date": "26 نوفمبر",
+     "text": "رومانو: الاتفاق اتقفل والورق جاهز، والانضمام في 2028"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-liverpool-signing-done-man-utd-striker-blow-barca-targets"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "balde-exit-bar",
@@ -321,40 +331,6 @@
     }
    ],
    "updatedLabel": "20 نوفمبر"
-  },
-  {
-   "id": "courtois-renewal-rma",
-   "player": "تيبو كورتوا",
-   "position": "حارس مرمى",
-   "age": 34,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#00529F",
-   "fee": "",
-   "status": "talks",
-   "summary": "فابريزيو رومانو بيقول إن كورتوا جاهز يمضي تجديد مع ريال مدريد لحد 2028. ده استثناء من سياسة النادي في تجديد اللاعبين اللي فوق الـ30 بسنة واحدة بس. الاتفاق لسه ما اتمضاش ومفيش إعلان رسمي.",
-   "timeline": [
-    {
-     "date": "سبتمبر",
-     "text": "تقارير إن مدريد بيجهز تجديد لحد 2028"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "رومانو: كورتوا جاهز يمضي لحد 2028"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-madrid-signing-confirmed-spurs-paz-bid-ngumoha-panic"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/real-madrid-prepares-thibaut-courtois-contract-extension-through-2028-2026-09-13"
-    }
-   ],
-   "updatedLabel": "11 نوفمبر"
   },
   {
    "id": "nusa-new-ars",
@@ -561,52 +537,6 @@
    "updatedLabel": "22 نوفمبر"
   },
   {
-   "id": "zubimendi-new-atm",
-   "player": "مارتن زوبيميندي",
-   "position": "وسط دفاعي",
-   "age": 27,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أتلتيكو مدريد",
-   "toColor": "#CB3524",
-   "fee": "",
-   "status": "rumour",
-   "summary": "AS وSport قالوا إن أتلتيكو حاطط زوبيميندي في حساباته ليناير أو الصيف، بعد ما كان حاول يجيبه من ريال سوسيداد وأرسنال سبقه. بس اللاعب نفسه قال لماركا إنه مبسوط في أرسنال ومحدش كلمه، ووصف الانتقال لأتلتيكو بإنه بعيد. مفيش عرض رسمي ولا مبلغ متداول من مصدر موثوق.",
-   "timeline": [
-    {
-     "date": "10 نوفمبر",
-     "text": "AS وSport: أتلتيكو بيفكر في زوبيميندي لشهر يناير"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "ESPN: مدريد وأتلتيكو وتشيلسي مهتمين بزوبيميندي"
-    },
-    {
-     "date": "11 نوفمبر",
-     "text": "زوبيميندي لماركا: مبسوط في لندن ونفى إن فيه أي تواصل مع أتلتيكو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sport (عبر عمود BBC Gossip - The False 9)",
-     "url": "https://thefalse9.com/2026/11/transfer-news-today-10-november-2026.html"
-    },
-    {
-     "name": "AS (عبر Football Today)",
-     "url": "https://footballtoday.com/2026/11/10/atletico-eyeing-zubimendi-as-gyokeres-and-merino-face-uncertain-futures-at-arsenal"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50451226/transfer-rumors-news-gossip-manchester-united-brentford-nathan-collins"
-    },
-    {
-     "name": "SoccerNews (عن ماركا)",
-     "url": "https://www.soccernews.com/zubimendi-not-considering-arsenal-departure-amid-atletico-real-madrid-rumours/408017/"
-    }
-   ],
-   "updatedLabel": "11 نوفمبر"
-  },
-  {
    "id": "endrick-new-ars",
    "player": "إندريك",
    "position": "مهاجم",
@@ -617,7 +547,7 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "تقارير من talkSPORT وAS قالت إن أرسنال ممكن يتحرك على إندريك في يناير، بس تقارير تانية نفت الاهتمام ده. البرازيلي مش بياخد دقايق كفاية في مدريد، وجازيتا ديلو سبورت بتقول إن ميلان عايزه إعارة مع خيار الشراء، وروما وسبورتنج كمان في الصورة. مفيش عرض رسمي ولا مبلغ متداول.",
+   "summary": "أرسنال اتربط بإندريك في يناير بس تقارير تانية نفت. رومانو بيقول إن ريال مدريد ومورينيو عايزين البرازيلي يفضل، بينما ميلان متحمس ومفتوح على أكتر من صيغة، وروما كمان مهتم. أستون فيلا وليفربول حاولوا في الصيف. مفيش اتفاق ولا مبلغ متداول.",
    "timeline": [
     {
      "date": "11 نوفمبر",
@@ -630,6 +560,10 @@
     {
      "date": "15 نوفمبر",
      "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
+    },
+    {
+     "date": "24 نوفمبر",
+     "text": "رومانو: ريال ومورينيو عايزينه يفضل، وميلان وروما مهتمين"
     }
    ],
    "sources": [
@@ -644,9 +578,13 @@
     {
      "name": "LiveScore",
      "url": "https://www.livescore.com/en/news/football/team/arsenal/daily/friday-arsenal-daily-news-20261113/"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
     }
    ],
-   "updatedLabel": "15 نوفمبر"
+   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "ngumoha-new-bay",
