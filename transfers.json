@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T12:15:00+02:00",
- "updatedLabel": "الخميس 12:15 م",
+ "updated": "2026-12-03T20:15:00+02:00",
+ "updatedLabel": "الخميس 8:15 م",
  "items": [
   {
    "id": "gabriel-new-rma",
@@ -13,7 +13,7 @@
    "toColor": "#FEBE10",
    "fee": "",
    "status": "advanced",
-   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد رسمياً، ورومانو بيقول الاتفاق الشفهي مع ريال مدريد جاهز والـ\"here we go\" جاية. الصحافة الإسبانية بتتكلم عن عقد 3 سنين، وهيلعب مع فريق الشباب لحد ما الكاستيا يقدر يسجّله في يناير. ريال مدريد لسه معلنش رسمياً. Sport قدّرت التكلفة الكاملة بحوالي 10 مليون يورو، وتقارير تانية بتقول التعويض ليونايتد أقل بكتير. وآخر الأخبار إن مدريد بدأ كلام رسمي مع يونايتد عشان يخلّص الورق قريب.",
+   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد رسمياً، ورومانو بيقول الاتفاق الشفهي مع ريال مدريد جاهز والـ\"here we go\" جاية. الصحافة الإسبانية بتتكلم عن عقد 3 سنين، وهيلعب مع فريق الشباب لحد ما الكاستيا يقدر يسجّله في يناير. ريال مدريد لسه معلنش رسمياً. Sport قدّرت التكلفة الكاملة بحوالي 10 مليون يورو، وتقارير تانية بتقول التعويض ليونايتد أقل بكتير. وآخر الأخبار إن مدريد بدأ كلام رسمي مع يونايتد عشان يخلّص الورق قريب. آخر التقارير بتقول إن الشروط اتقفلت على عقد 3 سنين (الحد الأقصى للناشئين)، والتسجيل مستني موافقة فيفا الخاصة بانتقالات القُصّر.",
    "timeline": [
     {
      "date": "سبتمبر",
@@ -38,6 +38,10 @@
     {
      "date": "1 ديسمبر",
      "text": "تقارير: مدريد فتح مفاوضات رسمية مع يونايتد وعايز يقفل الصفقة الأسبوع ده"
+    },
+    {
+     "date": "3 ديسمبر",
+     "text": "جول: الشروط متفق عليها بالكامل وعقد 3 سنين، وفاضل موافقة فيفا عشان سنه"
     }
    ],
    "sources": [
@@ -60,9 +64,13 @@
     {
      "name": "FootballTransfers",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-chelsea-man-utd-transfer-news-vinicius-jr-nico-paz-igor-matanovic-antonio-nusa-jason-wilcox-footballtransfers-recap"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.livescore.com/en/news/football/laliga/real-madrid-await-fifa-green-light-to-seal-transfer-of-ex-man-utd-wonderkid-jj-gabriel-goal/"
     }
    ],
-   "updatedLabel": "2 ديسمبر"
+   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "rice-renewal-ars",
@@ -837,6 +845,36 @@
     }
    ],
    "updatedLabel": "2 ديسمبر"
+  },
+  {
+   "id": "veiga-new-mun",
+   "player": "ريناتو فييجا",
+   "position": "مدافع",
+   "age": 23,
+   "from": "فياريال",
+   "fromColor": "#FFE667",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "يونايتد بيتابع مدافع تشيلسي السابق البرتغالي ريناتو فييجا قبل فتح ميركاتو يناير، وتقارير بتقول إنه في مقدمة المهتمين. فييجا بيلعب قلب دفاع وظهير شمال وكمان وسط، وده اللي عاجب بوكيتينو. لسه مفيش عرض رسمي أو مبلغ مؤكد من مصدر موثوق.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "تقارير: يونايتد بيراقب فييجا لصالح بوكيتينو"
+    },
+    {
+     "date": "3 ديسمبر",
+     "text": "FootballTransfers: يونايتد في مقدمة السباق قبل يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-lead-race-for-renato-veiga-ahead-of-january-window"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
   }
  ]
 }
