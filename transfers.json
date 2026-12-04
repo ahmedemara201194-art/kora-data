@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-03T20:15:00+02:00",
- "updatedLabel": "الخميس 8:15 م",
+ "updated": "2026-12-04T20:30:00+02:00",
+ "updatedLabel": "الجمعة 8:30 م",
  "items": [
+  {
+   "id": "valverde-renewal-rma",
+   "player": "فيدي فالفيردي",
+   "position": "وسط",
+   "age": 28,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "advanced",
+   "summary": "كابتن ريال مدريد وصل لاتفاق نهائي على تمديد عقده لحد 30 يونيو 2031 حسب جريدة AS، ورومانو أكّد إن الاتفاق خلص. عقده الحالي كان لحد 2029. التقارير بتقول إنه هيبقى من أعلى اللاعبين أجراً في الفريق، بس الأرقام مش معروفة. فاضل الإعلان الرسمي من النادي، زي بيلينجهام.",
+   "timeline": [
+    {
+     "date": "20 نوفمبر",
+     "text": "AS ورومانو: اتفاق نهائي على التجديد لحد 2031"
+    },
+    {
+     "date": "4 ديسمبر",
+     "text": "FootballTransfers: مدريد ضمن بقاء الكابتن بعقد لحد 2031"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AS + Fabrizio Romano (عبر AfricaSoccer)",
+     "url": "https://africasoccer.com/real-madrid-make-federico-valverde-a-cornerstone-of-their-plans-with-deal-to-2031/"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-secure-captain-fede-valverde-on-new-deal-until-2031"
+    }
+   ],
+   "updatedLabel": "4 ديسمبر"
+  },
   {
    "id": "gabriel-new-rma",
    "player": "جي جي جابرييل",
@@ -68,6 +102,58 @@
     {
      "name": "Goal",
      "url": "https://www.livescore.com/en/news/football/laliga/real-madrid-await-fifa-green-light-to-seal-transfer-of-ex-man-utd-wonderkid-jj-gabriel-goal/"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "bellingham-renewal-rma",
+   "player": "جود بيلينجهام",
+   "position": "وسط",
+   "age": 23,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#00529F",
+   "fee": "",
+   "status": "advanced",
+   "summary": "حسب فابريزيو رومانو، بيلينجهام اتفق على عقد جديد مع ريال مدريد والموضوع محسوم ومفيش أي شك فيه. فاضل بس الإعلان الرسمي من النادي. رومانو قال كمان إن فالفيردي وإبراهيم دياز مستنيين إعلان تجديداتهم هما كمان. مدة العقد الجديد والتفاصيل المالية مش معروفة.",
+   "timeline": [
+    {
+     "date": "24 نوفمبر",
+     "text": "رومانو: تجديد بيلينجهام اتفق عليه وفاضل الإعلان"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "ndiaye-new-liv",
+   "player": "سيدي نداي",
+   "position": "جناح",
+   "age": 16,
+   "from": "السنغال (أكاديمية)",
+   "fromColor": "#00853F",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "advanced",
+   "summary": "رومانو بيقول إن ليفربول قفل الاتفاق مع الجناح السنغالي الصغير ووكلائه وناديه، والورق متجهز والصفقة هتتعلن رسمي. اللاعب مش هينضم دلوقتي، هيوصل ليفربول سنة 2028 لما يكمّل 18 سنة. المبلغ مش معروف.",
+   "timeline": [
+    {
+     "date": "26 نوفمبر",
+     "text": "رومانو: الاتفاق اتقفل والورق جاهز، والانضمام في 2028"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-liverpool-signing-done-man-utd-striker-blow-barca-targets"
     }
    ],
    "updatedLabel": "3 ديسمبر"
@@ -263,56 +349,34 @@
    "updatedLabel": "20 نوفمبر"
   },
   {
-   "id": "bellingham-renewal-rma",
-   "player": "جود بيلينجهام",
+   "id": "nyoni-renewal-liv",
+   "player": "تري نيوني",
    "position": "وسط",
-   "age": 23,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#00529F",
-   "fee": "",
-   "status": "advanced",
-   "summary": "حسب فابريزيو رومانو، بيلينجهام اتفق على عقد جديد مع ريال مدريد والموضوع محسوم ومفيش أي شك فيه. فاضل بس الإعلان الرسمي من النادي. رومانو قال كمان إن فالفيردي وإبراهيم دياز مستنيين إعلان تجديداتهم هما كمان. مدة العقد الجديد والتفاصيل المالية مش معروفة.",
-   "timeline": [
-    {
-     "date": "24 نوفمبر",
-     "text": "رومانو: تجديد بيلينجهام اتفق عليه وفاضل الإعلان"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
-  },
-  {
-   "id": "ndiaye-new-liv",
-   "player": "سيدي نداي",
-   "position": "جناح",
-   "age": 16,
-   "from": "السنغال (أكاديمية)",
-   "fromColor": "#00853F",
-   "to": "ليفربول",
+   "age": 19,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "ليفربول (تجديد)",
    "toColor": "#C8102E",
    "fee": "",
-   "status": "advanced",
-   "summary": "رومانو بيقول إن ليفربول قفل الاتفاق مع الجناح السنغالي الصغير ووكلائه وناديه، والورق متجهز والصفقة هتتعلن رسمي. اللاعب مش هينضم دلوقتي، هيوصل ليفربول سنة 2028 لما يكمّل 18 سنة. المبلغ مش معروف.",
+   "status": "talks",
+   "summary": "تقارير النهارده بتقول إن ليفربول وصل لاتفاق على تمديد عقد لاعب الوسط الشاب نيوني، والكلام منسوب لفابريزيو رومانو. وفيه كمان أخبار إيجابية عن ملف تجديد ماك أليستر. مدة العقد والتفاصيل مش واضحة لحد دلوقتي، ومفيش إعلان رسمي.",
    "timeline": [
     {
-     "date": "26 نوفمبر",
-     "text": "رومانو: الاتفاق اتقفل والورق جاهز، والانضمام في 2028"
+     "date": "4 ديسمبر",
+     "text": "تقارير (عن رومانو): اتفاق على تمديد عقد نيوني"
     }
    ],
    "sources": [
     {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-liverpool-signing-done-man-utd-striker-blow-barca-targets"
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-transfer-news-trey-nyoni-contract-extension-agreement-fabrizio-romano"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/mac-allister-and-nyoni-liverpool-handed-major-contract-boost"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "4 ديسمبر"
   },
   {
    "id": "balde-exit-bar",
@@ -341,130 +405,6 @@
    "updatedLabel": "20 نوفمبر"
   },
   {
-   "id": "nusa-new-ars",
-   "player": "أنطونيو نوسا",
-   "position": "جناح",
-   "age": 21,
-   "from": "لايبزيج",
-   "fromColor": "#DD0741",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "أرسنال بيدوّر على جناح شمال، ونوسا على رأس القايمة جنب كيفن شاده. تقارير بتقول إن اللاعب نفسه موافق على النقلة، بس Bulinews بيقول إن لايبزيج مش ناوي يبيعه في يناير وعايزه يكمّل لحد الصيف على الأقل، وممكن يطلب أكتر من 80 مليون يورو. عقده لحد 2029. يعني لو حصلت، الأقرب في الصيف.",
-   "timeline": [
-    {
-     "date": "18 نوفمبر",
-     "text": "سكاي: أرسنال بيتابع نوسا وشاده لمركز الجناح الشمال"
-    },
-    {
-     "date": "أواخر نوفمبر",
-     "text": "Bulinews: لايبزيج رافض البيع في الشتا، والسعر ممكن يعدّي 80 مليون"
-    },
-    {
-     "date": "1 ديسمبر",
-     "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    },
-    {
-     "name": "Bulinews",
-     "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
-    }
-   ],
-   "updatedLabel": "2 ديسمبر"
-  },
-  {
-   "id": "bassey-new-mun",
-   "player": "كالفين باسي",
-   "position": "مدافع",
-   "age": 26,
-   "from": "فولهام",
-   "fromColor": "#000000",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "مانشستر يونايتد عايز يدعم بوكيتينو في يناير بظهير شمال وقلب دفاع ومهاجم. سكاي سبورتس بتقول إن باسي وبرانثويت (إيفرتون) من اختيارات مركز الظهير الشمال، وإن فولهام ممكن يبيع باسي. التلجراف كمان حطّت باسي في قايمة يونايتد. مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "19 نوفمبر",
-     "text": "التلجراف: باسي من أبرز أسماء يونايتد ليناير"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "سكاي: باسي وبرانثويت على قايمة يونايتد للظهير الشمال، وفولهام ممكن يبيع"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Telegraph (عبر Bleacher Report)",
-     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    }
-   ],
-   "updatedLabel": "22 نوفمبر"
-  },
-  {
-   "id": "vuskovic-new-liv",
-   "player": "لوكا فوشكوفيتش",
-   "position": "مدافع",
-   "age": 19,
-   "from": "برايتون",
-   "fromColor": "#0057B8",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فلوريان بليتنبرج من سكاي ألمانيا بيقول إن المدافع الشاب في قايمة ليفربول لصفقة صيفية. برايتون شايف إن قيمته أكتر من 100 مليون دولار حسب التقرير. لسه كلام اهتمام من غير مفاوضات.",
-   "timeline": [
-    {
-     "date": "19 نوفمبر",
-     "text": "سكاي ألمانيا: فوشكوفيتش في قايمة ليفربول للصيف"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Germany (عبر Bleacher Report)",
-     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
-    }
-   ],
-   "updatedLabel": "21 نوفمبر"
-  },
-  {
-   "id": "alexander-arnold-exit-rma",
-   "player": "ترينت ألكسندر أرنولد",
-   "position": "ظهير أيمن",
-   "age": 28,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ليفربول / تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "سكاي ألمانيا بتقول إن ريال مدريد مستعد يسمع عروض لترينت، بعد ما تجربته في مدريد ماكانتش ناجحة من ساعة ما وصل الموسم اللي فات. نفس التقرير قلّل من فرص بايرن، وده بيفتح باب رجوعه للبريميرليج. ليفربول وتشيلسي اتربطوا بيه، بس فابريزيو رومانو قلّل من فكرة رجوعه لليفربول. مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "17 نوفمبر",
-     "text": "سكاي ألمانيا: مدريد مفتوح لعروض بيع ترينت، وبايرن مستبعد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Germany (عبر CaughtOffside)",
-     "url": "https://www.caughtoffside.com/2026/11/17/liverpool-and-chelsea-get-trent-alexander-arnold-transfer-boost/"
-    }
-   ],
-   "updatedLabel": "17 نوفمبر"
-  },
-  {
    "id": "paz-new-mun",
    "player": "نيكو باز",
    "position": "وسط هجومي",
@@ -488,6 +428,10 @@
     {
      "date": "30 نوفمبر",
      "text": "talkSPORT: يونايتد سأل كومو عن إمكانية ضمه، وتشيلسي ومدريد مهتمين"
+    },
+    {
+     "date": "3 ديسمبر",
+     "text": "تقارير: يونايتد عمل نقاش داخلي عن ضم باز"
     }
    ],
    "sources": [
@@ -506,43 +450,13 @@
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    }
-   ],
-   "updatedLabel": "2 ديسمبر"
-  },
-  {
-   "id": "scott-new-che",
-   "player": "أليكس سكوت",
-   "position": "وسط",
-   "age": 23,
-   "from": "بورنموث",
-   "fromColor": "#DA291C",
-   "to": "تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "سكوت من أهم أسماء سوق يناير: سكاي سبورتس بتقول إن أرسنال وتشيلسي وليفربول التلاتة عايزينه، وإن بورنموث ممكن يطلب لحد 100 مليون إسترليني شاملة المتغيرات. iNews قالت قبل كده إن أرسنال كلّم بورنموث بس ممكن يستنى للصيف. لحد دلوقتي مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "12 نوفمبر",
-     "text": "iNews: أرسنال اتواصل مع بورنموث، وتشيلسي وليفربول الأكثر حماس ليناير"
     },
     {
-     "date": "18 نوفمبر",
-     "text": "سكاي: أرسنال وتشيلسي وليفربول في السباق، وبورنموث ممكن يطلب لحد 100 مليون إسترليني"
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-nico-paz-como-latest-2027"
     }
    ],
-   "sources": [
-    {
-     "name": "iNews / Sky Sports (عبر CaughtOffside)",
-     "url": "https://www.caughtoffside.com/2026/11/12/arsenal-make-contact-over-alex-scott-transfer/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    }
-   ],
-   "updatedLabel": "22 نوفمبر"
+   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "endrick-new-ars",
@@ -595,6 +509,152 @@
    "updatedLabel": "3 ديسمبر"
   },
   {
+   "id": "veiga-new-mun",
+   "player": "ريناتو فييجا",
+   "position": "مدافع",
+   "age": 23,
+   "from": "فياريال",
+   "fromColor": "#FFE667",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "يونايتد بيتابع مدافع تشيلسي السابق البرتغالي ريناتو فييجا قبل فتح ميركاتو يناير، وتقارير بتقول إنه في مقدمة المهتمين. فييجا بيلعب قلب دفاع وظهير شمال وكمان وسط، وده اللي عاجب بوكيتينو. لسه مفيش عرض رسمي أو مبلغ مؤكد من مصدر موثوق.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "تقارير: يونايتد بيراقب فييجا لصالح بوكيتينو"
+    },
+    {
+     "date": "3 ديسمبر",
+     "text": "FootballTransfers: يونايتد في مقدمة السباق قبل يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-lead-race-for-renato-veiga-ahead-of-january-window"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "endrick-new-che",
+   "player": "إندريك",
+   "position": "مهاجم",
+   "age": 20,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تقارير بتقول إن تشيلسي فتح اتصالات عشان يضم إندريك في يناير. ريال مدريد ومورينيو عايزين البرازيلي يفضل حسب رومانو، وميلان وروما كمان مهتمين. لسه مفيش عرض مؤكد من مصدر كبير.",
+   "timeline": [
+    {
+     "date": "3 ديسمبر",
+     "text": "FootballTransfers: تشيلسي اتصل بخصوص إندريك لشهر يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-endrick-real-madrid-january-2027"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "tillman-new-mun",
+   "player": "مالك تيلمان",
+   "position": "وسط هجومي",
+   "age": 24,
+   "from": "باير ليفركوزن",
+   "fromColor": "#E32221",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "يونايتد بيفكر يتحرك في يناير لضم الأمريكي تيلمان، ولاعب بوكيتينو المفضل حسب التقارير. فيه كلام إن اللاعب موافق على الانتقال في الشتا. ليفركوزن مقالش حاجة رسمي ومفيش عرض مؤكد.",
+   "timeline": [
+    {
+     "date": "3 ديسمبر",
+     "text": "تقارير: تيلمان قال \"آه\" لانتقال يناير ليونايتد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-malik-tillman-bayer-leverkusen-january-2027"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "gravenberch-new-che",
+   "player": "رايان جرافنبرخ",
+   "position": "وسط",
+   "age": 24,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تقارير بتقول إن تشابي ألونسو مدرب تشيلسي عايز جرافنبرخ كصفقة جاية للبلوز. ليفربول مش متوقع يبيع بسهولة، ومفيش أي مفاوضات أو عرض مؤكد.",
+   "timeline": [
+    {
+     "date": "3 ديسمبر",
+     "text": "تقارير: ألونسو عايز جرافنبرخ في تشيلسي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-ryan-gravenberch-liverpool-2027"
+    }
+   ],
+   "updatedLabel": "3 ديسمبر"
+  },
+  {
+   "id": "nusa-new-ars",
+   "player": "أنطونيو نوسا",
+   "position": "جناح",
+   "age": 21,
+   "from": "لايبزيج",
+   "fromColor": "#DD0741",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "أرسنال بيدوّر على جناح شمال، ونوسا على رأس القايمة جنب كيفن شاده. تقارير بتقول إن اللاعب نفسه موافق على النقلة، بس Bulinews بيقول إن لايبزيج مش ناوي يبيعه في يناير وعايزه يكمّل لحد الصيف على الأقل، وممكن يطلب أكتر من 80 مليون يورو. عقده لحد 2029. يعني لو حصلت، الأقرب في الصيف.",
+   "timeline": [
+    {
+     "date": "18 نوفمبر",
+     "text": "سكاي: أرسنال بيتابع نوسا وشاده لمركز الجناح الشمال"
+    },
+    {
+     "date": "أواخر نوفمبر",
+     "text": "Bulinews: لايبزيج رافض البيع في الشتا، والسعر ممكن يعدّي 80 مليون"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613290"
+    },
+    {
+     "name": "Bulinews",
+     "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
+    }
+   ],
+   "updatedLabel": "2 ديسمبر"
+  },
+  {
    "id": "ngumoha-new-bay",
    "player": "ريو نجوموها",
    "position": "جناح",
@@ -635,130 +695,6 @@
     }
    ],
    "updatedLabel": "2 ديسمبر"
-  },
-  {
-   "id": "evanilson-new-ars",
-   "player": "إيفانيلسون",
-   "position": "مهاجم",
-   "age": 26,
-   "from": "بورنموث",
-   "fromColor": "#DA291C",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "تقارير من TEAMtalk بتقول إن أرسنال في المقدمة لضم مهاجم بورنموث البرازيلي، ومانشستر سيتي كمان مهتم. السعر المتداول حوالي 50 مليون إسترليني بس ده رقم صحفي مش عرض رسمي. مفيش مفاوضات مؤكدة من مصدر كبير لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "13 نوفمبر",
-     "text": "TEAMtalk: أرسنال في المقدمة وسيتي منافس"
-    }
-   ],
-   "sources": [
-    {
-     "name": "LiveScore",
-     "url": "https://www.livescore.com/en/news/football/team/arsenal/daily/friday-arsenal-daily-news-20261113/"
-    }
-   ],
-   "updatedLabel": "13 نوفمبر"
-  },
-  {
-   "id": "porro-new-bar",
-   "player": "بيدرو بورو",
-   "position": "ظهير يمين",
-   "age": 27,
-   "from": "توتنهام",
-   "fromColor": "#132257",
-   "to": "برشلونة",
-   "toColor": "#A50044",
-   "fee": "",
-   "status": "rumour",
-   "summary": "صحيفة Sport قالت إن برشلونة حاطط بورو في دماغه للصيف وممكن يدفع لحد 50 مليون يورو، وتوتنهام مقيّمه بحوالي 70 مليون. بس فابريزيو رومانو نفى تماماً وقال إن مفيش أي حاجة شغالة مع برشلونة، وإن بورو مش هيمشي في يناير وكان مجدد عقده من كام شهر. يعني الخبر ضعيف جداً لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "Sport: برشلونة بيفكر في بورو للصيف، وفجوة في التقييم مع توتنهام"
-    },
-    {
-     "date": "17 نوفمبر",
-     "text": "رومانو: مفيش أي حاجة مع برشلونة والكلام ده مش صحيح"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-lewis-hall-man-utd-declan-rice-arsenal-jj-gabriel-real-madrid"
-    }
-   ],
-   "updatedLabel": "23 نوفمبر"
-  },
-  {
-   "id": "araujo-new-liv",
-   "player": "رونالد أراوخو",
-   "position": "مدافع",
-   "age": 27,
-   "from": "برشلونة",
-   "fromColor": "#A50044",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "أراوخو بيلعب في ليفربول إعارة من برشلونة، وفيه خيار شراء نهائي بحوالي 55 مليون يورو. رومانو بيقول إن ليفربول مش هياخد أي قرار لا في نوفمبر ولا ديسمبر وغالباً ولا يناير، والكلام عن صفقة قريبة مجرد تكهنات. القرار هيتحدد في 2027 وبالتفاوض مع برشلونة.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "ماركا: ليفربول عنده خيار شراء أراوخو نهائياً بـ55 مليون يورو"
-    },
-    {
-     "date": "15 نوفمبر",
-     "text": "رومانو: ليفربول مش هيقرر دلوقتي، والقرار في 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-malo-gusto-chelsea-man-utd-ronald-araujo-liverpool-kevin-de-bruyne-napoli"
-    }
-   ],
-   "updatedLabel": "23 نوفمبر"
-  },
-  {
-   "id": "collins-new-liv",
-   "player": "ناثان كولينز",
-   "position": "مدافع",
-   "age": 25,
-   "from": "برينتفورد",
-   "fromColor": "#E30613",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "عمود شائعات BBC النهارده بيقول إن ليفربول بيبص على مدافع برينتفورد الأيرلندي، وإن أكتر من نادي في البريميرليج عايزينه وتوتنهام منهم. تقارير تانية حطته كمان في قائمة مانشستر يونايتد لقلب الدفاع في يناير. لسه مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "16 نوفمبر",
-     "text": "BBC Gossip: ليفربول وتوتنهام وأندية تانية مهتمين بكولينز"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BBC Sport Gossip",
-     "url": "https://sports.yahoo.com/articles/gossip-reds-eye-bees-defender-072803528.html"
-    },
-    {
-     "name": "BBC Sport Gossip",
-     "url": "https://sports.yahoo.com/articles/gossip-collins-wanted-multiple-premier-072701568.html"
-    }
-   ],
-   "updatedLabel": "16 نوفمبر"
   },
   {
    "id": "richarlison-new-mun",
@@ -847,34 +783,248 @@
    "updatedLabel": "2 ديسمبر"
   },
   {
-   "id": "veiga-new-mun",
-   "player": "ريناتو فييجا",
-   "position": "مدافع",
-   "age": 23,
-   "from": "فياريال",
-   "fromColor": "#FFE667",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
+   "id": "porro-new-bar",
+   "player": "بيدرو بورو",
+   "position": "ظهير يمين",
+   "age": 27,
+   "from": "توتنهام",
+   "fromColor": "#132257",
+   "to": "برشلونة",
+   "toColor": "#A50044",
    "fee": "",
    "status": "rumour",
-   "summary": "يونايتد بيتابع مدافع تشيلسي السابق البرتغالي ريناتو فييجا قبل فتح ميركاتو يناير، وتقارير بتقول إنه في مقدمة المهتمين. فييجا بيلعب قلب دفاع وظهير شمال وكمان وسط، وده اللي عاجب بوكيتينو. لسه مفيش عرض رسمي أو مبلغ مؤكد من مصدر موثوق.",
+   "summary": "صحيفة Sport قالت إن برشلونة حاطط بورو في دماغه للصيف وممكن يدفع لحد 50 مليون يورو، وتوتنهام مقيّمه بحوالي 70 مليون. بس فابريزيو رومانو نفى تماماً وقال إن مفيش أي حاجة شغالة مع برشلونة، وإن بورو مش هيمشي في يناير وكان مجدد عقده من كام شهر. يعني الخبر ضعيف جداً لحد دلوقتي.",
    "timeline": [
     {
-     "date": "30 نوفمبر",
-     "text": "تقارير: يونايتد بيراقب فييجا لصالح بوكيتينو"
+     "date": "15 نوفمبر",
+     "text": "Sport: برشلونة بيفكر في بورو للصيف، وفجوة في التقييم مع توتنهام"
     },
     {
-     "date": "3 ديسمبر",
-     "text": "FootballTransfers: يونايتد في مقدمة السباق قبل يناير"
+     "date": "17 نوفمبر",
+     "text": "رومانو: مفيش أي حاجة مع برشلونة والكلام ده مش صحيح"
     }
    ],
    "sources": [
     {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-lead-race-for-renato-veiga-ahead-of-january-window"
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-lewis-hall-man-utd-declan-rice-arsenal-jj-gabriel-real-madrid"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "23 نوفمبر"
+  },
+  {
+   "id": "araujo-new-liv",
+   "player": "رونالد أراوخو",
+   "position": "مدافع",
+   "age": 27,
+   "from": "برشلونة",
+   "fromColor": "#A50044",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "أراوخو بيلعب في ليفربول إعارة من برشلونة، وفيه خيار شراء نهائي بحوالي 55 مليون يورو. رومانو بيقول إن ليفربول مش هياخد أي قرار لا في نوفمبر ولا ديسمبر وغالباً ولا يناير، والكلام عن صفقة قريبة مجرد تكهنات. القرار هيتحدد في 2027 وبالتفاوض مع برشلونة.",
+   "timeline": [
+    {
+     "date": "15 نوفمبر",
+     "text": "ماركا: ليفربول عنده خيار شراء أراوخو نهائياً بـ55 مليون يورو"
+    },
+    {
+     "date": "15 نوفمبر",
+     "text": "رومانو: ليفربول مش هيقرر دلوقتي، والقرار في 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-malo-gusto-chelsea-man-utd-ronald-araujo-liverpool-kevin-de-bruyne-napoli"
+    }
+   ],
+   "updatedLabel": "23 نوفمبر"
+  },
+  {
+   "id": "bassey-new-mun",
+   "player": "كالفين باسي",
+   "position": "مدافع",
+   "age": 26,
+   "from": "فولهام",
+   "fromColor": "#000000",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "مانشستر يونايتد عايز يدعم بوكيتينو في يناير بظهير شمال وقلب دفاع ومهاجم. سكاي سبورتس بتقول إن باسي وبرانثويت (إيفرتون) من اختيارات مركز الظهير الشمال، وإن فولهام ممكن يبيع باسي. التلجراف كمان حطّت باسي في قايمة يونايتد. مفيش عرض رسمي ولا رقم معروف.",
+   "timeline": [
+    {
+     "date": "19 نوفمبر",
+     "text": "التلجراف: باسي من أبرز أسماء يونايتد ليناير"
+    },
+    {
+     "date": "18 نوفمبر",
+     "text": "سكاي: باسي وبرانثويت على قايمة يونايتد للظهير الشمال، وفولهام ممكن يبيع"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Telegraph (عبر Bleacher Report)",
+     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613290"
+    }
+   ],
+   "updatedLabel": "22 نوفمبر"
+  },
+  {
+   "id": "scott-new-che",
+   "player": "أليكس سكوت",
+   "position": "وسط",
+   "age": 23,
+   "from": "بورنموث",
+   "fromColor": "#DA291C",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "سكوت من أهم أسماء سوق يناير: سكاي سبورتس بتقول إن أرسنال وتشيلسي وليفربول التلاتة عايزينه، وإن بورنموث ممكن يطلب لحد 100 مليون إسترليني شاملة المتغيرات. iNews قالت قبل كده إن أرسنال كلّم بورنموث بس ممكن يستنى للصيف. لحد دلوقتي مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "12 نوفمبر",
+     "text": "iNews: أرسنال اتواصل مع بورنموث، وتشيلسي وليفربول الأكثر حماس ليناير"
+    },
+    {
+     "date": "18 نوفمبر",
+     "text": "سكاي: أرسنال وتشيلسي وليفربول في السباق، وبورنموث ممكن يطلب لحد 100 مليون إسترليني"
+    }
+   ],
+   "sources": [
+    {
+     "name": "iNews / Sky Sports (عبر CaughtOffside)",
+     "url": "https://www.caughtoffside.com/2026/11/12/arsenal-make-contact-over-alex-scott-transfer/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613290"
+    }
+   ],
+   "updatedLabel": "22 نوفمبر"
+  },
+  {
+   "id": "vuskovic-new-liv",
+   "player": "لوكا فوشكوفيتش",
+   "position": "مدافع",
+   "age": 19,
+   "from": "برايتون",
+   "fromColor": "#0057B8",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فلوريان بليتنبرج من سكاي ألمانيا بيقول إن المدافع الشاب في قايمة ليفربول لصفقة صيفية. برايتون شايف إن قيمته أكتر من 100 مليون دولار حسب التقرير. لسه كلام اهتمام من غير مفاوضات.",
+   "timeline": [
+    {
+     "date": "19 نوفمبر",
+     "text": "سكاي ألمانيا: فوشكوفيتش في قايمة ليفربول للصيف"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Germany (عبر Bleacher Report)",
+     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
+    }
+   ],
+   "updatedLabel": "21 نوفمبر"
+  },
+  {
+   "id": "alexander-arnold-exit-rma",
+   "player": "ترينت ألكسندر أرنولد",
+   "position": "ظهير أيمن",
+   "age": 28,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ليفربول / تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "سكاي ألمانيا بتقول إن ريال مدريد مستعد يسمع عروض لترينت، بعد ما تجربته في مدريد ماكانتش ناجحة من ساعة ما وصل الموسم اللي فات. نفس التقرير قلّل من فرص بايرن، وده بيفتح باب رجوعه للبريميرليج. ليفربول وتشيلسي اتربطوا بيه، بس فابريزيو رومانو قلّل من فكرة رجوعه لليفربول. مفيش عرض رسمي ولا رقم معروف.",
+   "timeline": [
+    {
+     "date": "17 نوفمبر",
+     "text": "سكاي ألمانيا: مدريد مفتوح لعروض بيع ترينت، وبايرن مستبعد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Germany (عبر CaughtOffside)",
+     "url": "https://www.caughtoffside.com/2026/11/17/liverpool-and-chelsea-get-trent-alexander-arnold-transfer-boost/"
+    }
+   ],
+   "updatedLabel": "17 نوفمبر"
+  },
+  {
+   "id": "collins-new-liv",
+   "player": "ناثان كولينز",
+   "position": "مدافع",
+   "age": 25,
+   "from": "برينتفورد",
+   "fromColor": "#E30613",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "عمود شائعات BBC النهارده بيقول إن ليفربول بيبص على مدافع برينتفورد الأيرلندي، وإن أكتر من نادي في البريميرليج عايزينه وتوتنهام منهم. تقارير تانية حطته كمان في قائمة مانشستر يونايتد لقلب الدفاع في يناير. لسه مفيش عرض رسمي ولا رقم معروف.",
+   "timeline": [
+    {
+     "date": "16 نوفمبر",
+     "text": "BBC Gossip: ليفربول وتوتنهام وأندية تانية مهتمين بكولينز"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Sport Gossip",
+     "url": "https://sports.yahoo.com/articles/gossip-reds-eye-bees-defender-072803528.html"
+    },
+    {
+     "name": "BBC Sport Gossip",
+     "url": "https://sports.yahoo.com/articles/gossip-collins-wanted-multiple-premier-072701568.html"
+    }
+   ],
+   "updatedLabel": "16 نوفمبر"
+  },
+  {
+   "id": "evanilson-new-ars",
+   "player": "إيفانيلسون",
+   "position": "مهاجم",
+   "age": 26,
+   "from": "بورنموث",
+   "fromColor": "#DA291C",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تقارير من TEAMtalk بتقول إن أرسنال في المقدمة لضم مهاجم بورنموث البرازيلي، ومانشستر سيتي كمان مهتم. السعر المتداول حوالي 50 مليون إسترليني بس ده رقم صحفي مش عرض رسمي. مفيش مفاوضات مؤكدة من مصدر كبير لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "13 نوفمبر",
+     "text": "TEAMtalk: أرسنال في المقدمة وسيتي منافس"
+    }
+   ],
+   "sources": [
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/team/arsenal/daily/friday-arsenal-daily-news-20261113/"
+    }
+   ],
+   "updatedLabel": "13 نوفمبر"
   }
  ]
 }
