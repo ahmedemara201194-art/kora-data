@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-05",
+ "label": "السبت 5 ديسمبر",
+ "short": "السبت 5",
+ "pressers": [],
+ "news": [
+  {
+   "id": "chelsea-liverpool-iraola",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "ليفربول في ستامفورد بريدج النهارده",
+   "summary": "ESPN بتسأل: هل ليفربول كسب لما اختار إيراولا بدل ألونسو؟ الفوز على تشيلسي الساعة 2:30 الضهر ممكن يكون الإجابة.",
+   "source": "ESPN",
+   "time": "10:51 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso"
+  },
+  {
+   "id": "pochettino-no-magic",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو: معنديش عصاية سحرية",
+   "summary": "مدرب مانشستر يونايتد اعترف إن إصلاح الفريق محتاج وقت، والقلق من الهبوط بيزيد قبل ماتش كوفنتري النهارده.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+  },
+  {
+   "id": "utd-january-targets",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "يونايتد محتاج 3 مراكز في يناير",
+   "summary": "تحليل ESPN: الفريق محتاج قلب دفاع وظهير شمال ومهاجم عشان يبعد عن شبح الهبوط، وبيقيّم الأسماء المرتبطة بالنادي.",
+   "source": "ESPN",
+   "time": "4:05 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january"
+  },
+  {
+   "id": "nico-paz-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعة: 3 كبار عايزين نيكو باز",
+   "summary": "حسب ESPN، يونايتد وسيتي وأرسنال اتواصلوا مع وكلاء لاعب وسط كومو نيكو باز. لسه كلام وشائعات مش عرض رسمي.",
+   "source": "ESPN",
+   "time": "6:42 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+  },
+  {
+   "id": "north-london-derby-200",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "توتنهام وأرسنال: المواجهة رقم 200",
+   "summary": "بكرة الأحد توتنهام بيستضيف أرسنال المتصدر في المواجهة الرسمية رقم 200 بينهم، وESPN بتشرح ليه هي الديربي رقم 192 بس.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby"
+  },
+  {
+   "id": "bayern-ulreich-top",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "الحارس التالت بيرجّع بايرن للصدارة",
+   "summary": "سفين أولرايخ كان نجم الماتش وبايرن الناقص كسب بادربورن الصاعد 1-0 امبارح وطلع أول البوندسليجا.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+  },
+  {
+   "id": "ronaldo-al-nassr-winner",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "رونالدو يكسب ماتش القمة للنصر",
+   "summary": "كريستيانو جاب هدف الفوز 1-0 على القادسية منافس النصر على الدوري السعودي، وبيقرّب أكتر من الهدف رقم 1000.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals"
+  },
+  {
+   "id": "senegal-protest-morocco",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "السنغال تعترض على جوايز المغرب",
+   "summary": "الاتحاد السنغالي قدّم اعتراض رسمي على الجوايز اللي خدها المغرب في حفل جوايز الكورة الأفريقية.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50685604/senegal-formally-protest-morocco-wins-awards-ceremony"
+  },
+  {
+   "id": "neymar-at-ease",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "نيمار: مرتاح أكتر دلوقتي",
+   "summary": "نجم سانتوس قال إنه بقى هادي بعد ما خلص توتر اختيارات منتخب البرازيل لكاس العالم.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos"
+  },
+  {
+   "id": "wimborne-fa-cup",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "حكاية ويمبورن تاون في كاس الاتحاد",
+   "summary": "فريق من الدرجة السابعة في إنجلترا فيه لاعيبة من تشيلي لكوريا، وبيحلم بماتش قدام مانشستر يونايتد في أولد ترافورد.",
+   "source": "ESPN",
+   "time": "10:57 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50675444/wimborne-town-fa-cup-bradford-man-united"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "تشيلسي",
+   "away": "ليفربول",
+   "status": "scheduled",
+   "time": "2:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "أستون فيلا",
+   "away": "كريستال بالاس",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "بورنموث",
+   "away": "هال سيتي",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "ليدز",
+   "away": "إبسويتش",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "مانشستر يونايتد",
+   "away": "كوفنتري",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "نوتنجهام فورست",
+   "away": "برايتون",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "برينتفورد",
+   "away": "مانشستر سيتي",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [],
+ "headline_match": {
+  "label": "قمة النهارده · الدوري الإنجليزي",
+  "time": "2:30 م",
+  "home": "تشيلسي",
+  "homeCode": "CHE",
+  "homeColor": "#034694",
+  "homeNote": "المركز 8 · 19 نقطة",
+  "away": "ليفربول",
+  "awayCode": "LIV",
+  "awayColor": "#C8102E",
+  "awayNote": "المركز 3 · 25 نقطة"
+ },
+ "updatedLabel": "السبت 9:15 ص"
+}
