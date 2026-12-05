@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04T20:30:00+02:00",
- "updatedLabel": "الجمعة 8:30 م",
+ "updated": "2026-12-05T12:15:00+02:00",
+ "updatedLabel": "السبت 12:15 م",
  "items": [
+  {
+   "id": "brahim-renewal-rma",
+   "player": "إبراهيم دياز",
+   "position": "جناح / صانع ألعاب",
+   "age": 27,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "official",
+   "summary": "ريال مدريد أعلن رسمياً تمديد عقد إبراهيم دياز لحد 30 يونيو 2031. اللاعب المغربي جه مدريد سنة 2019، ولعب 173 ماتش وكسب 7 بطولات منهم دوري أبطال. ده أول تجديد يتعلن من ملف التجديدات اللي رومانو اتكلم عنه، وفاضل بيلينجهام وفالفيردي. التفاصيل المالية مش معلنة.",
+   "timeline": [
+    {
+     "date": "24 نوفمبر",
+     "text": "رومانو: إبراهيم دياز من ضمن اللي مستنيين إعلان تجديدهم"
+    },
+    {
+     "date": "27 نوفمبر",
+     "text": "ريال مدريد يعلن رسمياً التجديد لحد 2031"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ريال مدريد (رسمي)",
+     "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026"
+    }
+   ],
+   "updatedLabel": "5 ديسمبر"
+  },
   {
    "id": "valverde-renewal-rma",
    "player": "فيدي فالفيردي",
@@ -999,32 +1029,6 @@
     }
    ],
    "updatedLabel": "16 نوفمبر"
-  },
-  {
-   "id": "evanilson-new-ars",
-   "player": "إيفانيلسون",
-   "position": "مهاجم",
-   "age": 26,
-   "from": "بورنموث",
-   "fromColor": "#DA291C",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "تقارير من TEAMtalk بتقول إن أرسنال في المقدمة لضم مهاجم بورنموث البرازيلي، ومانشستر سيتي كمان مهتم. السعر المتداول حوالي 50 مليون إسترليني بس ده رقم صحفي مش عرض رسمي. مفيش مفاوضات مؤكدة من مصدر كبير لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "13 نوفمبر",
-     "text": "TEAMtalk: أرسنال في المقدمة وسيتي منافس"
-    }
-   ],
-   "sources": [
-    {
-     "name": "LiveScore",
-     "url": "https://www.livescore.com/en/news/football/team/arsenal/daily/friday-arsenal-daily-news-20261113/"
-    }
-   ],
-   "updatedLabel": "13 نوفمبر"
   }
  ]
 }
