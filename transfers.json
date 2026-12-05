@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T12:15:00+02:00",
- "updatedLabel": "السبت 12:15 م",
+ "updated": "2026-12-05T20:15:00+02:00",
+ "updatedLabel": "السبت 8:15 م",
  "items": [
   {
    "id": "brahim-renewal-rma",
@@ -433,6 +433,32 @@
     }
    ],
    "updatedLabel": "20 نوفمبر"
+  },
+  {
+   "id": "bruno-exit-mun",
+   "player": "برونو فيرنانديز",
+   "position": "وسط هجومي",
+   "age": 32,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "غير محدد (يوفنتوس / جالطة سراي / السعودية)",
+   "toColor": "#888888",
+   "fee": "",
+   "status": "rumour",
+   "summary": "ديفيد أورنستين قال في بودكاست The Athletic إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، بس مش عارف بأي تحركات في يناير والصيف هو الأقرب. تقارير بتقول إنه رفض عرضين على الأقل للتجديد. يوفنتوس وجالطة سراي مهتمين حسب التقارير، والسعودية احتمال وارد. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "2 ديسمبر",
+     "text": "أورنستين: فرصة كبيرة يرحل في 2027، والصيف أقرب من يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "David Ornstein / The Athletic (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/david-ornstein-worrying-update-bruno-fernandes-man-utd-future"
+    }
+   ],
+   "updatedLabel": "5 ديسمبر"
   },
   {
    "id": "paz-new-mun",
@@ -999,36 +1025,6 @@
     }
    ],
    "updatedLabel": "17 نوفمبر"
-  },
-  {
-   "id": "collins-new-liv",
-   "player": "ناثان كولينز",
-   "position": "مدافع",
-   "age": 25,
-   "from": "برينتفورد",
-   "fromColor": "#E30613",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "عمود شائعات BBC النهارده بيقول إن ليفربول بيبص على مدافع برينتفورد الأيرلندي، وإن أكتر من نادي في البريميرليج عايزينه وتوتنهام منهم. تقارير تانية حطته كمان في قائمة مانشستر يونايتد لقلب الدفاع في يناير. لسه مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "16 نوفمبر",
-     "text": "BBC Gossip: ليفربول وتوتنهام وأندية تانية مهتمين بكولينز"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BBC Sport Gossip",
-     "url": "https://sports.yahoo.com/articles/gossip-reds-eye-bees-defender-072803528.html"
-    },
-    {
-     "name": "BBC Sport Gossip",
-     "url": "https://sports.yahoo.com/articles/gossip-collins-wanted-multiple-premier-072701568.html"
-    }
-   ],
-   "updatedLabel": "16 نوفمبر"
   }
  ]
 }
