@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-06",
+ "label": "الأحد 6 ديسمبر",
+ "short": "الأحد 6",
+ "pressers": [],
+ "news": [
+  {
+   "id": "chelsea-thrash-liverpool",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي يكتسح ليفربول بثلاثية",
+   "summary": "تشيلسي بقيادة تشابي ألونسو كسب ليفربول 3-0 في ستامفورد بريدج بأهداف كايسيدو وإيميجا وإستيفاو، وليفربول كمّل بعشرة بعد طرد باركولا. خسارة تقيلة لإيراولا.",
+   "source": "ESPN",
+   "time": "4:30 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879213"
+  },
+  {
+   "id": "man-utd-first-win-protests",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "أول فوز لبوكيتينو مع يونايتد وسط احتجاجات",
+   "summary": "يونايتد كسب كوفنتري 3-1 بعد ما الجمهور حاصر الأتوبيس في كارينجتون والماتش اتأخر حوالي ساعة ونص. أول فوز في الدوري من أغسطس، بس الفريق لسه في منطقة الهبوط.",
+   "source": "ESPN",
+   "time": "8:40 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington"
+  },
+  {
+   "id": "brentford-hold-city",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يتعطل في برينتفورد",
+   "summary": "هالاند سجّل من ضربة جزاء، بس إيجور تياجو عادل في الدقيقة 88. سيتي فضل تاني بـ27 نقطة، ورا أرسنال بـ3 نقط وبماتش زيادة.",
+   "source": "Tribune India",
+   "time": "11:55 م",
+   "url": "https://www.tribuneindia.com/news/sports/premier-league-brentford-stun-manchester-city-with-late-equaliser-as-nottingham-forest-and-brighton-share-goalless-draw/"
+  },
+  {
+   "id": "villa-palace-comeback",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "فيلا يرجع من 3-0 ويتعادل مع بالاس",
+   "summary": "كريستال بالاس كان متقدم 3-0 في الشوط الأول، وأستون فيلا رجع بتلات أهداف آخرهم في الوقت بدل الضايع. وهال سيتي كسب بورنموث برا 2-0، وليدز خطف إبسويتش 2-1 بهدف كالفرت لوين في الدقيقة 91.",
+   "source": "Sky Sports",
+   "time": "7:00 م",
+   "url": "https://skysports.com/football/live-blog/13619580/aston-villa-vs-crystal-palace-live-premier-league-match-updates-news-and-score"
+  },
+  {
+   "id": "barca-celta-raphinha-100",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "برشلونة يكسب سيلتا ورافينيا يوصل 100 هدف",
+   "summary": "برشلونة كسب سيلتا 4-1 بأهداف جافي وجوردون ورافينيا مرتين، ورافينيا وصل لـ100 هدف مع البارسا. الفريق بقى بـ45 نقطة وبيبعد 9 نقط عن ريال مدريد.",
+   "source": "ESPN",
+   "time": "11:55 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882783"
+  },
+  {
+   "id": "athletic-real-madrid-preview",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد في سان ماميس لتقليص الفارق",
+   "summary": "مورينيو ورجالته بيزوروا أتلتيك بلباو النهارده الساعة 5:15 م، ومحتاجين الفوز يرجعوا الفارق مع برشلونة لـ6 نقط. أتلتيك عنده غيابات كتير.",
+   "source": "Goal",
+   "time": "12:50 م",
+   "url": "https://www.goal.com/en/news/athletic-club-real-madrid-laliga-preview/blt4399f519e55382e5"
+  },
+  {
+   "id": "nld-200th-meeting",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "توتنهام وأرسنال: المواجهة رقم 200",
+   "summary": "ديربي شمال لندن النهارده هو اللقاء الرسمي رقم 200 بين الفريقين، بس رقم 192 كديربي لأسباب تاريخية. أرسنال المتصدر بـ30 نقطة وتوتنهام عاشر بـ19.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby"
+  },
+  {
+   "id": "ronaldo-al-nassr-winner",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "رونالدو يسجل هدف الفوز ويقرب من الألف",
+   "summary": "كريستيانو رونالدو سجّل هدف فوز النصر 1-0 على القادسية، وبقى أقرب لرقم الألف هدف في مسيرته.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals"
+  },
+  {
+   "id": "bayern-ulreich-top",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "الحارس التالت أولرايش يطلّع بايرن للصدارة",
+   "summary": "سفين أولرايش، الحارس التالت، كان بطل فوز بايرن الناقص على بادربورن الصاعد 1-0، والفريق رجع لصدارة البوندسليجا.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+  },
+  {
+   "id": "senegal-protest-morocco-awards",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "السنغال تعترض رسمياً على جوايز المغرب",
+   "summary": "الاتحاد السنغالي قدّم شكوى رسمية على الجوايز اللي خدها المغرب في حفل الجوايز القاري السنوي.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50685604/senegal-formally-protest-morocco-wins-awards-ceremony"
+  },
+  {
+   "id": "neymar-at-ease",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "نيمار: مرتاح أكتر بعد المونديال",
+   "summary": "نيمار قال إنه بقى مرتاح أكتر بعد ما خلص كأس العالم وراح ضغط الجدل حوالين اختياره للبرازيل.",
+   "source": "ESPN",
+   "time": "6:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "تشيلسي",
+   "away": "ليفربول",
+   "hs": 3,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "أستون فيلا",
+   "away": "كريستال بالاس",
+   "hs": 3,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "بورنموث",
+   "away": "هال سيتي",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "ليدز",
+   "away": "إبسويتش",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "مانشستر يونايتد",
+   "away": "كوفنتري",
+   "hs": 3,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "نوتنجهام فورست",
+   "away": "برايتون",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "برينتفورد",
+   "away": "مانشستر سيتي",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "راسينج سانتاندير",
+   "away": "ديبورتيفو لا كورونيا",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "رايو فاييكانو",
+   "away": "ليفانتي",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "فياريال",
+   "away": "ريال سوسيداد",
+   "hs": 3,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "برشلونة",
+   "away": "سيلتا فيجو",
+   "hs": 4,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أوساسونا",
+   "away": "إلتشي",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "إيفرتون",
+   "away": "فولهام",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "نيوكاسل",
+   "away": "سندرلاند",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أتلتيك بلباو",
+   "away": "ريال مدريد",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "توتنهام",
+   "away": "أرسنال",
+   "status": "scheduled",
+   "time": "6:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "خيتافي",
+   "away": "فالنسيا",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أتلتيكو مدريد",
+   "away": "ريال بيتيس",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 30
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 36
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · ديربي شمال لندن",
+  "time": "6:30 م",
+  "home": "توتنهام",
+  "homeCode": "TOT",
+  "homeColor": "#132257",
+  "homeNote": "المركز 10 · 19 نقطة",
+  "away": "أرسنال",
+  "awayCode": "ARS",
+  "awayColor": "#DB0007",
+  "awayNote": "المتصدر · 30 نقطة"
+ },
+ "updatedLabel": "الأحد 9:01 ص"
+}
