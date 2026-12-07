@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-07",
+ "label": "الاتنين 7 ديسمبر",
+ "short": "الاتنين 7",
+ "pressers": [],
+ "news": [
+  {
+   "id": "spurs-arsenal-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "جابرييل ينقذ أرسنال في ديربي شمال لندن",
+   "summary": "توتنهام اتقدم بهدف كودوس في الدقيقة 37، وجابرييل عادل براسية من فاول رايس في الدقيقة 74. أرسنال لسه متصدر بفارق 4 نقط عن سيتي، بس دي رابع تعادل له على التوالي.",
+   "source": "ESPN",
+   "time": "8:40 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879209"
+  },
+  {
+   "id": "athletic-real-madrid",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد بعشرة لاعيبة يتعادل في بلباو",
+   "summary": "تشواميني اتطرد قبل نهاية الشوط الأول، لابورت سجل لأتلتيك في الدقيقة 50 وهويسن رد بعدها بـ6 دقايق. مدريد بقى على بعد 8 نقط من برشلونة المتصدر.",
+   "source": "ESPN",
+   "time": "7:50 م",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401882785"
+  },
+  {
+   "id": "atletico-betis-thriller",
+   "comp": "الدوري الإسباني",
+   "color": "#C8102E",
+   "title": "مجنونة في مدريد: بيتيس يكسب أتلتيكو 6-5",
+   "summary": "11 هدف في ماتش واحد، وعبد الصمد الزلزولي جاب هدف الفوز لبيتيس في الآخر وسجل مرتين. أتلتيكو فضل تالت بـ34 نقطة وبيتيس قرّب منه.",
+   "source": "Sky Sports",
+   "time": "11:55 م",
+   "url": "https://www.skysports.com/la-liga-scores-fixtures"
+  },
+  {
+   "id": "tyne-wear-derby",
+   "comp": "الدوري الإنجليزي",
+   "color": "#EB172B",
+   "title": "سندرلاند يكسب ديربي الشمال في نيوكاسل",
+   "summary": "ترَي هيوم سجل من ركلة جزا في الشوط الأول، ونيوكاسل كمّل بعشرة بعد طرد ديديتش. سندرلاند طلع فوق مانشستر يونايتد في الترتيب.",
+   "source": "NBC Sports",
+   "time": "5:10 م",
+   "url": "https://www.nbcsports.com/soccer/live/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6"
+  },
+  {
+   "id": "premier-league-table",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "ترتيب البريميرليج بعد الجولة 14",
+   "summary": "أرسنال 31 نقطة، سيتي 27، ليفربول 25 بعد خسارته من تشيلسي 3-0، وبرايتون رابع بـ24. يونايتد في المركز 19 بـ11 نقطة.",
+   "source": "World in Sport",
+   "time": "9:00 م",
+   "url": "https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/"
+  },
+  {
+   "id": "ucl-md6-preview",
+   "comp": "أوروبا",
+   "color": "#A50044",
+   "title": "أسبوع نار في دوري الأبطال",
+   "summary": "برشلونة يستقبل مانشستر سيتي بكرة التلات، وأرسنال يقابل ريال مدريد المتصدر (15 نقطة) يوم الأربع، وأتلتيكو يروح لـPSV وهو في المركز 18.",
+   "source": "FC Barcelona",
+   "time": "10:00 ص",
+   "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027"
+  },
+  {
+   "id": "endrick-milan",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: ميلان عايز إندريك في يناير",
+   "summary": "حسب فابريزيو رومانو، ميلان مستعد يدفع لحد 80 مليون يورو أو ياخده إعارة، بس مورينيو عايزه يكمّل الموسم في مدريد.",
+   "source": "Football Transfers",
+   "time": "8:31 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+  },
+  {
+   "id": "wharton-arsenal",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "شائعة: أرسنال يزوّد الضغط على وارتون",
+   "summary": "حسب CaughtOffside، كريستال بالاس عايز حوالي 90 مليون يورو في لاعب الوسط اللي عنده 22 سنة، وأرسنال من أقوى المرشحين لصيف 2027.",
+   "source": "Football Transfers",
+   "time": "8:01 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-news-updates-gossip-virgil-van-dijk-liverpool-chelsea-adam-wharton-crystal-palace-arsenal-7-december"
+  },
+  {
+   "id": "van-dijk-stay",
+   "comp": "سوق الانتقالات",
+   "color": "#C8102E",
+   "title": "شائعة: فان دايك عايز يفضل في ليفربول",
+   "summary": "حسب Football Insider، القائد اللي عقده بيخلص آخر الموسم مستعد يجدد لو النادي اتحرك، رغم ربطه بتشيلسي وميلان.",
+   "source": "Football Transfers",
+   "time": "8:01 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-news-updates-gossip-virgil-van-dijk-liverpool-chelsea-adam-wharton-crystal-palace-arsenal-7-december"
+  },
+  {
+   "id": "estevao-untouchable",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "تشيلسي: إستيفاو مش للبيع",
+   "summary": "حسب رومانو، تشيلسي مش هيبيع البرازيلي الصغير رغم متابعة برشلونة وباريس، وممكن يفتح معاه كلام تجديد قريب.",
+   "source": "Football Transfers",
+   "time": "8:01 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-news-updates-gossip-virgil-van-dijk-liverpool-chelsea-adam-wharton-crystal-palace-arsenal-7-december"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "توتنهام",
+   "away": "أرسنال",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "نيوكاسل",
+   "away": "سندرلاند",
+   "hs": 0,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 14",
+   "home": "إيفرتون",
+   "away": "فولهام",
+   "hs": 2,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أتلتيك بلباو",
+   "away": "ريال مدريد",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أتلتيكو مدريد",
+   "away": "ريال بيتيس",
+   "hs": 5,
+   "as": 6,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "خيتافي",
+   "away": "فالنسيا",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "أوساسونا",
+   "away": "إلتشي",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "إشبيلية",
+   "away": "مالقة",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 30
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "ماتش الليلة · الدوري الإسباني",
+  "time": "10:00 م",
+  "home": "إشبيلية",
+  "homeCode": "SEV",
+  "homeColor": "#D81E05",
+  "homeNote": "الجولة 15",
+  "away": "مالقة",
+  "awayCode": "MAL",
+  "awayColor": "#0B5EA8",
+  "awayNote": "الجولة 15"
+ },
+ "updatedLabel": "الاتنين 9:20 ص"
+}
