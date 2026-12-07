@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T20:20:00+02:00",
- "updatedLabel": "الأحد 8:20 م",
+ "updated": "2026-12-07T12:20:00+02:00",
+ "updatedLabel": "الاتنين 12:20 م",
  "items": [
   {
    "id": "brahim-renewal-rma",
@@ -868,40 +868,6 @@
     {
      "name": "Fabrizio Romano (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-lewis-hall-man-utd-declan-rice-arsenal-jj-gabriel-real-madrid"
-    }
-   ],
-   "updatedLabel": "23 نوفمبر"
-  },
-  {
-   "id": "araujo-new-liv",
-   "player": "رونالد أراوخو",
-   "position": "مدافع",
-   "age": 27,
-   "from": "برشلونة",
-   "fromColor": "#A50044",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "أراوخو بيلعب في ليفربول إعارة من برشلونة، وفيه خيار شراء نهائي بحوالي 55 مليون يورو. رومانو بيقول إن ليفربول مش هياخد أي قرار لا في نوفمبر ولا ديسمبر وغالباً ولا يناير، والكلام عن صفقة قريبة مجرد تكهنات. القرار هيتحدد في 2027 وبالتفاوض مع برشلونة.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "ماركا: ليفربول عنده خيار شراء أراوخو نهائياً بـ55 مليون يورو"
-    },
-    {
-     "date": "15 نوفمبر",
-     "text": "رومانو: ليفربول مش هيقرر دلوقتي، والقرار في 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-malo-gusto-chelsea-man-utd-ronald-araujo-liverpool-kevin-de-bruyne-napoli"
     }
    ],
    "updatedLabel": "23 نوفمبر"
