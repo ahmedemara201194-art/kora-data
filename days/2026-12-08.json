@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-08",
+ "label": "التلات 8 ديسمبر",
+ "short": "التلات 8",
+ "pressers": [],
+ "news": [
+  {
+   "id": "sevilla-malaga-rout",
+   "comp": "الدوري الإسباني",
+   "color": "#D81E05",
+   "title": "إشبيلية يكتسح مالقة 6-1",
+   "summary": "روبين فارجاس سجل مرتين وفوفانا وسواسو وبيكي وإيساك روميرو كمّلوا الحفلة في سانشيث بيثخوان. إشبيلية بقى خامس بـ25 نقطة، ومالقة لسه في القاع من غير ولا فوز.",
+   "source": "Sevilla FC",
+   "time": "11:55 م",
+   "url": "https://sevillafc.es/actualidad/noticias/partido-directo-sevilla-malaga-laliga-2026-2027"
+  },
+  {
+   "id": "barca-city-preview",
+   "comp": "أوروبا",
+   "color": "#A50044",
+   "title": "برشلونة وسيتي الليلة.. ومن غير بيدري ولامين",
+   "summary": "بيدري برا بإصابة خفيفة في الضامة، ولامين يامال مش راجع قبل يناير. برشلونة رابع في دوري الأبطال بـ12 نقطة، وسيتي تامن بـ10 نقط وعلى حافة التأهل المباشر.",
+   "source": "Goal",
+   "time": "8:33 ص",
+   "url": "https://www.goal.com/en/news/barcelona-manchester-city-uefa-champions-league-preview/bltc914bd228dc747fd"
+  },
+  {
+   "id": "flick-haaland",
+   "comp": "أوروبا",
+   "color": "#A50044",
+   "title": "فليك: هنلعب بطريقتنا قدام أي حد",
+   "summary": "مدرب برشلونة شاد على سيتي وقال عن هالاند إنه \"one of the best in the world\"، بس أكد إن الفريق مش هيغيّر أسلوبه الهجومي. ده الماتش رقم 50 لفليك في دوري الأبطال.",
+   "source": "Yahoo Sports",
+   "time": "7:18 م",
+   "url": "https://sports.yahoo.com/soccer/articles/flick-hails-city-haaland-says-171832049.html"
+  },
+  {
+   "id": "mbappe-doubt",
+   "comp": "أوروبا",
+   "color": "#FEBE10",
+   "title": "مبابي اتمرن لوحده.. ومشاركته قدام أرسنال مش مضمونة",
+   "summary": "مبابي اشتغل جوه الصالة بدل التمرين الجماعي بسبب مشكلة عضلية، ومورينيو قال إن مفيش ضمانات. أسينسيو ورودريجو كمان برا ماتش الأربع في الإمارات.",
+   "source": "Real Madrid",
+   "time": "2:48 م",
+   "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-07-12-2026"
+  },
+  {
+   "id": "arteta-madrid",
+   "comp": "أوروبا",
+   "color": "#DB0007",
+   "title": "أرتيتا: مدريد أحسن فرصة نكسر سلسلة التعادلات",
+   "summary": "بعد خامس تعادل على التوالي، أرتيتا شايف إن الفوز على ريال مدريد هيرجّع الثقة. أرسنال كسب مدريد في المواجهتين الإقصائيتين اللي فاتوا (2006 و2025).",
+   "source": "ESPN",
+   "time": "4:07 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle"
+  },
+  {
+   "id": "ucl-tuesday",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "ليلة أوروبية مليانة: يونايتد وفيلا وبايرن",
+   "summary": "غير برشلونة وسيتي، مانشستر يونايتد يستقبل لايبزيج وأستون فيلا يقابل باريس، وفياريال بيلعب بدري مع صباح الأذربيجاني الساعة 7:45. كل ده في الجولة السادسة من مرحلة الدوري.",
+   "source": "UEFA",
+   "time": "10:00 ص",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+  },
+  {
+   "id": "city-report",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "تقرير الـ958 صفحة يكشف تفاصيل قضية سيتي",
+   "summary": "البريميرليج نشر التقرير الكامل للجنة المستقلة، وفيه إن الرئيس التنفيذي سوريانو حاول تضليل اللجنة. سيتي مستأنف، والقرار متوقع في السنة الجديدة قبل تحديد العقوبات.",
+   "source": "ESPN",
+   "time": "2:09 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report"
+  },
+  {
+   "id": "zirkzee-napoli",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "شائعة: زيركزي موافق على نابولي في يناير",
+   "summary": "حسب جريدة Il Roma الإيطالية، مهاجم مانشستر يونايتد وافق على الانتقال لنابولي في الميركاتو الشتوي. ويونايتد كمان بيبص على باتورينا لاعب كومو اللي قيمته 80 مليون يورو حسب TEAMtalk.",
+   "source": "Football Transfers",
+   "time": "8:02 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-8-december-arsenal-chelsea-man-utd-martin-baturina-joshua-zirkzee-trent-alexander-arnold"
+  },
+  {
+   "id": "vinicius-cope",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: فينيسيوس مفتوح للعروض في يناير",
+   "summary": "حسب إذاعة COPE الإسبانية، فينيسيوس مستعد يسمع عروض في يناير والرقم المطروح حوالي 130 مليون يورو. وتشيلسي حاطط ترينت ألكسندر-أرنولد في قايمة يناير.",
+   "source": "Football Transfers",
+   "time": "8:02 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-8-december-arsenal-chelsea-man-utd-martin-baturina-joshua-zirkzee-trent-alexander-arnold"
+  },
+  {
+   "id": "arsenal-cisse",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "شائعة: أرسنال عينه على سيسيه ونوسا",
+   "summary": "حسب Sky Sports، أرسنال مهتم بجد بألفادجو سيسيه لاعب ميلان، وCaughtOffside بتقول إن أنطونيو نوسا جناح لايبزيج هو الهدف الأقرب في يناير.",
+   "source": "Football Transfers",
+   "time": "8:02 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-8-december-arsenal-chelsea-man-utd-martin-baturina-joshua-zirkzee-trent-alexander-arnold"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإسباني · الجولة 15",
+   "home": "إشبيلية",
+   "away": "مالقة",
+   "hs": 6,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "برشلونة",
+   "away": "مانشستر سيتي",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "مانشستر يونايتد",
+   "away": "لايبزيج",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أستون فيلا",
+   "away": "باريس سان جيرمان",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بايرن ميونخ",
+   "away": "سلافيا براغ",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "نابولي",
+   "away": "كلوب بروج",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "روما",
+   "away": "سبورتنج لشبونة",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أيك أثينا",
+   "away": "جالطة سراي",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "فياريال",
+   "away": "صباح",
+   "status": "scheduled",
+   "time": "7:45 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "فايكينج",
+   "away": "فينورد",
+   "status": "scheduled",
+   "time": "7:45 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 30
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · دوري الأبطال",
+  "time": "10:00 م",
+  "home": "برشلونة",
+  "homeCode": "BAR",
+  "homeColor": "#A50044",
+  "homeNote": "الرابع · 12 نقطة",
+  "away": "مانشستر سيتي",
+  "awayCode": "MCI",
+  "awayColor": "#6CABDD",
+  "awayNote": "التامن · 10 نقط"
+ },
+ "updatedLabel": "التلات 9:00 ص"
+}
