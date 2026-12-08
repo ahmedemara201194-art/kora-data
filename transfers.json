@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-07T20:15:00+02:00",
- "updatedLabel": "الاتنين 8:15 م",
+ "updated": "2026-12-08T12:15:00+02:00",
+ "updatedLabel": "التلات 12:15 م",
  "items": [
+  {
+   "id": "valverde-renewal-rma",
+   "player": "فيدي فالفيردي",
+   "position": "وسط",
+   "age": 28,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "official",
+   "summary": "ريال مدريد أعلن رسمياً يوم 4 ديسمبر تمديد عقد الكابتن فيدي فالفيردي لحد 30 يونيو 2031 بدل 2029. الأوروجوياني جه مدريد سنة 2016 وهو عنده 18 سنة، ولعب 390 ماتش وجاب 45 جول وكسب 14 بطولة منهم دوري أبطال مرتين. النادي ماأعلنش الراتب ولا الشرط الجزائي. فاضل تجديد بيلينجهام.",
+   "timeline": [
+    {
+     "date": "20 نوفمبر",
+     "text": "AS ورومانو: اتفاق نهائي على التجديد لحد 2031"
+    },
+    {
+     "date": "4 ديسمبر",
+     "text": "FootballTransfers: مدريد ضمن بقاء الكابتن بعقد لحد 2031"
+    },
+    {
+     "date": "4 ديسمبر",
+     "text": "ريال مدريد يعلن رسمياً التجديد لحد 2031"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ريال مدريد (رسمي)",
+     "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-valverde-04-12-2026"
+    },
+    {
+     "name": "AS + Fabrizio Romano (عبر AfricaSoccer)",
+     "url": "https://africasoccer.com/real-madrid-make-federico-valverde-a-cornerstone-of-their-plans-with-deal-to-2031/"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-secure-captain-fede-valverde-on-new-deal-until-2031"
+    }
+   ],
+   "updatedLabel": "8 ديسمبر"
+  },
   {
    "id": "brahim-renewal-rma",
    "player": "إبراهيم دياز",
@@ -31,40 +73,6 @@
     }
    ],
    "updatedLabel": "5 ديسمبر"
-  },
-  {
-   "id": "valverde-renewal-rma",
-   "player": "فيدي فالفيردي",
-   "position": "وسط",
-   "age": 28,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "advanced",
-   "summary": "كابتن ريال مدريد وصل لاتفاق نهائي على تمديد عقده لحد 30 يونيو 2031 حسب جريدة AS، ورومانو أكّد إن الاتفاق خلص. عقده الحالي كان لحد 2029. التقارير بتقول إنه هيبقى من أعلى اللاعبين أجراً في الفريق، بس الأرقام مش معروفة. فاضل الإعلان الرسمي من النادي، زي بيلينجهام.",
-   "timeline": [
-    {
-     "date": "20 نوفمبر",
-     "text": "AS ورومانو: اتفاق نهائي على التجديد لحد 2031"
-    },
-    {
-     "date": "4 ديسمبر",
-     "text": "FootballTransfers: مدريد ضمن بقاء الكابتن بعقد لحد 2031"
-    }
-   ],
-   "sources": [
-    {
-     "name": "AS + Fabrizio Romano (عبر AfricaSoccer)",
-     "url": "https://africasoccer.com/real-madrid-make-federico-valverde-a-cornerstone-of-their-plans-with-deal-to-2031/"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-secure-captain-fede-valverde-on-new-deal-until-2031"
-    }
-   ],
-   "updatedLabel": "4 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -415,24 +423,32 @@
    "age": 23,
    "from": "برشلونة",
    "fromColor": "#A50044",
-   "to": "غير محدد (إيطاليا/إنجلترا/فرنسا)",
+   "to": "غير محدد (مانشستر يونايتد / ليفربول / روما)",
    "toColor": "#555555",
    "fee": "",
    "status": "talks",
-   "summary": "رومانو بيقول إن خروج بالدي من برشلونة في يناير احتمال جدّي وملموس، وفيه أندية من إيطاليا وإنجلترا وفرنسا. في الصيف برشلونة كان عايز حوالي 50-55 مليون يورو. مفيش عرض رسمي معروف لحد دلوقتي.",
+   "summary": "رومانو رجع أكّد يوم 6 ديسمبر إن لسه فيه احتمالات لخروج بالدي من برشلونة في يناير. مانشستر يونايتد وليفربول وروما اتربطوا بيه، وقيمته حسب التقارير حوالي 40 مليون يورو. في الصيف برشلونة كان طالب 50-55 مليون. مفيش عرض رسمي معروف لحد دلوقتي.",
    "timeline": [
     {
      "date": "18 نوفمبر",
      "text": "رومانو: خروج بالدي في يناير جدّي"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
     }
    ],
    "sources": [
     {
      "name": "Fabrizio Romano (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
     }
    ],
-   "updatedLabel": "20 نوفمبر"
+   "updatedLabel": "8 ديسمبر"
   },
   {
    "id": "bruno-exit-mun",
@@ -917,7 +933,7 @@
    "toColor": "#034694",
    "fee": "",
    "status": "rumour",
-   "summary": "سكوت من أهم أسماء سوق يناير: سكاي سبورتس بتقول إن أرسنال وتشيلسي وليفربول التلاتة عايزينه، وإن بورنموث ممكن يطلب لحد 100 مليون إسترليني شاملة المتغيرات. iNews قالت قبل كده إن أرسنال كلّم بورنموث بس ممكن يستنى للصيف. لحد دلوقتي مفيش عرض رسمي.",
+   "summary": "تشيلسي بيضغط عشان يخطف سكوت وبقى المرشح الأول حسب Football Insider، بس بورنموث عايز يقفل الباب قدام أي عروض في يناير بعد ما رفض كذا عرض في الصيف. سكاي قالت قبل كده إن أرسنال وليفربول كمان في السباق وإن بورنموث ممكن يطلب لحد 100 مليون إسترليني شاملة المتغيرات. مفيش عرض رسمي لحد دلوقتي.",
    "timeline": [
     {
      "date": "12 نوفمبر",
@@ -926,6 +942,10 @@
     {
      "date": "18 نوفمبر",
      "text": "سكاي: أرسنال وتشيلسي وليفربول في السباق، وبورنموث ممكن يطلب لحد 100 مليون إسترليني"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "Football Insider: تشيلسي المرشح الأول، وبورنموث عايز يرفض عروض يناير"
     }
    ],
    "sources": [
@@ -936,9 +956,13 @@
     {
      "name": "Sky Sports",
      "url": "https://www.skysports.com/football/news/13613290"
+    },
+    {
+     "name": "Football Insider (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
     }
    ],
-   "updatedLabel": "22 نوفمبر"
+   "updatedLabel": "8 ديسمبر"
   },
   {
    "id": "vuskovic-new-liv",
@@ -991,6 +1015,36 @@
     }
    ],
    "updatedLabel": "17 نوفمبر"
+  },
+  {
+   "id": "endrick-new-mil",
+   "player": "إندريك",
+   "position": "مهاجم",
+   "age": 20,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ميلان",
+   "toColor": "#FB090B",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو بيقول إن ميلان مستعد يعمل أي حاجة عشان ياخد إندريك، والتقارير بتتكلم إنه ممكن يدفع لحد 80 مليون يورو سواء إعارة أو بيع نهائي. ريال مدريد لسه متردد ومش عايز يفرّط في البرازيلي. أرسنال وتشيلسي اتربطوا بيه برضه، ومفيش عرض رسمي معلن.",
+   "timeline": [
+    {
+     "date": "15 نوفمبر",
+     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    }
+   ],
+   "updatedLabel": "8 ديسمبر"
   }
  ]
 }
