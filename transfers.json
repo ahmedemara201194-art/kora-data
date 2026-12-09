@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T12:15:00+02:00",
- "updatedLabel": "الأربع 12:15 م",
+ "updated": "2026-12-09T20:15:00+02:00",
+ "updatedLabel": "الأربع 8:15 م",
  "items": [
   {
    "id": "valverde-renewal-rma",
@@ -817,11 +817,11 @@
    "age": 35,
    "from": "ليفربول",
    "fromColor": "#C8102E",
-   "to": "ميلان",
-   "toColor": "#FB090B",
+   "to": "غير محدد (ميلان / تشيلسي)",
+   "toColor": "#555555",
    "fee": "",
    "status": "rumour",
-   "summary": "تقارير بتقول إن ميلان حط فان دايك في قايمة المرشحين لتدعيم الدفاع، وطرابزون سبور كمان. وفيه كلام إن اسمه اتعرض على برشلونة. مفيش مفاوضات مؤكدة، والكلام لسه في إطار الشائعات.",
+   "summary": "فان دايك عقده بيخلص صيف 2027، واسمه اتربط بميلان وتشيلسي، وAS قالت إنه بيتعرض على أندية تانية. بس تقرير يوم 6 ديسمبر بيقول إنه مبسوط في ليفربول ومستعد يجدد لو النادي أظهر رغبة. مفيش مفاوضات مؤكدة مع أي نادي، والكلام لسه شائعات.",
    "timeline": [
     {
      "date": "30 نوفمبر",
@@ -830,6 +830,10 @@
     {
      "date": "1 ديسمبر",
      "text": "ESPN: ميلان بيفكر في ضربة لفان دايك"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "Football Insider: فان دايك مستعد يجدد لو ليفربول عايزه، وتشيلسي دخل الصورة"
     }
    ],
    "sources": [
@@ -840,9 +844,13 @@
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espnwilmington.com/2026/12/01/transfer-rumors-news-ac-milan-eye-swoop-for-van-dijk-fernandes/"
+    },
+    {
+     "name": "FootballTransfers (عن Football Insider)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-news-updates-gossip-virgil-van-dijk-liverpool-chelsea-adam-wharton-crystal-palace-arsenal-7-december"
     }
    ],
-   "updatedLabel": "2 ديسمبر"
+   "updatedLabel": "9 ديسمبر"
   },
   {
    "id": "garnacho-exit-che",
