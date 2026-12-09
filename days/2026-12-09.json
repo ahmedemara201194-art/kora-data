@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-09",
+ "label": "الأربع 9 ديسمبر",
+ "short": "الأربع 9",
+ "pressers": [],
+ "news": [
+  {
+   "id": "barca-beat-city",
+   "comp": "أوروبا",
+   "color": "#A50044",
+   "title": "برشلونة يقلب على سيتي 2-1 ويتصدر",
+   "summary": "فيرمين لوبيز فتح التسجيل، هالاند عادل براسية، ورافينيا جاب هدف الفوز. برشلونة عدّى ريال مدريد وبقى على قمة مرحلة الدوري، وسيتي أزمته مستمرة.",
+   "source": "UEFA",
+   "time": "11:23 م",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  },
+  {
+   "id": "slavia-stun-bayern",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "مفاجأة الليلة: سلافيا براغ يضرب بايرن 5-3 في ميونخ",
+   "summary": "ماتش مجنون فيه 8 أهداف، يوراسيك جاب جوزين. أول فوز لسلافيا في دوري الأبطال من 19 سنة، وأول فوز ليه برا أرضه في البطولة.",
+   "source": "UEFA",
+   "time": "11:23 م",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  },
+  {
+   "id": "united-leipzig-draw",
+   "comp": "أوروبا",
+   "color": "#DA291C",
+   "title": "يونايتد يتعادل مع لايبزيج 1-1",
+   "summary": "ماسون ماونت سجل ورِيدله باكو عادل في الشوط التاني. يونايتد لسه مكسبش ولا ماتش في دوري الأبطال تحت قيادة بوكيتينو.",
+   "source": "UEFA",
+   "time": "11:23 م",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  },
+  {
+   "id": "villa-psg-draw",
+   "comp": "أوروبا",
+   "color": "#670E36",
+   "title": "جوريتسكا يسجل من نص ملعبه.. وفيلا وباريس 1-1",
+   "summary": "جوريتسكا جاب هدف من نص ملعب فيلا، وباتشو أنقذ باريس براسية متأخرة. وفي باقي الماتشات: نابولي كسب بروج 2-1، وروما وسبورتنج 0-0.",
+   "source": "UEFA",
+   "time": "11:23 م",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/"
+  },
+  {
+   "id": "arsenal-madrid-preview",
+   "comp": "أوروبا",
+   "color": "#DB0007",
+   "title": "أرسنال وريال مدريد الليلة في الإمارات",
+   "summary": "مبابي في قايمة مدريد بعد ما اشتكى من عضلة رجله الشمال، وأرسنال من غير ساكا وزوبيميندي. مدريد كسب أول 5 ماتشات، وأرسنال متعادل في آخر 5 ماتشات.",
+   "source": "Arsenal.com",
+   "time": "8:53 م",
+   "url": "https://www.nowarsenal.com/fixtures/arsenal-v-real-madrid-preview-team-news-injury-latest-and-key-stats/"
+  },
+  {
+   "id": "rice-new-contract",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "رايس يجدد مع أرسنال لسنين طويلة",
+   "summary": "أرسنال أعلن عقد جديد طويل لديكلان رايس، وحسب ESPN العقد لحد 2031 مع سنة اختيارية. رايس لعب 175 ماتش مع النادي.",
+   "source": "ESPN",
+   "time": "12:00 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league"
+  },
+  {
+   "id": "alisson-contract-talks",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "أليسون: عايز أكمل مع ليفربول",
+   "summary": "الحارس البرازيلي أكد إن المفاوضات شغالة على عقد جديد، وعقده الحالي بيخلص في يونيو. ليفربول يستضيف بورتو الليلة في دوري الأبطال.",
+   "source": "ESPN",
+   "time": "4:51 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league"
+  },
+  {
+   "id": "perez-achilles-surgery",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "فلورنتينو بيريز عمل عملية في وتر أكيلس",
+   "summary": "رئيس ريال مدريد عمل جراحة ناجحة بعد قطع في وتر أكيلس وخرج من المستشفى، والتعافي في البيت من أسبوعين لـ3. ومش هيسافر مع الفريق للندن.",
+   "source": "ESPN",
+   "time": "1:26 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles"
+  },
+  {
+   "id": "fa-cup-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "قرعة كاس إنجلترا: تشيلسي ضد يونايتد",
+   "summary": "قرعة الدور التالت حطت مانشستر يونايتد قدام تشيلسي في ماتش ناري، وليفربول هيواجه نوتنجهام فورست.",
+   "source": "ESPN",
+   "time": "5:05 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea"
+  },
+  {
+   "id": "vinicius-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: مدريد ممكن يبيع فينيسيوس في يناير",
+   "summary": "تقارير بتقول إن ريال مدريد هيوافق على رحيل فينيسيوس لو جاله عرض بـ130 مليون يورو، واسم أرسنال بيتردد. لسه كلام صحافة مش رسمي.",
+   "source": "ESPN",
+   "time": "11:22 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal"
+  },
+  {
+   "id": "messi-miami-2027",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ميسي مكمل مع إنتر ميامي في 2027",
+   "summary": "ميسي أكد إنه هيلعب موسم 2027 مع ميامي وعينه على لقبين، واتكلم إن السنة كانت صعبة عليه بعد وفاة والده في أغسطس.",
+   "source": "ESPN",
+   "time": "3:20 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season"
+  }
+ ],
+ "results": [
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "فياريال",
+   "away": "صباح",
+   "hs": 4,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "فايكينج",
+   "away": "فينورد",
+   "hs": 3,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بايرن ميونخ",
+   "away": "سلافيا براغ",
+   "hs": 3,
+   "as": 5,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "برشلونة",
+   "away": "مانشستر سيتي",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "مانشستر يونايتد",
+   "away": "لايبزيج",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أستون فيلا",
+   "away": "باريس سان جيرمان",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "نابولي",
+   "away": "كلوب بروج",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "روما",
+   "away": "سبورتنج لشبونة",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أيك أثينا",
+   "away": "جالطة سراي",
+   "hs": 3,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "ريال بيتيس",
+   "away": "كومو",
+   "status": "scheduled",
+   "time": "7:45 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "سلوفان براتيسلافا",
+   "away": "شاختار دونيتسك",
+   "status": "scheduled",
+   "time": "7:45 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أرسنال",
+   "away": "ريال مدريد",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "ليفربول",
+   "away": "بورتو",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بي إس في أيندهوفن",
+   "away": "أتلتيكو مدريد",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بوروسيا دورتموند",
+   "away": "إنتر ميلان",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "شتوتجارت",
+   "away": "ليل",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "لانس",
+   "away": "بودو جليمت",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "لاسك",
+   "away": "فنربخشة",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 30
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · دوري الأبطال",
+  "time": "10:00 م",
+  "home": "أرسنال",
+  "homeCode": "ARS",
+  "homeColor": "#DB0007",
+  "homeNote": "السابع · 11 نقطة",
+  "away": "ريال مدريد",
+  "awayCode": "RMA",
+  "awayColor": "#FEBE10",
+  "awayNote": "التاني · 15 نقطة"
+ },
+ "updatedLabel": "الأربع 9:00 ص"
+}
