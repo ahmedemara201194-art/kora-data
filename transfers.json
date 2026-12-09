@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T20:15:00+02:00",
- "updatedLabel": "التلات 8:15 م",
+ "updated": "2026-12-09T12:15:00+02:00",
+ "updatedLabel": "الأربع 12:15 م",
  "items": [
   {
    "id": "valverde-renewal-rma",
@@ -699,7 +699,7 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "أرسنال بيدوّر على جناح شمال، ونوسا على رأس القايمة جنب كيفن شاده. تقارير بتقول إن اللاعب نفسه موافق على النقلة، بس Bulinews بيقول إن لايبزيج مش ناوي يبيعه في يناير وعايزه يكمّل لحد الصيف على الأقل، وممكن يطلب أكتر من 80 مليون يورو. عقده لحد 2029. يعني لو حصلت، الأقرب في الصيف.",
+   "summary": "أرسنال عايز جناح شمال جديد، ونوسا اسم أساسي في القايمة. BBC قالت إن أرتيتا وبيرتا قعدوا مع جوش كرونكي وناقشوا تدعيم الهجوم، وسكاي والإندبندنت أكدوا إن الاهتمام حقيقي. بس لايبزيج مش عايز يبيع في يناير، والأرقام اللي بتتقال بين 80 و100 مليون يورو. نوسا نفسه قال للديلي ميل إنه مبسوط في ألمانيا. مفيش عرض رسمي لحد دلوقتي.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -712,6 +712,14 @@
     {
      "date": "1 ديسمبر",
      "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
+    },
+    {
+     "date": "2 ديسمبر",
+     "text": "BBC: اجتماع أرتيتا وبيرتا مع كرونكي، وسكاي والإندبندنت: الاهتمام بنوسا حقيقي"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "نوسا للديلي ميل: مبسوط هنا في ألمانيا، ولايبزيج رافض البيع في يناير"
     }
    ],
    "sources": [
@@ -722,9 +730,17 @@
     {
      "name": "Bulinews",
      "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
+    },
+    {
+     "name": "FootballTransfers (عن BBC وSky وThe Independent)",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-today-arteta-plan-revealed-as-nusa-paz-messages-land"
+    },
+    {
+     "name": "Daily Mail (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-antonio-nusa-rb-leipzig-official-message-january-2027"
     }
    ],
-   "updatedLabel": "2 ديسمبر"
+   "updatedLabel": "9 ديسمبر"
   },
   {
    "id": "ngumoha-new-bay",
@@ -855,40 +871,6 @@
    "updatedLabel": "2 ديسمبر"
   },
   {
-   "id": "porro-new-bar",
-   "player": "بيدرو بورو",
-   "position": "ظهير يمين",
-   "age": 27,
-   "from": "توتنهام",
-   "fromColor": "#132257",
-   "to": "برشلونة",
-   "toColor": "#A50044",
-   "fee": "",
-   "status": "rumour",
-   "summary": "صحيفة Sport قالت إن برشلونة حاطط بورو في دماغه للصيف وممكن يدفع لحد 50 مليون يورو، وتوتنهام مقيّمه بحوالي 70 مليون. بس فابريزيو رومانو نفى تماماً وقال إن مفيش أي حاجة شغالة مع برشلونة، وإن بورو مش هيمشي في يناير وكان مجدد عقده من كام شهر. يعني الخبر ضعيف جداً لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "Sport: برشلونة بيفكر في بورو للصيف، وفجوة في التقييم مع توتنهام"
-    },
-    {
-     "date": "17 نوفمبر",
-     "text": "رومانو: مفيش أي حاجة مع برشلونة والكلام ده مش صحيح"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-lewis-hall-man-utd-declan-rice-arsenal-jj-gabriel-real-madrid"
-    }
-   ],
-   "updatedLabel": "23 نوفمبر"
-  },
-  {
    "id": "bassey-new-mun",
    "player": "كالفين باسي",
    "position": "مدافع",
@@ -989,32 +971,6 @@
     }
    ],
    "updatedLabel": "21 نوفمبر"
-  },
-  {
-   "id": "alexander-arnold-exit-rma",
-   "player": "ترينت ألكسندر أرنولد",
-   "position": "ظهير أيمن",
-   "age": 28,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ليفربول / تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "سكاي ألمانيا بتقول إن ريال مدريد مستعد يسمع عروض لترينت، بعد ما تجربته في مدريد ماكانتش ناجحة من ساعة ما وصل الموسم اللي فات. نفس التقرير قلّل من فرص بايرن، وده بيفتح باب رجوعه للبريميرليج. ليفربول وتشيلسي اتربطوا بيه، بس فابريزيو رومانو قلّل من فكرة رجوعه لليفربول. مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "17 نوفمبر",
-     "text": "سكاي ألمانيا: مدريد مفتوح لعروض بيع ترينت، وبايرن مستبعد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Germany (عبر CaughtOffside)",
-     "url": "https://www.caughtoffside.com/2026/11/17/liverpool-and-chelsea-get-trent-alexander-arnold-transfer-boost/"
-    }
-   ],
-   "updatedLabel": "17 نوفمبر"
   },
   {
    "id": "endrick-new-mil",
