@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-10",
+ "label": "الخميس 10 ديسمبر",
+ "short": "الخميس 10",
+ "pressers": [],
+ "news": [
+  {
+   "id": "mbappe-double-arsenal",
+   "comp": "أوروبا",
+   "color": "#FEBE10",
+   "title": "مبابي يهد الإمارات: ريال مدريد 4-2 أرسنال",
+   "summary": "مبابي سجل في أول دقيقتين وزوّد التانية، وديوماندي وبيلينجهام كمّلوا الرباعية قبل الاستراحة. مبابي وصل لـ8 ماتشات متتالية بيسجل في الأبطال وكسر رقم لميسي.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal"
+  },
+  {
+   "id": "mourinho-madrid-perfect",
+   "comp": "أوروبا",
+   "color": "#FEBE10",
+   "title": "مدريد 6 من 6 وأول المتأهلين لدور الـ16",
+   "summary": "مورينيو قال إن الكمال مستحيل بس الفريق ماشي صح أوروبياً، بعد ما ريال مدريد ضمن مكان في الثمانية الأوائل رغم تعثره في الليجا.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league"
+  },
+  {
+   "id": "arteta-nightmare-start",
+   "comp": "أوروبا",
+   "color": "#DB0007",
+   "title": "أرتيتا: البداية دي محدش كان يتخيلها",
+   "summary": "أول هزيمة أوروبية لأرسنال الموسم ده، واستقبل 4 أهداف في شوط أول على أرضه. أرتيتا انتقد غياب الانضباط، وأوديجارد وجيوكيريس سجلوا للجانرز.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league"
+  },
+  {
+   "id": "porto-stun-liverpool",
+   "comp": "أوروبا",
+   "color": "#C8102E",
+   "title": "بورتو يصدم ليفربول 2-1 في أنفيلد",
+   "summary": "فيرتز قدّم ليفربول، وبورتو قلب في آخر 10 دقايق بهدف لبورخا ساينز في الدقيقة 89. تسيميكاس قال إن الفريق كرر نفس الغلطة ولازم يتمرن أكتر.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50735817/kostas-tsimikas-liverpool-porto"
+  },
+  {
+   "id": "pepi-psv-atletico",
+   "comp": "أوروبا",
+   "color": "#C8102E",
+   "title": "أتلتيكو يفرّط في الفوز قدام PSV",
+   "summary": "جريمالدو قدّم أتلتيكو من ركلة جزاء بدري، لكن الأمريكي ريكاردو بيبي خطف التعادل 1-1 قبل النهاية بخمس دقايق.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league"
+  },
+  {
+   "id": "dortmund-inter-late",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "دورتموند يكسب إنتر 2-1 في الوقت الضايع",
+   "summary": "جيراسي سجل من ركلة جزاء، وبايير خطف هدف الفوز في الدقيقة 90+5. دورتموند طلع السادس في مرحلة الدوري.",
+   "source": "MyKhel",
+   "time": "5:53 ص",
+   "url": "https://www.mykhel.com/football/ucl-roundup-real-thrash-arsenal-dortmund-edge-past-inter-porto-stun-liverpool-lens-thrash-bodo-glimt-461319.html"
+  },
+  {
+   "id": "man-united-relegation",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد: الهروب من الهبوط أهم من الأبطال",
+   "summary": "تحليل من ESPN بيقول إن مانشستر يونايتد تحت قيادة بوكيتينو لازم يركز على معركة البقاء في البريميرليج قبل أي حاجة في أوروبا.",
+   "source": "ESPN",
+   "time": "5:17 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino"
+  },
+  {
+   "id": "udogie-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعة: يونايتد وليفربول عينهم على أوديجي",
+   "summary": "حسب جولة شائعات ESPN، الناديين بيدوروا على ظهير شمال، وأوديجي لاعب توتنهام على القايمة. ومعاها كلام عن رجوع واتكينز للبريميرليج.",
+   "source": "ESPN",
+   "time": "10:37 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie"
+  },
+  {
+   "id": "eriksen-retires",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "إريكسن يعتزل في سن 34",
+   "summary": "النجم الدنماركي أعلن اعتزاله، وأكد إن القرار قراره هو ومفيش دكتور طلب منه يبطّل.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark"
+  },
+  {
+   "id": "saudi-foreign-16",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "الدوري السعودي يرفع الأجانب لـ16 لاعب",
+   "summary": "من موسم 2028-29 كل نادي في دوري روشن هيقدر يسجل لحد 16 لاعب أجنبي.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50736918/saudi-pro-league-expand-foreign-players-limit-16-club"
+  },
+  {
+   "id": "messi-barbie",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ميسي بقى ليه عروسة باربي",
+   "summary": "خبر خفيف: عروسة باربي على شكل ليونيل ميسي نزلت الأسواق.",
+   "source": "ESPN",
+   "time": "4:13 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador"
+  }
+ ],
+ "results": [
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "أرسنال",
+   "away": "ريال مدريد",
+   "hs": 2,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "ليفربول",
+   "away": "بورتو",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بي إس في أيندهوفن",
+   "away": "أتلتيكو مدريد",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "بوروسيا دورتموند",
+   "away": "إنتر ميلان",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "لانس",
+   "away": "بودو جليمت",
+   "hs": 4,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "ريال بيتيس",
+   "away": "كومو",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "دوري الأبطال · الجولة 6",
+   "home": "سلوفان براتيسلافا",
+   "away": "شاختار دونيتسك",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 30
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "الخميس 9:10 ص"
+}
