@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T12:15:00+02:00",
- "updatedLabel": "الخميس 12:15 م",
+ "updated": "2026-12-10T20:10:00+02:00",
+ "updatedLabel": "الخميس 8:10 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -365,36 +365,6 @@
    "updatedLabel": "20 نوفمبر"
   },
   {
-   "id": "arteta-renewal-ars",
-   "player": "ميكيل أرتيتا (مدرب)",
-   "position": "مدرب",
-   "age": 44,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "رومانو بيقول إن أرتيتا مضى عقد جديد مع أرسنال من سبتمبر، والإعلان هيطلع بعد فترة التوقف الدولي. مدة العقد مش معروفة. أرسنال بيستعمل الاستقرار ده عشان يجدد لنجومه.",
-   "timeline": [
-    {
-     "date": "سبتمبر",
-     "text": "حسب رومانو: أرتيتا مضى العقد الجديد"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: الإعلان بعد التوقف الدولي"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
-    }
-   ],
-   "updatedLabel": "20 نوفمبر"
-  },
-  {
    "id": "nyoni-renewal-liv",
    "player": "تري نيوني",
    "position": "وسط",
@@ -435,7 +405,7 @@
    "toColor": "#555555",
    "fee": "",
    "status": "talks",
-   "summary": "رومانو رجع أكّد يوم 6 ديسمبر إن لسه فيه احتمالات لخروج بالدي من برشلونة في يناير. مانشستر يونايتد وليفربول وروما اتربطوا بيه، وقيمته حسب التقارير حوالي 40 مليون يورو. في الصيف برشلونة كان طالب 50-55 مليون. مفيش عرض رسمي معروف لحد دلوقتي.",
+   "summary": "رومانو أكّد يوم 6 ديسمبر إن لسه فيه احتمالات لخروج بالدي من برشلونة في يناير، وقيمته حسب التقارير حوالي 40 مليون يورو. مانشستر يونايتد وليفربول وروما اتربطوا بيه. جريدة Sport قالت إن قايمة برشلونة مليانة (25 لاعب) وديكو مش هيجيب مدافع في يناير غير لو حد مشي، وبالدي اسم مطروح عشان يفضّي المكان.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -444,6 +414,10 @@
     {
      "date": "6 ديسمبر",
      "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
     }
    ],
    "sources": [
@@ -454,9 +428,13 @@
     {
      "name": "Fabrizio Romano (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
+    },
+    {
+     "name": "Sport",
+     "url": "https://www.sport.es/es/barca/"
     }
    ],
-   "updatedLabel": "8 ديسمبر"
+   "updatedLabel": "10 ديسمبر"
   },
   {
    "id": "bruno-exit-mun",
@@ -1017,6 +995,40 @@
     }
    ],
    "updatedLabel": "8 ديسمبر"
+  },
+  {
+   "id": "vinicius-new-ars",
+   "player": "فينيسيوس جونيور",
+   "position": "جناح",
+   "age": 26,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "الصحفي الإسباني باكو جونزاليس قال إن ريال مدريد ممكن يوافق يبيع فينيسيوس في يناير لو جاله عرض 130 مليون يورو، وأرسنال هو الاسم الأكتر ارتباطاً بيه من الصيف. بس فيني مجدد عقده رسمياً في أغسطس لحد 2032، ومفيش أي عرض مؤكد من مصدر موثوق لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "6 أغسطس",
+     "text": "ريال مدريد يعلن تجديد عقد فيني لحد 2032"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "باكو جونزاليس: ريال ممكن يبيعه في يناير مقابل 130 مليون يورو"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/49546343/vinicius-junior-agrees-real-madrid-contract-arsenal"
+    },
+    {
+     "name": "TEAMtalk (عن Goal)",
+     "url": "https://www.teamtalk.com/arsenal/real-madrid-approve-e130m-vinicius-junior-sale-january"
+    }
+   ],
+   "updatedLabel": "10 ديسمبر"
   }
  ]
 }
