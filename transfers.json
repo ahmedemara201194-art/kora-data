@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-09T20:15:00+02:00",
- "updatedLabel": "الأربع 8:15 م",
+ "updated": "2026-12-10T12:15:00+02:00",
+ "updatedLabel": "الخميس 12:15 م",
  "items": [
+  {
+   "id": "rice-renewal-ars",
+   "player": "ديكلان رايس",
+   "position": "وسط",
+   "age": 27,
+   "from": "أرسنال",
+   "fromColor": "#EF0107",
+   "to": "أرسنال (تجديد)",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "official",
+   "summary": "أرسنال أعلن رسمياً يوم 8 ديسمبر تجديد عقد ديكلان رايس لحد 2031، مع أوبشن للنادي يمده سنة كمان. عقده القديم كان لحد صيف 2028. حسب سكاي هيبقى أعلى لاعب أجراً في الفريق مع ساكا، والنادي ماأعلنش الراتب. ده أول إعلان رسمي في موجة تجديدات أرسنال، وفاضل رايا وتيمبر وهينكابي وأرتيتا.",
+   "timeline": [
+    {
+     "date": "16 نوفمبر",
+     "text": "سكاي: رايس وافق شفهياً على العقد الجديد"
+    },
+    {
+     "date": "17 نوفمبر",
+     "text": "أورنستين والجارديان: اتفاق على عقد 5 سنين لحد 2031"
+    },
+    {
+     "date": "18 نوفمبر",
+     "text": "رومانو: رايس مضى على العقد الجديد"
+    },
+    {
+     "date": "8 ديسمبر",
+     "text": "أرسنال يعلن رسمياً التجديد لحد 2031 مع أوبشن سنة زيادة"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/12691/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year"
+    },
+    {
+     "name": "The Guardian (عبر Irish Examiner)",
+     "url": "https://www.irishexaminer.com/sport/soccer/arid-41938641.html"
+    },
+    {
+     "name": "David Ornstein / The Athletic (عبر Daily Cannon)",
+     "url": "https://dailycannon.com/2026/11/rice-new-contract-agreed-arsenal/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/10/arsenal-transfer-news-declan-rice-contract-extension-fabrizio-romano"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
+    }
+   ],
+   "updatedLabel": "10 ديسمبر"
+  },
   {
    "id": "valverde-renewal-rma",
    "player": "فيدي فالفيردي",
@@ -195,56 +253,6 @@
     }
    ],
    "updatedLabel": "3 ديسمبر"
-  },
-  {
-   "id": "rice-renewal-ars",
-   "player": "ديكلان رايس",
-   "position": "وسط",
-   "age": 27,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "رايس اتفق على عقد جديد لمدة 5 سنين لحد صيف 2031 حسب أورنستين والجارديان، ورومانو قال إنه مضى الورق فعلاً. هيبقى من أعلى اللاعبين أجراً في أرسنال جنب ساكا. فاضل بس الإعلان الرسمي من النادي.",
-   "timeline": [
-    {
-     "date": "16 نوفمبر",
-     "text": "سكاي: رايس وافق شفهياً على العقد الجديد"
-    },
-    {
-     "date": "17 نوفمبر",
-     "text": "أورنستين والجارديان: اتفاق على عقد 5 سنين لحد 2031"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: رايس مضى على العقد الجديد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Guardian (عبر Irish Examiner)",
-     "url": "https://www.irishexaminer.com/sport/soccer/arid-41938641.html"
-    },
-    {
-     "name": "David Ornstein / The Athletic (عبر Daily Cannon)",
-     "url": "https://dailycannon.com/2026/11/rice-new-contract-agreed-arsenal/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/10/arsenal-transfer-news-declan-rice-contract-extension-fabrizio-romano"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
-    }
-   ],
-   "updatedLabel": "20 نوفمبر"
   },
   {
    "id": "timber-renewal-ars",
