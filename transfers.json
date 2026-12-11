@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:25:00+02:00",
- "updatedLabel": "الجمعة 12:25 م",
+ "updated": "2026-12-11T20:15:00+02:00",
+ "updatedLabel": "الجمعة 8:15 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -253,116 +253,6 @@
     }
    ],
    "updatedLabel": "3 ديسمبر"
-  },
-  {
-   "id": "timber-renewal-ars",
-   "player": "يوريين تيمبر",
-   "position": "ظهير أيمن",
-   "age": 25,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "تيمبر اتفق على عقد محسّن مع أرسنال حسب The Athletic، ورومانو قال \"here we go\" وإن العقد الجديد لحد 2031. عقده القديم كان لحد 2028. التفاصيل المالية مش معروفة، وفاضل الإعلان الرسمي.",
-   "timeline": [
-    {
-     "date": "17 نوفمبر",
-     "text": "تيمبر يلمّح إن التجديد قريب"
-    },
-    {
-     "date": "19 نوفمبر",
-     "text": "The Athletic: تيمبر اتفق على شروط التجديد"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: here we go، العقد لحد 2031"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Athletic (عبر Roundtable)",
-     "url": "https://roundtable.io/sports/soccer/premier-league/arsenal/news/jurrien-timber-agrees-new-arsenal-contract---the-athletic"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
-    }
-   ],
-   "updatedLabel": "20 نوفمبر"
-  },
-  {
-   "id": "raya-renewal-ars",
-   "player": "دافيد رايا",
-   "position": "حارس مرمى",
-   "age": 31,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "سكاي قالت إن رايا قرّب جداً من التجديد، ورومانو أكّد إن الاتفاق خلص وهيمضي قريب جداً على عقد لحد 2030 تقريباً. عقده الحالي بيخلص 2028. أرسنال بيقفل ملفات التجديد ورا بعض، وفاضل التوقيع والإعلان.",
-   "timeline": [
-    {
-     "date": "17 نوفمبر",
-     "text": "سكاي: رايا على وشك التجديد"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: الاتفاق خلص والتوقيع قريب، لحد 2030"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
-    }
-   ],
-   "updatedLabel": "20 نوفمبر"
-  },
-  {
-   "id": "hincapie-renewal-ars",
-   "player": "بييرو إنكابيي",
-   "position": "مدافع",
-   "age": 24,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "سكاي قالت إن إنكابيي قرّب يقفل تجديده، ورومانو بيقول إنه بيمضي على عقد محسّن لحد 2032. رومانو كمان نفى كلام عن تبادل مع برشلونة. فاضل الإعلان الرسمي من أرسنال.",
-   "timeline": [
-    {
-     "date": "17 نوفمبر",
-     "text": "سكاي: إنكابيي قريب من تجديد عقده"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: بيمضي لحد 2032 بشروط أحسن"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
-    }
-   ],
-   "updatedLabel": "20 نوفمبر"
   },
   {
    "id": "nyoni-renewal-liv",
@@ -865,40 +755,6 @@
    "updatedLabel": "2 ديسمبر"
   },
   {
-   "id": "bassey-new-mun",
-   "player": "كالفين باسي",
-   "position": "مدافع",
-   "age": 26,
-   "from": "فولهام",
-   "fromColor": "#000000",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "مانشستر يونايتد عايز يدعم بوكيتينو في يناير بظهير شمال وقلب دفاع ومهاجم. سكاي سبورتس بتقول إن باسي وبرانثويت (إيفرتون) من اختيارات مركز الظهير الشمال، وإن فولهام ممكن يبيع باسي. التلجراف كمان حطّت باسي في قايمة يونايتد. مفيش عرض رسمي ولا رقم معروف.",
-   "timeline": [
-    {
-     "date": "19 نوفمبر",
-     "text": "التلجراف: باسي من أبرز أسماء يونايتد ليناير"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "سكاي: باسي وبرانثويت على قايمة يونايتد للظهير الشمال، وفولهام ممكن يبيع"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Telegraph (عبر Bleacher Report)",
-     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    }
-   ],
-   "updatedLabel": "22 نوفمبر"
-  },
-  {
    "id": "scott-new-che",
    "player": "أليكس سكوت",
    "position": "وسط",
@@ -939,32 +795,6 @@
     }
    ],
    "updatedLabel": "8 ديسمبر"
-  },
-  {
-   "id": "vuskovic-new-liv",
-   "player": "لوكا فوشكوفيتش",
-   "position": "مدافع",
-   "age": 19,
-   "from": "برايتون",
-   "fromColor": "#0057B8",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فلوريان بليتنبرج من سكاي ألمانيا بيقول إن المدافع الشاب في قايمة ليفربول لصفقة صيفية. برايتون شايف إن قيمته أكتر من 100 مليون دولار حسب التقرير. لسه كلام اهتمام من غير مفاوضات.",
-   "timeline": [
-    {
-     "date": "19 نوفمبر",
-     "text": "سكاي ألمانيا: فوشكوفيتش في قايمة ليفربول للصيف"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Germany (عبر Bleacher Report)",
-     "url": "https://bleacherreport.com/articles/25535165-bs-meter-latest-transfer-rumors-november-2026"
-    }
-   ],
-   "updatedLabel": "21 نوفمبر"
   },
   {
    "id": "endrick-new-mil",
@@ -1029,6 +859,44 @@
     }
    ],
    "updatedLabel": "10 ديسمبر"
+  },
+  {
+   "id": "camara-new-liv",
+   "player": "لامين كامارا",
+   "position": "وسط",
+   "age": 22,
+   "from": "موناكو",
+   "fromColor": "#E2001A",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "لاعب الوسط السنغالي كان قريب جداً من تشيلسي آخر يوم في ميركاتو الصيف (اتفاق بحوالي 47 مليون إسترليني وكشف طبي) بس موناكو لغى الصفقة. من ساعتها ليفربول بيتابعه، وأورنستين قال إنه أول اختيار لليفربول لو ماك أليستر مشي. تقارير إنجليزية الأيام اللي فاتت بتقول إن ليفربول فتح كلام والانتقال الأقرب يكون في الصيف، بس لسه مفيش عرض رسمي مؤكد من مصدر كبير، وتشيلسي ممكن يرجع للسباق.",
+   "timeline": [
+    {
+     "date": "2 سبتمبر",
+     "text": "موناكو يلغي انتقاله لتشيلسي في آخر يوم، وبن جيكوبس: ليفربول قال له استنى"
+    },
+    {
+     "date": "10 ديسمبر",
+     "text": "تقارير إنجليزية: ليفربول فتح كلام مع اللاعب"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "تقارير عن أورنستين: الانتقال غالباً في الصيف"
+    }
+   ],
+   "sources": [
+    {
+     "name": "David Ornstein / The Athletic (عبر TEAMtalk)",
+     "url": "https://www.teamtalk.com/liverpool/david-ornstein-major-clue-2027-liverpool-signing-lamine-camara-make-chelsea-sick"
+    },
+    {
+     "name": "Football365",
+     "url": "https://www.football365.com/news/lamine-camara-liverpool-as-monaco-thiago-scuro"
+    }
+   ],
+   "updatedLabel": "11 ديسمبر"
   }
  ]
 }
