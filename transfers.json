@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T20:15:00+02:00",
- "updatedLabel": "الجمعة 8:15 م",
+ "updated": "2026-12-12T12:15:00+02:00",
+ "updatedLabel": "السبت 12:15 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -101,36 +101,6 @@
     }
    ],
    "updatedLabel": "8 ديسمبر"
-  },
-  {
-   "id": "brahim-renewal-rma",
-   "player": "إبراهيم دياز",
-   "position": "جناح / صانع ألعاب",
-   "age": 27,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "official",
-   "summary": "ريال مدريد أعلن رسمياً تمديد عقد إبراهيم دياز لحد 30 يونيو 2031. اللاعب المغربي جه مدريد سنة 2019، ولعب 173 ماتش وكسب 7 بطولات منهم دوري أبطال. ده أول تجديد يتعلن من ملف التجديدات اللي رومانو اتكلم عنه، وفاضل بيلينجهام وفالفيردي. التفاصيل المالية مش معلنة.",
-   "timeline": [
-    {
-     "date": "24 نوفمبر",
-     "text": "رومانو: إبراهيم دياز من ضمن اللي مستنيين إعلان تجديدهم"
-    },
-    {
-     "date": "27 نوفمبر",
-     "text": "ريال مدريد يعلن رسمياً التجديد لحد 2031"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ريال مدريد (رسمي)",
-     "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026"
-    }
-   ],
-   "updatedLabel": "5 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -571,11 +541,11 @@
    "age": 21,
    "from": "لايبزيج",
    "fromColor": "#DD0741",
-   "to": "أرسنال",
+   "to": "أرسنال / تشيلسي",
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "أرسنال عايز جناح شمال جديد، ونوسا اسم أساسي في القايمة. BBC قالت إن أرتيتا وبيرتا قعدوا مع جوش كرونكي وناقشوا تدعيم الهجوم، وسكاي والإندبندنت أكدوا إن الاهتمام حقيقي. بس لايبزيج مش عايز يبيع في يناير، والأرقام اللي بتتقال بين 80 و100 مليون يورو. نوسا نفسه قال للديلي ميل إنه مبسوط في ألمانيا. مفيش عرض رسمي لحد دلوقتي.",
+   "summary": "أرسنال عايز جناح شمال جديد ونوسا اسم أساسي في القايمة، ودلوقتي تشيلسي دخل السباق كمان حسب الديلي ميل. مصادر ESPN بتقول إن لايبزيج مش هيبيع في يناير وإن السعر مش أقل من 100 مليون يورو. نوسا نفسه قال إنه مبسوط في ألمانيا. مفيش عرض رسمي من أي نادي لحد دلوقتي.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -596,6 +566,10 @@
     {
      "date": "7 ديسمبر",
      "text": "نوسا للديلي ميل: مبسوط هنا في ألمانيا، ولايبزيج رافض البيع في يناير"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "الديلي ميل: تشيلسي دخل السباق، ومصادر ESPN: السعر 100 مليون يورو على الأقل"
     }
    ],
    "sources": [
@@ -614,9 +588,13 @@
     {
      "name": "Daily Mail (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-antonio-nusa-rb-leipzig-official-message-january-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
     }
    ],
-   "updatedLabel": "9 ديسمبر"
+   "updatedLabel": "12 ديسمبر"
   },
   {
    "id": "ngumoha-new-bay",
@@ -676,15 +654,23 @@
     {
      "date": "30 نوفمبر",
      "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "ذا صن: بوكيتينو بيفكر في الصفقة واللاعب متحمس، والرقم حوالي 20 مليون إسترليني"
     }
    ],
    "sources": [
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن The Sun)",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
     }
    ],
-   "updatedLabel": "2 ديسمبر"
+   "updatedLabel": "12 ديسمبر"
   },
   {
    "id": "vandijk-exit-liv",
@@ -897,6 +883,58 @@
     }
    ],
    "updatedLabel": "11 ديسمبر"
+  },
+  {
+   "id": "rudiger-exit-rma",
+   "player": "أنطونيو روديجر",
+   "position": "مدافع",
+   "age": 33,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "مانشستر يونايتد / تشيلسي",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "عقد روديجر مع ريال مدريد بيخلص الصيف الجاي، وفي يناير هيدخل آخر 6 شهور. تقرير TEAMtalk (نقلته ESPN) بيقول إن وكلاءه كلموا مانشستر يونايتد وتشيلسي عن انتقال في يناير، والناديين بيدرسوا الموضوع. مفيش عرض أو مبلغ معروف، والخبر من مصدر واحد.",
+   "timeline": [
+    {
+     "date": "11 ديسمبر",
+     "text": "TEAMtalk: وكلاء روديجر عرضوه على يونايتد وتشيلسي لانتقال في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk (عن TEAMtalk)",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    }
+   ],
+   "updatedLabel": "12 ديسمبر"
+  },
+  {
+   "id": "abde-new-ars",
+   "player": "عبد الصمد الزلزولي",
+   "position": "جناح",
+   "age": 24,
+   "from": "ريال بيتيس",
+   "fromColor": "#00954C",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "الديلي ميل بتقول إن أرسنال بيتابع جناح بيتيس المغربي ضمن أكتر من نادي أوروبي مهتم. التقرير بيقول إن بيتيس غالباً هيطلب حوالي 50 مليون إسترليني. ده اهتمام بس، مفيش مفاوضات أو عرض مؤكد، وأرسنال لسه بيدوّر على جناح شمال وعنده أسماء تانية زي نوسا.",
+   "timeline": [
+    {
+     "date": "11 ديسمبر",
+     "text": "الديلي ميل: أرسنال مهتم، والسعر المتوقع حوالي 50 مليون إسترليني"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk (عن Daily Mail)",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    }
+   ],
+   "updatedLabel": "12 ديسمبر"
   }
  ]
 }
