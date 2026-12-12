@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-12",
+ "label": "السبت 12 ديسمبر",
+ "short": "السبت 12",
+ "pressers": [],
+ "news": [
+  {
+   "id": "city-chelsea-maresca-reunion",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "ماريسكا يواجه تشيلسي لأول مرة من ساعة ما سابه",
+   "summary": "مدرب سيتي شايف إن تشيلسي جاي بزخم بعد فوزين على كريستال بالاس وليفربول. الفريقين أقوى هجوم في الدوري بـ27 هدف لكل واحد في 14 ماتش.",
+   "source": "Man City",
+   "time": "12:15 م",
+   "url": "https://www.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932576"
+  },
+  {
+   "id": "enzo-fernandez-praises-maresca",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "إنزو فرنانديز قبل لقاء فريقه القديم: ماريسكا طوّرني",
+   "summary": "إنزو اللي انتقل من تشيلسي لسيتي الصيف بـ125 مليون استرليني بيقول إن ماريسكا رجّعه يلعب في مركز متقدم أكتر في الوسط، قبل قمة النهارده في الاتحاد.",
+   "source": "Sky Sports",
+   "time": "9:37 م",
+   "url": "https://www.skysports.com/football/news/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea"
+  },
+  {
+   "id": "elche-sevilla-goalless",
+   "comp": "الدوري الإسباني",
+   "color": "#D4021D",
+   "title": "إلتشي وإشبيلية سلبي في افتتاح الجولة 16",
+   "summary": "بيبي كونتريراس بدأ مشواره المؤقت مع إشبيلية بنقطة، وديتورو حارس إلتشي عمل 3 تصديات. إشبيلية خامس بـ26 نقطة وإلتشي في المركز 19 بـ12.",
+   "source": "ESPN",
+   "time": "12:42 ص",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882773"
+  },
+  {
+   "id": "van-dijk-doubt-leeds",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "فان دايك مشكوك فيه قدام ليدز",
+   "summary": "قائد ليفربول غاب عن التمرين بسبب ورم في الركبة، وإيراولا بيتابعه يوم بيوم. وكمان ماك أليستر وباركولا موقوفين وجرافنبيرخ مصاب.",
+   "source": "ESPN",
+   "time": "2:51 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news"
+  },
+  {
+   "id": "saka-return-christmas",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرتيتا: ساكا راجع للتمرين الجماعي قبل الكريسماس",
+   "summary": "ساكا غايب من أكتوبر بإصابة في العضلة الأمامية، ومتوقع يرجع للتمرين مع الفريق خلال أسبوع لـ10 أيام. وزوبيميندي كمان قرّب يرجع من إصابته.",
+   "source": "ESPN",
+   "time": "4:37 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50751886/bukayo-saka-arsenal-full-training-2-weeks-mikel-arteta"
+  },
+  {
+   "id": "flick-no-january-signings",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "فليك: برشلونة غالباً مش هيتعاقد مع حد في يناير",
+   "summary": "مدرب برشلونة لمّح إن النادي مايل لعدم دخول سوق يناير، رغم الضغط عشان يدعم الدفاع، والفريق متصدر الليجا بفارق 8 نقط.",
+   "source": "ESPN",
+   "time": "5:19 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings"
+  },
+  {
+   "id": "barca-rotation-malaga",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "تدوير متوقع في برشلونة قدام مالقة",
+   "summary": "حسب موندو ديبورتيفو، فليك ممكن يريّح جيرارد مارتين ويرجّع بالدي في الجنب الشمال، لأن كانسيلو حس بمشكلة عضلية قدام سيلتا.",
+   "source": "Yahoo Sports",
+   "time": "7:52 م",
+   "url": "https://sports.yahoo.com/soccer/articles/barcelona-outcast-line-start-vs-175200507.html"
+  },
+  {
+   "id": "rudiger-united-chelsea",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: يونايتد وتشيلسي عينهم على روديجر",
+   "summary": "حسب TEAMtalk، وكلاء مدافع ريال مدريد (33 سنة) كلموا الناديين عن انتقال في يناير، لما يدخل آخر 6 شهور في عقده.",
+   "source": "ESPN",
+   "time": "11:20 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+  },
+  {
+   "id": "pochettino-dinner-joke",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو بيهزر: اللي يغيب عن الاجتماع يعزمني على العشا",
+   "summary": "مدرب يونايتد رفض يقول مين اللاعب المصاب اللي غاب عن اجتماع الفريق. يونايتد في المركز 19 بـ11 نقطة وبيلعب الأحد مع كريستال بالاس الأخير.",
+   "source": "ESPN",
+   "time": "4:52 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50751964/mauricio-pochettino-man-united-dinner-meeting"
+  },
+  {
+   "id": "suarez-miami-talks",
+   "comp": "باقي العالم",
+   "color": "#F7B5CD",
+   "title": "إنتر ميامي لسه بيتفاوض مع سواريز على عقد 2027",
+   "summary": "عقد لويس سواريز خلص بعد بلاي أوف الدوري الأمريكي 2026، والمفاوضات مع النادي لسه شغالة على تجديده.",
+   "source": "ESPN",
+   "time": "5:19 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract"
+  },
+  {
+   "id": "gold-cup-2027-venues",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "كونكاكاف تعلن 17 ملعب للكأس الذهبية 2027",
+   "summary": "الاتحاد أعلن 17 من أصل 18 ملعب في أمريكا وكندا هتستضيف ماتشات البطولة الصيف الجاي.",
+   "source": "ESPN",
+   "time": "5:19 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50743171/concacaf-gold-gup-2027-host-cities-stadiums-usa-canada"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "إلتشي",
+   "away": "إشبيلية",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ليفانتي",
+   "away": "ألافيس",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "فولهام",
+   "away": "برينتفورد",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "إيبسويتش",
+   "away": "نيوكاسل",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "ليفربول",
+   "away": "ليدز",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "فياريال",
+   "away": "رايو فاييكانو",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "مانشستر سيتي",
+   "away": "تشيلسي",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "مالقة",
+   "away": "برشلونة",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال بيتيس",
+   "away": "راسينج سانتاندير",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 27
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 25
+    },
+    {
+     "pos": 4,
+     "team": "برايتون",
+     "pts": 24
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 45
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 30
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "7:30 م",
+  "home": "مانشستر سيتي",
+  "homeCode": "MCI",
+  "homeColor": "#6CABDD",
+  "homeNote": "التاني · 27 نقطة",
+  "away": "تشيلسي",
+  "awayCode": "CHE",
+  "awayColor": "#034694",
+  "awayNote": "السابع · 22 نقطة"
+ },
+ "updatedLabel": "السبت 9:01 ص"
+}
