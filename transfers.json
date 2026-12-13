@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:15:00+02:00",
- "updatedLabel": "السبت 8:15 م",
+ "updated": "2026-12-13T12:15:00+02:00",
+ "updatedLabel": "الأحد 12:15 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -297,6 +297,110 @@
    "updatedLabel": "10 ديسمبر"
   },
   {
+   "id": "haaland-new-bar",
+   "player": "إيرلينج هالاند",
+   "position": "مهاجم",
+   "age": 26,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "برشلونة",
+   "toColor": "#A50044",
+   "fee": "",
+   "status": "rumour",
+   "summary": "Football Insider بيقول إن هالاند لو ساب سيتي فبرشلونة هو اختياره الأول، وريال مدريد وأرسنال كمان مهتمين. السيناريو ده مربوط بقضية الـ114 تهمة مالية ضد سيتي، لو اتعاقب ممكن يضطر يمشي بدري. عقده لحد 2034، ومفيش أي مفاوضات.",
+   "timeline": [
+    {
+     "date": "12 ديسمبر",
+     "text": "Football Insider: هالاند يفضّل برشلونة لو خرج من سيتي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city"
+    }
+   ],
+   "updatedLabel": "12 ديسمبر"
+  },
+  {
+   "id": "verbruggen-new-mun",
+   "player": "بارت فيربروخن",
+   "position": "حارس مرمى",
+   "age": 24,
+   "from": "برايتون",
+   "fromColor": "#0057B8",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "TEAMtalk بيقول إن يونايتد حط فيربروخن كبديل محتمل لسينه لامنس بسبب القلق من مستواه، وتوتنهام كمان مهتم. بس حارس جديد مش أولوية في يناير. عقده مع برايتون لحد 2028 والنادي متوقع يعرض عليه تجديد.",
+   "timeline": [
+    {
+     "date": "13 ديسمبر",
+     "text": "TEAMtalk: يونايتد بيدرس فيربروخن بديل لامنس"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
+    }
+   ],
+   "updatedLabel": "13 ديسمبر"
+  },
+  {
+   "id": "ramon-new-che",
+   "player": "خاكوبو رامون",
+   "position": "مدافع",
+   "age": 21,
+   "from": "كومو",
+   "fromColor": "#004B9E",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "نيكولو سكيرا بيقول إن كشافين تشيلسي تابعوا رامون في ماتش الويك إند والنادي عايزه، وأرسنال كمان اتربط بيه. عقده مع كومو لحد 2030، بس ريال مدريد عنده بند يرجّعه بـ9 مليون يورو من الصيف الجاي.",
+   "timeline": [
+    {
+     "date": "13 ديسمبر",
+     "text": "سكيرا: تشيلسي بيراقب رامون وعايز يضمه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
+    }
+   ],
+   "updatedLabel": "13 ديسمبر"
+  },
+  {
+   "id": "yildiz-new-ars",
+   "player": "كينان يلدز",
+   "position": "مهاجم",
+   "age": 21,
+   "from": "يوفنتوس",
+   "fromColor": "#000000",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "Goal بيقول إن أرسنال سأل عن إمكانية ضم يلدز، ويوفنتوس مقيّمه بـ83 مليون يورو وغالباً هيرفض البيع في يناير. يونايتد كمان اتربط بيه قبل كده. مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "13 ديسمبر",
+     "text": "Goal: أرسنال استفسر عن يلدز، ويوفي مقيّمه بـ83 مليون"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
+    }
+   ],
+   "updatedLabel": "13 ديسمبر"
+  },
+  {
    "id": "bruno-exit-mun",
    "player": "برونو فيرنانديز",
    "position": "وسط هجومي",
@@ -333,7 +437,7 @@
    "toColor": "#DA291C",
    "fee": "",
    "status": "rumour",
-   "summary": "talkSPORT بيقول إن يونايتد سأل كومو رسمياً عن إمكانية التعاقد مع باز، وبوكيتينو عايزه. تشيلسي وأرسنال كمان بيراقبوه. بس ريال مدريد هو المتحكم: عنده بند إعادة شراء بـ80 مليون يورو يتفعّل من 1 لـ15 يوليو 2027. لسه مفيش عرض رسمي.",
+   "summary": "رومانو قال إن باز هيكمّل الموسم مع كومو، وفيه احتمال كبير إنه يتنقل الصيف الجاي. يونايتد شايفه بديل محتمل لبرونو فرنانديز وبوكيتينو عايزه، وتشيلسي وأرسنال بيراقبوه. ريال مدريد هو المتحكم ببند إعادة شراء 80 مليون يورو يتفعّل في يوليو 2027. لسه مفيش عرض رسمي.",
    "timeline": [
     {
      "date": "14 نوفمبر",
@@ -350,6 +454,10 @@
     {
      "date": "3 ديسمبر",
      "text": "تقارير: يونايتد عمل نقاش داخلي عن ضم باز"
+    },
+    {
+     "date": "13 ديسمبر",
+     "text": "رومانو: باقي في كومو لآخر الموسم، ويونايتد شايفه بديل لبرونو"
     }
    ],
    "sources": [
@@ -372,9 +480,13 @@
     {
      "name": "FootballTransfers",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-nico-paz-como-latest-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن رومانو)",
+     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "13 ديسمبر"
   },
   {
    "id": "endrick-new-ars",
@@ -519,20 +631,28 @@
    "toColor": "#034694",
    "fee": "",
    "status": "rumour",
-   "summary": "تقارير بتقول إن تشابي ألونسو مدرب تشيلسي عايز جرافنبرخ كصفقة جاية للبلوز. ليفربول مش متوقع يبيع بسهولة، ومفيش أي مفاوضات أو عرض مؤكد.",
+   "summary": "تقارير بتقول إن تشابي ألونسو مدرب تشيلسي عايز جرافنبرخ. بس Football Insider قال إن ليفربول مش ناوي يسمع أي عروض عليه في يناير، فالموضوع لو حصل هيبقى في الصيف. مفيش مفاوضات أو عرض مؤكد.",
    "timeline": [
     {
      "date": "3 ديسمبر",
      "text": "تقارير: ألونسو عايز جرافنبرخ في تشيلسي"
+    },
+    {
+     "date": "13 ديسمبر",
+     "text": "Football Insider: ليفربول رافض أي عروض في يناير"
     }
    ],
    "sources": [
     {
      "name": "FootballTransfers",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-ryan-gravenberch-liverpool-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "13 ديسمبر"
   },
   {
    "id": "nusa-new-ars",
