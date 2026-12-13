@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-13",
+ "label": "الأحد 13 ديسمبر",
+ "short": "الأحد 13",
+ "pressers": [],
+ "news": [
+  {
+   "id": "barca-hit-malaga-for-six",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "برشلونة يكتسح مالقة بستة ويبعد بفارق 11 نقطة",
+   "summary": "فيرمين لوبيز وجابرييل جيسوس عملوا دبل، ورافينيا من بلنتي وأديمي كمّلوا السداسية في لاروساليدا. الفوز العاشر على التوالي في كل البطولات، والفريق وصل 48 نقطة.",
+   "source": "beIN Sports",
+   "time": "السبت",
+   "url": "https://www.beinsports.com/en-asia/football/primera-division/articles/malaga-0-6-barcelona-fermin-and-jesus-bag-braces-as-flicks-side-run-riot-2026-12-12"
+  },
+  {
+   "id": "city-chelsea-thriller",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "ستة أهداف ودراما VAR في سيتي وتشيلسي",
+   "summary": "ماريسكا ورجّع لفريقه القديم بتعادل 3-3 في الاتحاد، وسيتي رجع في النتيجة مرتين. هدف لبالمر اتلغى الأول وبعدين اتحسب بعد مراجعة طويلة، وسيتي بقى تاني بـ28 نقطة.",
+   "source": "Man City",
+   "time": "9:25 م",
+   "url": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691"
+  },
+  {
+   "id": "liverpool-leeds-goalless",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "صافرات في أنفيلد بعد تعادل ليفربول السلبي مع ليدز",
+   "summary": "ليفربول ماسجلش في ملعبه للمرة الرابعة في الدوري الموسم ده، وحارس ليدز جيمس ترافورد عمل 7 تصديات. إيراولا قال إن فريقه عمل كفاية عشان يكسب، وفان دايك غاب وانتهت سلسلة 53 ماتش متتالي.",
+   "source": "ESPN",
+   "time": "9:11 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos"
+  },
+  {
+   "id": "newcastle-brentford-fast-starts",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "نيوكاسل وبرينتفورد خلّصوها بدري",
+   "summary": "نيوكاسل سجل 3 أهداف في أول 9 دقايق في إيبسويتش، منهم هدف لفرنانديز-باردو بعد 57 ثانية. وبرينتفورد كسب فولهام 2-0 بهدفين في أول 12 دقيقة وطلع رابع.",
+   "source": "AP",
+   "time": "7:15 م",
+   "url": "https://abcnews.com/Sports/wireStory/liverpool-stumbles-premier-league-newcastle-brentford-strike-early-138873229"
+  },
+  {
+   "id": "villarreal-beat-rayo",
+   "comp": "الدوري الإسباني",
+   "color": "#FFE667",
+   "title": "فياريال يكسب رايو ويطلع سادس",
+   "summary": "نيكولا بيبيه فتح التسجيل في الدقيقة 18، وباب جايي قفلها بصاروخ في الوقت بدل الضايع. رايو كمّل بعشرة بعد طرد بيدرو دياز.",
+   "source": "Flashscore",
+   "time": "السبت",
+   "url": "https://www.flashscoreusa.com/news/villarreal-rayo-vallecano-laliga-report-december-12-2026/0n97LsS8/"
+  },
+  {
+   "id": "betis-racing-draw",
+   "comp": "الدوري الإسباني",
+   "color": "#00954C",
+   "title": "إيسكو ينقذ بيتيس من الخسارة قدام راسينج",
+   "summary": "ياسر الزابيري سجل هدفه الـ13 في الدوري لراسينج، وإيسكو عادل في الشوط التاني. بيتيس فضل رابع بـ31 نقطة.",
+   "source": "Flashscore",
+   "time": "السبت",
+   "url": "https://www.flashscoreusa.com/news/real-betis-racing-santander-laliga-report-december-12-2026/MPu3AHJ7/"
+  },
+  {
+   "id": "haaland-barca-rumour",
+   "comp": "سوق الانتقالات",
+   "color": "#6CABDD",
+   "title": "شائعة: هالاند مش رافض فكرة برشلونة",
+   "summary": "حسب Football Insider، هالاند ممكن يفكر في برشلونة لو ساب سيتي، وعقده لحد 2034. ريال مدريد وأرسنال كمان في الصورة.",
+   "source": "ESPN",
+   "time": "7:00 ص",
+   "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-news-fc-bayern-050000681.html"
+  },
+  {
+   "id": "yildiz-arsenal-chelsea",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعة: يوفنتوس ممكن يبيع يلدز بـ150 مليون",
+   "summary": "حسب سكاي ألمانيا، كينان يلدز ممكن يمشي لو يوفنتوس ماتأهلش لدوري الأبطال، وأرسنال وتشيلسي متابعينه من بدري.",
+   "source": "FootballTransfers",
+   "time": "8:34 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-13-december-arsenal-chelsea-man-utd-nico-paz-kenan-yildiz-bart-verbruggen"
+  },
+  {
+   "id": "nico-paz-leaving-como",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "نيكو باز غالباً هيسيب كومو الصيف",
+   "summary": "حسب فابريزيو رومانو، ريال مدريد عنده بند إعادة شراء بـ80 مليون يورو، ومانشستر يونايتد كمان مهتم.",
+   "source": "FootballTransfers",
+   "time": "8:34 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-13-december-arsenal-chelsea-man-utd-nico-paz-kenan-yildiz-bart-verbruggen"
+  },
+  {
+   "id": "united-verbruggen-zirkzee",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "شائعة: يونايتد عينه على فيربروخن وزيركزي ممكن يمشي",
+   "summary": "حسب TEAMtalk، يونايتد حط حارس برايتون بارت فيربروخن في قايمته، وزيركزي خد إذن يتفاوض مع كومو ونابولي ويوفنتوس.",
+   "source": "FootballTransfers",
+   "time": "8:34 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-13-december-arsenal-chelsea-man-utd-nico-paz-kenan-yildiz-bart-verbruggen"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "فولهام",
+   "away": "برينتفورد",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "إيبسويتش",
+   "away": "نيوكاسل",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "ليفربول",
+   "away": "ليدز",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "مانشستر سيتي",
+   "away": "تشيلسي",
+   "hs": 3,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ليفانتي",
+   "away": "ألافيس",
+   "hs": 3,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "فياريال",
+   "away": "رايو فاييكانو",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "مالقة",
+   "away": "برشلونة",
+   "hs": 0,
+   "as": 6,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال بيتيس",
+   "away": "راسينج سانتاندير",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "أتلتيكو مدريد",
+   "away": "فالنسيا",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "أرسنال",
+   "away": "بورنموث",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "برايتون",
+   "away": "إيفرتون",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "سندرلاند",
+   "away": "نوتنجهام فورست",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ديبورتيفو لاكورونيا",
+   "away": "أتلتيك بلباو",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "كوفنتري",
+   "away": "أستون فيلا",
+   "status": "scheduled",
+   "time": "6:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال سوسيداد",
+   "away": "خيتافي",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "كريستال بالاس",
+   "away": "مانشستر يونايتد",
+   "status": "scheduled",
+   "time": "9:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال مدريد",
+   "away": "أوساسونا",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 31
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 26
+    },
+    {
+     "pos": 4,
+     "team": "برينتفورد",
+     "pts": 25
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 37
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإسباني",
+  "time": "10:00 م",
+  "home": "ريال مدريد",
+  "homeCode": "RMA",
+  "homeColor": "#FEBE10",
+  "homeNote": "التاني · 37 نقطة",
+  "away": "أوساسونا",
+  "awayCode": "OSA",
+  "awayColor": "#D91A21",
+  "awayNote": "الحادي عشر · 19 نقطة"
+ },
+ "updatedLabel": "الأحد 9:20 ص"
+}
