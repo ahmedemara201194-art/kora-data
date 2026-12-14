@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-14",
+ "label": "الاتنين 14 ديسمبر",
+ "short": "الاتنين 14",
+ "pressers": [],
+ "news": [
+  {
+   "id": "real-madrid-osasuna-5-0",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد يكتسح أوساسونا بخماسية",
+   "summary": "مبابي افتتح من بلنتي، وبعده سجّل برناردو سيلفا وأردا جولر وفينيسيوس وإسبي. الريال بقى تاني بـ40 نقطة، ورا برشلونة بـ8 نقط.",
+   "source": "StatMuse",
+   "time": "الأحد",
+   "url": "https://www.statmuse.com/fc/match/12-13-2026-rma-vs-osa-113599"
+  },
+  {
+   "id": "arsenal-thrash-bournemouth",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال يضرب بورنموث برباعية ويبعد بست نقط",
+   "summary": "أرسنال كسب 4-1 في الإمارات ووصل 34 نقطة، بفارق 6 نقط عن مانشستر سيتي التاني. فوز مهم بعد فترة من غير انتصارات.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+  },
+  {
+   "id": "united-lose-at-palace",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد يقع قدام كريستال بالاس ويغرق في القاع",
+   "summary": "بالاس كسب 2-1 ومانشستر يونايتد بقى في المركز الأخير بالتساوي. بوتشيتينو قال إن الفريق كويس كفاية إنه يفضل في الدوري.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
+  },
+  {
+   "id": "villa-hit-coventry-for-six",
+   "comp": "الدوري الإنجليزي",
+   "color": "#670E36",
+   "title": "أستون فيلا يهزم كوفنتري بستة نضيفة",
+   "summary": "جاكسون عمل هاتريك وفيلا كسب 6-0 برا أرضه، في أكبر فوز للفريق الموسم ده.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586"
+  },
+  {
+   "id": "brighton-go-third",
+   "comp": "الدوري الإنجليزي",
+   "color": "#0057B8",
+   "title": "برايتون يكسب إيفرتون ويطلع التالت",
+   "summary": "برايتون كسب 2-1 ووصل 27 نقطة في المركز التالت. إيفرتون اشتكى من ضربة جزا واضحة ماتحسبتش في آخر الماتش.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/report/559585"
+  },
+  {
+   "id": "atletico-valencia-draw",
+   "comp": "الدوري الإسباني",
+   "color": "#C8102E",
+   "title": "أتلتيكو يتعادل مع فالنسيا 2-2",
+   "summary": "أتلتيكو وقف عند تعادل في أرضه، وفضل تالت بـ35 نقطة، ورا الريال بخمس نقط.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+  },
+  {
+   "id": "man-city-appeal-monday",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "استئناف مانشستر سيتي يبدأ النهارده",
+   "summary": "سيتي هيبدأ النهارده الاستئناف على الحكم اللي أدانه بمخالفة قواعد الدوري المالية. القضية ممكن تأثر على مستقبل النادي في الموسم.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/news/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules"
+  },
+  {
+   "id": "liverpool-szoboszlai-final-third",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "سوبوسلاي: لازم نبقى أحسن قدام المرمى",
+   "summary": "بعد التعادل السلبي مع ليدز وصفارات الاستهجان في أنفيلد، سوبوسلاي قال إن ليفربول محتاج يحسّن اللمسة الأخيرة. ليفربول رابع بـ26 نقطة.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football/live-blog/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  },
+  {
+   "id": "aitana-late-winner-valencia",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "أيتانا تخطف فوز برشلونة للسيدات في فالنسيا",
+   "summary": "برشلونة للسيدات كسب 2-1 برا أرضه بهدف أيتانا بونماتي قبل النهاية بست دقايق، في آخر ماتش دوري في 2026.",
+   "source": "SB Nation",
+   "time": "الأحد",
+   "url": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-13-december-100000108.html"
+  },
+  {
+   "id": "bayern-lose-hoffenheim",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "أزمة بايرن تكبر: خسارة 3-1 قدام هوفنهايم",
+   "summary": "بعد الخسارة المفاجئة من سلافيا براج في دوري الأبطال، بايرن ميونخ وقع تاني في الدوري الألماني وخسر 3-1 برا أرضه.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+  },
+  {
+   "id": "lazio-win-rome-derby",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "لاتسيو يكسب ديربي روما",
+   "summary": "لاتسيو كسب روما 2-1 في الديربي. وفي نفس اليوم نابولي وميلان اتعادلوا 1-1، وإنتر وتورينو 3-3.",
+   "source": "Sky Sports",
+   "time": "الأحد",
+   "url": "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "أرسنال",
+   "away": "بورنموث",
+   "hs": 4,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "برايتون",
+   "away": "إيفرتون",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "سندرلاند",
+   "away": "نوتنجهام فورست",
+   "hs": 2,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "كوفنتري",
+   "away": "أستون فيلا",
+   "hs": 0,
+   "as": 6,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "كريستال بالاس",
+   "away": "مانشستر يونايتد",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "أتلتيكو مدريد",
+   "away": "فالنسيا",
+   "hs": 2,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ديبورتيفو لاكورونيا",
+   "away": "أتلتيك بلباو",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال سوسيداد",
+   "away": "خيتافي",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "ريال مدريد",
+   "away": "أوساسونا",
+   "hs": 5,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "هال سيتي",
+   "away": "توتنهام",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "إسبانيول",
+   "away": "سيلتا فيجو",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "ماتش الليلة · الدوري الإنجليزي",
+  "time": "10:00 م",
+  "home": "هال سيتي",
+  "homeCode": "HUL",
+  "homeColor": "#F5A12D",
+  "homeNote": "صاحب الأرض · الجولة 15",
+  "away": "توتنهام",
+  "awayCode": "TOT",
+  "awayColor": "#132257",
+  "awayNote": "الضيف · الجولة 15"
+ },
+ "updatedLabel": "الاتنين 9:20 ص"
+}
