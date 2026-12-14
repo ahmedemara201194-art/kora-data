@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T12:15:00+02:00",
- "updatedLabel": "الاتنين 12:15 م",
+ "updated": "2026-12-14T20:15:00+02:00",
+ "updatedLabel": "الاتنين 8:15 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -1055,6 +1055,32 @@
     }
    ],
    "updatedLabel": "12 ديسمبر"
+  },
+  {
+   "id": "zirkzee-exit-mun",
+   "player": "جوشوا زيركزي",
+   "position": "مهاجم",
+   "age": 25,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "كومو",
+   "toColor": "#1B4F9C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "الصحفي الإيطالي نيكولو سكيرا بيقول إن كومو بدأ كلام مبدئي مع وكيل زيركزي عشان يضمه في يناير، واللاعب عايز يرجع الدوري الإيطالي ويلعب أكتر بعد ما بدأ 4 ماتشات بس الموسم ده. كومو بيجهز عرض إعارة بأوبشن شراء ممكن يبقى إلزامي بشروط، بينما يونايتد حسب التقارير عايز حوالي 25 مليون يورو لو البيع نهائي. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "11 ديسمبر",
+     "text": "سكيرا: كومو فتح كلام مع وكيل زيركزي لصفقة في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers (عن نيكولو سكيرا)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-joshua-zirkzee-como-agent-talks-january-2027"
+    }
+   ],
+   "updatedLabel": "14 ديسمبر"
   }
  ]
 }
