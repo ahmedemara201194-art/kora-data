@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T12:21:00+02:00",
- "updatedLabel": "التلات 12:21 م",
+ "updated": "2026-12-15T20:20:00+02:00",
+ "updatedLabel": "التلات 8:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -411,20 +411,28 @@
    "toColor": "#888888",
    "fee": "",
    "status": "rumour",
-   "summary": "ديفيد أورنستين قال في بودكاست The Athletic إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، بس مش عارف بأي تحركات في يناير والصيف هو الأقرب. تقارير بتقول إنه رفض عرضين على الأقل للتجديد. يوفنتوس وجالطة سراي مهتمين حسب التقارير، والسعودية احتمال وارد. لسه مفيش عرض رسمي.",
+   "summary": "ديفيد أورنستين قال إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، والصيف أقرب من يناير. رومانو وضّح إن تمديد عقده لحد 2028 كان تفعيل تلقائي لبند في العقد مش عقد جديد، وإن بقاءه مش مضمون 100%. يوفنتوس وجالطة سراي مهتمين حسب التقارير، والسعودية احتمال وارد. لسه مفيش عرض رسمي.",
    "timeline": [
     {
      "date": "2 ديسمبر",
      "text": "أورنستين: فرصة كبيرة يرحل في 2027، والصيف أقرب من يناير"
+    },
+    {
+     "date": "12 ديسمبر",
+     "text": "رومانو: التمديد لـ2028 كان تفعيل بند تلقائي، وبقاءه مش مضمون"
     }
    ],
    "sources": [
     {
      "name": "David Ornstein / The Athletic (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/david-ornstein-worrying-update-bruno-fernandes-man-utd-future"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/nico-paz-to-man-utd-fabrizio-romano-confirms-2027-move-likely"
     }
    ],
-   "updatedLabel": "5 ديسمبر"
+   "updatedLabel": "15 ديسمبر"
   },
   {
    "id": "paz-new-mun",
