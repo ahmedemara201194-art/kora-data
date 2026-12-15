@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-15",
+ "label": "التلات 15 ديسمبر",
+ "short": "التلات 15",
+ "pressers": [],
+ "news": [
+  {
+   "id": "hull-beat-spurs",
+   "comp": "الدوري الإنجليزي",
+   "color": "#132257",
+   "title": "هال سيتي يقلب ليلة توتنهام: 2-0",
+   "summary": "توتنهام خسر 2-0 في ملعب هال، أول هزيمة ليه في 5 ماتشات. دي زيربي اعتبرها هدية كريسماس بدري للخصم، والسبيرز نزلوا للمركز الـ12.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+  },
+  {
+   "id": "laporta-yamal-psg",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "لابورتا: رفضنا 250 مليون يورو من باريس في يامال",
+   "summary": "رئيس برشلونة كشف إن النادي رفض عرض باريس سان جيرمان الضخم لضم لامين يامال، وحكى إزاي برشلونة خسر سباق هالاند لصالح مانشستر سيتي.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona"
+  },
+  {
+   "id": "city-appeal-begins",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "استئناف سيتي بدأ في لندن ومحاميه واثق",
+   "summary": "مانشستر سيتي بدأ رسمياً استئنافه على حكم إدانته بمخالفات مالية خطيرة، ومحامي النادي قال إنه متفائل بالنتيجة.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict"
+  },
+  {
+   "id": "poch-double-sessions",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو بيفكر في تدريبين في اليوم",
+   "summary": "مدرب مانشستر يونايتد بيدرس يعمل تدريبات مزدوجة الأسبوع ده عشان يبعد الفريق عن شبح الهبوط بعد الخسارة من كريستال بالاس.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
+  },
+  {
+   "id": "united-fans-stadium-reset",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "جمهور يونايتد عايز يعيد حسابات الاستاد الجديد",
+   "summary": "رابطة مشجعي مانشستر يونايتد انتقدت علاقة الإدارة بالجماهير وطالبت بوقفة ومراجعة لخطط الاستاد الجديد بسبب أزمة ثقة.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans"
+  },
+  {
+   "id": "espanyol-celta-draw",
+   "comp": "الدوري الإسباني",
+   "color": "#4A5670",
+   "title": "إسبانيول وسيلتا فيجو بالتعادل 1-1",
+   "summary": "ديربي الوسط في الليجا خلص بالتعادل 1-1 في ملعب إسبانيول في ختام الجولة الـ16.",
+   "source": "ESPN",
+   "time": "11:00 م",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882772"
+  },
+  {
+   "id": "balogun-juve-loan",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "يوفنتوس داخل على بالوجون بالإعارة",
+   "summary": "بعد ما اسمه اترمى جنب مانشستر يونايتد، يوفنتوس بقى بيشتغل على صفقة إعارة لمهاجم أمريكا فولارين بالوجون.",
+   "source": "ESPN",
+   "time": "8:56 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun"
+  },
+  {
+   "id": "foden-cherki-january",
+   "comp": "سوق الانتقالات",
+   "color": "#6CABDD",
+   "title": "فودين وشرقي على باب الخروج من سيتي؟",
+   "summary": "قبل فتح ميركاتو يناير في 1 يناير، أسماء زي فودين وشرقي من سيتي ضمن أبرز اللاعبين اللي ممكن يتحركوا.",
+   "source": "ESPN",
+   "time": "8:56 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
+  },
+  {
+   "id": "galliani-figc",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "جالياني رئيس الاتحاد الإيطالي في سن 82",
+   "summary": "أدريانو جالياني، الرئيس التنفيذي السابق لميلان، اتنتخب رئيس للاتحاد الإيطالي لكرة القدم وهو عنده 82 سنة.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50781146/ex-milan-ceo-galliani-president-italian-federation-82"
+  },
+  {
+   "id": "ronaldo-989",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "رونالدو وصل 989 هدف في طريقه للألف",
+   "summary": "كريستيانو رونالدو فاضله 11 هدف بس ويوصل لـ1000 هدف في مسيرته حسب عدّاد ESPN.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals"
+  },
+  {
+   "id": "cruz-azul-double",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "كروز أزول بطل المكسيك للمرة التانية على التوالي",
+   "summary": "كروز أزول كسب لقب الدوري المكسيكي للموسم التاني ورا بعض، وقفل حكاية اللعنة اللي كانت لازقة في النادي.",
+   "source": "ESPN",
+   "time": "2:40 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50778654/cruz-azul-liga-mx-2026-apertura"
+  },
+  {
+   "id": "wwc-tickets-1m",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "مليون تذكرة اتباعت لكاس العالم للسيدات",
+   "summary": "فيفا أعلن إن مبيعات تذاكر كاس العالم للسيدات 2027 في البرازيل عدت المليون بعد طرح الدفعة التانية.",
+   "source": "ESPN",
+   "time": "3:45 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50784804/women-world-cup-ticket-sales-one-million"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 15",
+   "home": "هال سيتي",
+   "away": "توتنهام",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 16",
+   "home": "إسبانيول",
+   "away": "سيلتا فيجو",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "مانشستر سيتي",
+   "away": "برادفورد سيتي",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ريال سرقسطة",
+   "away": "برشلونة",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · كأس ملك إسبانيا",
+  "time": "10:00 م",
+  "home": "ريال سرقسطة",
+  "homeCode": "ZAR",
+  "homeColor": "#0A3A82",
+  "homeNote": "صاحب الأرض · دور الـ32",
+  "away": "برشلونة",
+  "awayCode": "BAR",
+  "awayColor": "#A50044",
+  "awayNote": "متصدر الليجا · 48 نقطة"
+ },
+ "updatedLabel": "التلات 8:59 ص"
+}
