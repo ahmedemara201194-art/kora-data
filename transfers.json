@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T12:25:00+02:00",
- "updatedLabel": "الأربع 12:25 م",
+ "updated": "2026-12-16T20:20:00+02:00",
+ "updatedLabel": "الأربع 8:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -173,32 +173,6 @@
    "updatedLabel": "3 ديسمبر"
   },
   {
-   "id": "bellingham-renewal-rma",
-   "player": "جود بيلينجهام",
-   "position": "وسط",
-   "age": 23,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#00529F",
-   "fee": "",
-   "status": "advanced",
-   "summary": "حسب فابريزيو رومانو، بيلينجهام اتفق على عقد جديد مع ريال مدريد والموضوع محسوم ومفيش أي شك فيه. فاضل بس الإعلان الرسمي من النادي. رومانو قال كمان إن فالفيردي وإبراهيم دياز مستنيين إعلان تجديداتهم هما كمان. مدة العقد الجديد والتفاصيل المالية مش معروفة.",
-   "timeline": [
-    {
-     "date": "24 نوفمبر",
-     "text": "رومانو: تجديد بيلينجهام اتفق عليه وفاضل الإعلان"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
-  },
-  {
    "id": "ndiaye-new-liv",
    "player": "سيدي نداي",
    "position": "جناح",
@@ -265,7 +239,7 @@
    "toColor": "#555555",
    "fee": "",
    "status": "talks",
-   "summary": "رومانو أكّد يوم 6 ديسمبر إن لسه فيه احتمالات لخروج بالدي من برشلونة في يناير، وقيمته حسب التقارير حوالي 40 مليون يورو. مانشستر يونايتد وليفربول وروما اتربطوا بيه. جريدة Sport قالت إن قايمة برشلونة مليانة (25 لاعب) وديكو مش هيجيب مدافع في يناير غير لو حد مشي، وبالدي اسم مطروح عشان يفضّي المكان.",
+   "summary": "رومانو قال إن فيه احتمالات لخروج بالدي في يناير، وقيمته حوالي 40 مليون يورو. ليفربول دلوقتي الأكثر تحرك: TEAMtalk بيقول إنه اتكلم تاني مع معسكر اللاعب، وموندو ديبورتيفو أكد إن ليفربول من المهتمين. يونايتد وروما كمان في الصورة. بالدي نفسه قال إن عنده عقد مع برشلونة، ولسه مفيش عرض رسمي.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -278,6 +252,10 @@
     {
      "date": "7 ديسمبر",
      "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
     }
    ],
    "sources": [
@@ -292,9 +270,13 @@
     {
      "name": "Sport",
      "url": "https://www.sport.es/es/barca/"
+    },
+    {
+     "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
     }
    ],
-   "updatedLabel": "10 ديسمبر"
+   "updatedLabel": "16 ديسمبر"
   },
   {
    "id": "haaland-new-bar",
@@ -307,20 +289,28 @@
    "toColor": "#A50044",
    "fee": "",
    "status": "rumour",
-   "summary": "Football Insider بيقول إن هالاند لو ساب سيتي فبرشلونة هو اختياره الأول، وريال مدريد وأرسنال كمان مهتمين. السيناريو ده مربوط بقضية الـ114 تهمة مالية ضد سيتي، لو اتعاقب ممكن يضطر يمشي بدري. عقده لحد 2034، ومفيش أي مفاوضات.",
+   "summary": "برشلونة حسب Foot Mercato بدأ كلام مع رافاييلا بيمنتا وكيلة هالاند، ولابورتا نفسه في صفقة الصيف الجاي. Football Insider كان قال إن برشلونة اختياره الأول لو ساب سيتي، وريال مدريد وأرسنال مهتمين. كل ده مربوط بقضية سيتي مع البريميرليج، وعقده لحد 2034، ومفيش أي كلام مع سيتي نفسه.",
    "timeline": [
     {
      "date": "12 ديسمبر",
      "text": "Football Insider: هالاند يفضّل برشلونة لو خرج من سيتي"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "Foot Mercato: برشلونة فتح كلام مع وكيلة هالاند عشان الصيف"
     }
    ],
    "sources": [
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city"
+    },
+    {
+     "name": "Foot Mercato (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
     }
    ],
-   "updatedLabel": "12 ديسمبر"
+   "updatedLabel": "16 ديسمبر"
   },
   {
    "id": "verbruggen-new-mun",
@@ -495,56 +485,6 @@
     }
    ],
    "updatedLabel": "13 ديسمبر"
-  },
-  {
-   "id": "endrick-new-ars",
-   "player": "إندريك",
-   "position": "مهاجم",
-   "age": 20,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "أرسنال اتربط بإندريك في يناير بس تقارير تانية نفت. رومانو بيقول إن ريال مدريد ومورينيو عايزين البرازيلي يفضل، بينما ميلان متحمس ومفتوح على أكتر من صيغة، وروما كمان مهتم. أستون فيلا وليفربول حاولوا في الصيف. مفيش اتفاق ولا مبلغ متداول.",
-   "timeline": [
-    {
-     "date": "11 نوفمبر",
-     "text": "talkSPORT وAS: أرسنال بيفكر في إندريك لشهر يناير"
-    },
-    {
-     "date": "13 نوفمبر",
-     "text": "تقارير بتنفي اهتمام أرسنال بإندريك في يناير"
-    },
-    {
-     "date": "15 نوفمبر",
-     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
-    },
-    {
-     "date": "24 نوفمبر",
-     "text": "رومانو: ريال ومورينيو عايزينه يفضل، وميلان وروما مهتمين"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50489327/transfer-rumors-news-gossip-arsenal-tottenham-lankshear"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50451226/transfer-rumors-news-gossip-manchester-united-brentford-nathan-collins"
-    },
-    {
-     "name": "LiveScore",
-     "url": "https://www.livescore.com/en/news/football/team/arsenal/daily/friday-arsenal-daily-news-20261113/"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-man-utd-january-jude-bellingham-real-madrid-chelsea-xabi-alonso"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "veiga-new-mun",
@@ -725,48 +665,6 @@
    "updatedLabel": "12 ديسمبر"
   },
   {
-   "id": "ngumoha-new-bay",
-   "player": "ريو نجوموها",
-   "position": "جناح",
-   "age": 18,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "بايرن ميونخ",
-   "toColor": "#DC052D",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بايرن رجع يتحرك تاني لضم نجوموها حسب ESPN، وكان مستعد يدفع 70 مليون يورو في الصيف حسب Bild. ليفربول قال قبل كده إنه مش بايع وعايز يجدد عقده بسرعة، بس فيه تقارير عن قلق في النادي إن مفاوضات التجديد مش ماشية زي ما هو عايز.",
-   "timeline": [
-    {
-     "date": "11 نوفمبر",
-     "text": "Bild (فالك): بايرن لسه في كلام بخصوص نجوموها"
-    },
-    {
-     "date": "12 نوفمبر",
-     "text": "رومانو: ليفربول مش بايع وبيشتغل على تجديد عقده بسرعة"
-    },
-    {
-     "date": "2 ديسمبر",
-     "text": "ESPN: بايرن بيتحرك لضمه، وقلق في ليفربول من تعثر مفاوضات التجديد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50451226/transfer-rumors-news-gossip-manchester-united-brentford-nathan-collins"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.livescore.com/en/news/football/premier-league/fabrizio-romano-transfer-news-madrid-signing-confirmed-spurs-paz-bid-ngumoha-panic-footballtransfers/"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espnradio941.com/2026/12/02/transfer-rumors-news-bayern-move-for-liverpools-ngumoha/"
-    }
-   ],
-   "updatedLabel": "2 ديسمبر"
-  },
-  {
    "id": "richarlison-new-mun",
    "player": "ريتشارليسون",
    "position": "مهاجم",
@@ -841,32 +739,6 @@
     }
    ],
    "updatedLabel": "9 ديسمبر"
-  },
-  {
-   "id": "garnacho-exit-che",
-   "player": "أليخاندرو جارناتشو",
-   "position": "جناح",
-   "age": 22,
-   "from": "تشيلسي",
-   "fromColor": "#034694",
-   "to": "خيتافي",
-   "toColor": "#005999",
-   "fee": "",
-   "status": "rumour",
-   "summary": "جارناتشو معار لأستون فيلا من تشيلسي، وTEAMtalk بيقول إن تشيلسي عايز يلاقيله نادي جديد ومستعد ينهي الإعارة بدري. خيتافي بيستكشف الصفقة، وفيه أندية في فرنسا وإيطاليا والسعودية بتتابع.",
-   "timeline": [
-    {
-     "date": "30 نوفمبر",
-     "text": "TEAMtalk: تشيلسي عايز ينهي إعارة فيلا، وخيتافي مهتم"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    }
-   ],
-   "updatedLabel": "2 ديسمبر"
   },
   {
    "id": "scott-new-che",
@@ -1075,20 +947,106 @@
    "toColor": "#1B4F9C",
    "fee": "",
    "status": "rumour",
-   "summary": "الصحفي الإيطالي نيكولو سكيرا بيقول إن كومو بدأ كلام مبدئي مع وكيل زيركزي عشان يضمه في يناير، واللاعب عايز يرجع الدوري الإيطالي ويلعب أكتر بعد ما بدأ 4 ماتشات بس الموسم ده. كومو بيجهز عرض إعارة بأوبشن شراء ممكن يبقى إلزامي بشروط، بينما يونايتد حسب التقارير عايز حوالي 25 مليون يورو لو البيع نهائي. لسه مفيش عرض رسمي.",
+   "summary": "الصحفي الإيطالي نيكولو سكيرا بيقول إن كومو بدأ كلام مبدئي مع وكيل زيركزي عشان يضمه في يناير، واللاعب عايز يرجع الدوري الإيطالي ويلعب أكتر بعد ما بدأ 4 ماتشات بس الموسم ده. كومو بيجهز عرض إعارة بأوبشن شراء ممكن يبقى إلزامي بشروط، بينما يونايتد حسب التقارير عايز حوالي 25 مليون يورو لو البيع نهائي. لسه مفيش عرض رسمي. ذا صن كمان بتقول إن يونايتد مستعد يبيعه في يناير.",
    "timeline": [
     {
      "date": "11 ديسمبر",
      "text": "سكيرا: كومو فتح كلام مع وكيل زيركزي لصفقة في يناير"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "ذا صن: يونايتد مستعد يسيب زيركزي في يناير"
     }
    ],
    "sources": [
     {
      "name": "FootballTransfers (عن نيكولو سكيرا)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-joshua-zirkzee-como-agent-talks-january-2027"
+    },
+    {
+     "name": "The Sun (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
     }
    ],
-   "updatedLabel": "14 ديسمبر"
+   "updatedLabel": "16 ديسمبر"
+  },
+  {
+   "id": "baena-new-ars",
+   "player": "أليكس باينا",
+   "position": "جناح / صانع ألعاب",
+   "age": 25,
+   "from": "أتلتيكو مدريد",
+   "fromColor": "#CB3524",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "TEAMtalk بيقول إن أندريا بيرتا المدير الرياضي لأرسنال اتكلم مباشرة مع أتلتيكو على باينا. الشرط الجزائي حسب التقارير 80 مليون يورو، لكن أتلتيكو مش متحمس يبيع في نص الموسم. لسه مفيش عرض رسمي، والخبر من مصدر واحد.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "TEAMtalk: بيرتا اتكلم مع أتلتيكو على باينا، وأتلتيكو رافض البيع في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TEAMtalk (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    }
+   ],
+   "updatedLabel": "16 ديسمبر"
+  },
+  {
+   "id": "aitnouri-exit-mci",
+   "player": "ريان آيت نوري",
+   "position": "ظهير أيسر",
+   "age": 25,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "غير محدد (يوفنتوس؟)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير، من غير ما يحدد الوجهة. جازيتا ديلو سبورت قالت إن يوفنتوس حاططه في قايمته. لسه مفيش مفاوضات معلنة ولا رقم.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر Dave.sport)",
+     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
+    }
+   ],
+   "updatedLabel": "16 ديسمبر"
+  },
+  {
+   "id": "quansah-new-che",
+   "player": "جاريل كوانسا",
+   "position": "مدافع",
+   "age": 23,
+   "from": "باير ليفركوزن",
+   "fromColor": "#E32221",
+   "to": "تشيلسي / مانشستر يونايتد",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "سكاي ألمانيا بتقول إن تشيلسي ويونايتد بيستكشفوا ضم كوانسا في يناير، وريال مدريد وأرسنال بيتابعوا. ليفركوزن رفض كل الاتصالات ومش عايز يبيع في نص الموسم. ليفربول عنده بند إعادة شراء الصيف الجاي، والتقارير مختلفة على قيمته.",
+   "timeline": [
+    {
+     "date": "15 ديسمبر",
+     "text": "سكاي ألمانيا: تشيلسي ويونايتد مهتمين، وليفركوزن رافض البيع في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Germany (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-jarell-quansah-bayer-leverkusen-man-utd-january-2027"
+    }
+   ],
+   "updatedLabel": "16 ديسمبر"
   }
  ]
 }
