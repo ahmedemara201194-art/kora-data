@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-16",
+ "label": "الأربع 16 ديسمبر",
+ "short": "الأربع 16",
+ "pressers": [],
+ "news": [
+  {
+   "id": "city-bradford-semis",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يكتسح برادفورد 5-0 ويوصل نص نهائي كأس الرابطة",
+   "summary": "مانشستر سيتي عدّى برادفورد بخماسية نضيفة في ربع النهائي. ماريسكا شكر في شيركي بعد ماتش كبير، بس طلب منه يشتغل جامد كل يوم عشان يبقى ثابت.",
+   "source": "ESPN",
+   "time": "1:25 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment"
+  },
+  {
+   "id": "barca-bus-zaragoza",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "أوتوبيس برشلونة اتكسر قبل الماتش.. والفريق كسب سرقسطة 3-0",
+   "summary": "جماهير سرقسطة كسرت شبابيك أوتوبيس برشلونة قبل ماتش الكأس، والنادي طمّن إن اللعيبة كويسين. المتصدر كسب 3-0 وعدّى لدور الـ16.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50792711/players-ok-barcelona-bus-vandalized-copa-del-rey"
+  },
+  {
+   "id": "cancelo-red-apology",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "كانسيلو بيعتذر بعد طرده بسبب حركة \"النضارة\" للحكم",
+   "summary": "جواو كانسيلو أخد كارت أحمر في ماتش سرقسطة بعد ما عمل حركة نضارة بإيده اعتراضاً على قرار الحكم، واعتذر لفليك بعد الماتش.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee"
+  },
+  {
+   "id": "webb-city-penalty",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "هاوارد ويب: الحكام عارفين إنهم غلطوا في ضربة جزاء سيتي قدام أرسنال",
+   "summary": "رئيس الحكام في البريميرليج اعترف إن طاقم التحكيم غلط لما مااحتسبش ضربة جزاء لمانشستر سيتي في ماتشه قدام أرسنال.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
+  },
+  {
+   "id": "glazers-united-relegation",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد في صراع الهبوط.. والسؤال: الجليزرز هيبيعوا؟",
+   "summary": "بعد الخسارة من كريستال بالاس، مانشستر يونايتد بقى في حسبة الهبوط، وESPN بتسأل هل عيلة جليزر هتبيع دلوقتي ولا هتستنى لحد فبراير.",
+   "source": "ESPN",
+   "time": "2:59 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation"
+  },
+  {
+   "id": "enrique-psg-final",
+   "comp": "أوروبا",
+   "color": "#004170",
+   "title": "لويس إنريكي بيحذّر لعيبة باريس قبل نهائي الإنتركونتيننتال",
+   "summary": "مدرب باريس سان جيرمان قال إنه اتفاجئ إن صنداونز الجنوب أفريقي هو اللي وصل للنهائي، وحذّر لعيبته من الاستهانة بيه في ماتش النهارده.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns"
+  },
+  {
+   "id": "messi-third-mvp",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ميسي أول لاعب ياخد جايزة أفضل لاعب في الدوري الأمريكي 3 مرات ورا بعض",
+   "summary": "ليونيل ميسي كسب جايزة MVP في الدوري الأمريكي لسنة 2026، رغم سنة صعبة فيها وفاة والده وكاس العالم، وبعت حضن كبير وشكر للجمهور.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
+  },
+  {
+   "id": "arsenal-freeman-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "شائعة: أرسنال بيدخل سباق أليكس فريمان مع يونايتد",
+   "summary": "حسب تقارير نقلتها ESPN، أرسنال بيتابع المدافع الأمريكي أليكس فريمان، ودخل المنافسة مع مانشستر يونايتد على ضمه.",
+   "source": "ESPN",
+   "time": "1:07 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane"
+  },
+  {
+   "id": "january-watch-foden-cherki",
+   "comp": "سوق الانتقالات",
+   "color": "#6CABDD",
+   "title": "يناير على الأبواب: فودين وشيركي ممكن يمشوا من سيتي؟",
+   "summary": "ESPN رصدت أبرز الأسماء اللي ممكن تتحرك في الميركاتو الشتوي اللي بيفتح 1 يناير، ومنهم فودين وشيركي، وبالوجن اللي اسمه مرتبط بيونايتد.",
+   "source": "ESPN",
+   "time": "10:46 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
+  },
+  {
+   "id": "hull-masks-ohara",
+   "comp": "الدوري الإنجليزي",
+   "color": "#F5A12D",
+   "title": "لعيبة هال احتفلوا بأهدافهم في توتنهام بماسكات محلل",
+   "summary": "اتنين من لعيبة هال سيتي لبسوا ماسكات لوش جيمي أوهارا، لاعب توتنهام القديم، وهما بيحتفلوا بالأهداف في الفوز 2-0 على السبيرز.",
+   "source": "ESPN",
+   "time": "1:56 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50787185/hull-tottenham-jamie-ohara-jason-cundy-masks"
+  },
+  {
+   "id": "cruz-azul-double",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "كروز أزول بطل المكسيك للمرة التانية على التوالي",
+   "summary": "كروز أزول كسب لقب الدوري المكسيكي للمرة التانية ورا بعض، وقفل صفحة سمعته القديمة بالانهيار في اللحظات الحاسمة.",
+   "source": "ESPN",
+   "time": "10:21 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50778654/cruz-azul-liga-mx-2026-apertura"
+  }
+ ],
+ "results": [
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "مانشستر سيتي",
+   "away": "برادفورد سيتي",
+   "hs": 5,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ريال سرقسطة",
+   "away": "برشلونة",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "كأس الإنتركونتيننتال · النهائي",
+   "home": "باريس سان جيرمان",
+   "away": "صنداونز",
+   "status": "scheduled",
+   "time": "6:00 م"
+  },
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "ليفربول",
+   "away": "بورنموث",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "نهائي الليلة · كأس الإنتركونتيننتال",
+  "time": "6:00 م",
+  "home": "باريس سان جيرمان",
+  "homeCode": "PSG",
+  "homeColor": "#004170",
+  "homeNote": "بطل أوروبا",
+  "away": "صنداونز",
+  "awayCode": "MAM",
+  "awayColor": "#F2C400",
+  "awayNote": "المتأهل للنهائي"
+ },
+ "updatedLabel": "الأربع 8:55 ص"
+}
