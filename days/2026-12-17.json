@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-17",
+ "label": "الخميس 17 ديسمبر",
+ "short": "الخميس 17",
+ "pressers": [],
+ "news": [
+  {
+   "id": "liverpool-bournemouth-semis",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "ليفربول يعدّي بورنموث 4-2 ويوصل نص نهائي كأس الرابطة",
+   "summary": "الشباب عملوا الفرق في أنفيلد: فيكتور مونيوز جاب دبل، وجيمس ماكونيل سجّل أول أهدافه مع الفريق الأول، وتري نيوني زوّد الرابع. بورنموث رد بهدفين لدياكيتي وعدلي.",
+   "source": "Liverpool FC",
+   "time": "12:37 ص",
+   "url": "https://www.liverpoolfc.com/news/match-report-reds-move-into-carabao-cup-semis-with-win-over-bournemouth"
+  },
+  {
+   "id": "palace-sunderland-semis",
+   "comp": "الدوري الإنجليزي",
+   "color": "#1B458F",
+   "title": "كريستال بالاس يخرّج سندرلاند 1-0 ويحجز مكان في نص النهائي",
+   "summary": "كوينتن تيمبر سجّل هدف الماتش الوحيد في سيلهرست بارك، وفريق توماس فرانك كسب ماتشين ورا بعض لأول مرة من سبتمبر. الفريقين هيتقابلوا تاني الحد في الدوري.",
+   "source": "Sky Sports",
+   "time": "11:30 م",
+   "url": "https://www.skysports.com/football/news/13624375/crystal-palace-1-0-sunderland-quinten-timber-fires-eagles-into-carabao-cup-semi-finals-as-thomas-franks-side-earn-back-to-back-wins"
+  },
+  {
+   "id": "psg-intercontinental-title",
+   "comp": "باقي العالم",
+   "color": "#004170",
+   "title": "باريس يكسب صنداونز 2-0 ويحتفظ بكأس الإنتركونتيننتال",
+   "summary": "فيران توريس فتح التسجيل قبل الاستراحة بدقيقة، والبديل كوينتين ندجانتو قفلها في الدقيقة 87 في قطر. دي خامس بطولة لباريس في 2026، وفيتينيا اتختار أحسن لاعب في البطولة.",
+   "source": "Euronews",
+   "time": "9:23 م",
+   "url": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
+  },
+  {
+   "id": "atletico-arosa-ortiz",
+   "comp": "الدوري الإسباني",
+   "color": "#C8102E",
+   "title": "أتلتيكو يكتسح أروسا 5-0 في الكأس.. وأرناو أورتيز يسجّل سوبر هاتريك",
+   "summary": "كوتي روميرو افتتح، وبعدين أرناو أورتيز سجّل 4 أهداف في الشوط التاني. النقطة السودا إن هيولماند خرج مصاب.",
+   "source": "AFP",
+   "time": "12:11 ص",
+   "url": "https://www.metrolibre.com/deportes/el-atletico-se-pasea-en-galicia-en-copa-del-rey-y-osasuna-queda-eliminado-NO28048151"
+  },
+  {
+   "id": "osasuna-out-copa",
+   "comp": "الدوري الإسباني",
+   "color": "#4A5670",
+   "title": "مفاجأة الكأس: أوساسونا يخرج قدام رايو ماخاداهوندا",
+   "summary": "فريق الدرجة التالتة كسب 2-1 وأوساسونا كان فريق الليجا الوحيد اللي وقع امبارح. فالنسيا عدّى بدبل لهوجو دورو، وريال سوسيداد وألافيس كمان طلعوا.",
+   "source": "Última Hora",
+   "time": "12:11 ص",
+   "url": "https://www.ultimahora.es/deportes/futbol/2026/12/16/2771601/aguirre-sigue-jagoba-cae.html"
+  },
+  {
+   "id": "timber-arsenal-2031",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "تيمبر يجدد مع أرسنال لحد 2031",
+   "summary": "يورين تيمبر (25 سنة) مضى عقد جديد 5 سنين بعد 111 ماتش مع النادي. ده بعد تجديد رايس الأسبوع اللي فات، وأرسنال متصدر بفارق 6 نقط عن سيتي قبل ماتش يونايتد الحد.",
+   "source": "ESPN",
+   "time": "12:20 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
+  },
+  {
+   "id": "newcastle-new-stadium",
+   "comp": "الدوري الإنجليزي",
+   "color": "#241F20",
+   "title": "نيوكاسل بيخطط لملعب جديد مكان سانت جيمس بارك",
+   "summary": "الملعب الجديد ممكن ياخد من 66 لـ72 ألف متفرج بدل 52,719 دلوقتي. النادي قال إنه لسه مش قرار نهائي ومستني التصاريح والتمويل.",
+   "source": "ESPN",
+   "time": "2:28 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium"
+  },
+  {
+   "id": "ait-nouri-city-exit",
+   "comp": "سوق الانتقالات",
+   "color": "#6CABDD",
+   "title": "ماريسكا: آيت نوري ممكن يمشي في يناير",
+   "summary": "الظهير ماعلبش ولا دقيقة في الدوري الموسم ده بسبب جفارديول وأورايلي. ماريسكا قال إنه لسه ماطلبش الرحيل، بس الباب مفتوح.",
+   "source": "ESPN",
+   "time": "10:54 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit"
+  },
+  {
+   "id": "vinicius-arsenal-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: فينيسيوس مقتنع إنه لازم يسيب ريال مدريد",
+   "summary": "حسب موقع UOL البرازيلي، فينيسيوس تقبّل فكرة الرحيل، وأرسنال هو الاختيار الأقرب بعد محاولته في الصيف. لسه مفيش أي حاجة رسمية.",
+   "source": "FootballTransfers",
+   "time": "8:03 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-17-december-arsenal-chelsea-man-utd-vinicius-jr-antonio-nusa-lewis-hall"
+  },
+  {
+   "id": "bernal-barca-extension",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "برشلونة اتفق مع مارك برنال على التجديد",
+   "summary": "الإعلان الرسمي متوقع قريب، وعقده الحالي لحد 2029 بشرط جزائي 500 مليون يورو. جيرارد مارتن هو اللي عليه الدور بعده.",
+   "source": "Barca Blaugranes",
+   "time": "2:00 ص",
+   "url": "https://sports.yahoo.com/soccer/articles/barcelona-agree-contract-extension-marc-000000033.html"
+  },
+  {
+   "id": "united-january-fullbacks",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "يونايتد عايز ظهير شمال في يناير",
+   "summary": "حسب سكاي سبورتس، يونايتد بيدرس لويس هول وأنتوني روبنسون، بس نيوكاسل موقفه ثابت وفولهام مش متحمس يبيع.",
+   "source": "Sky Sports",
+   "time": "8:03 ص",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-17-december-arsenal-chelsea-man-utd-vinicius-jr-antonio-nusa-lewis-hall"
+  }
+ ],
+ "results": [
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "ليفربول",
+   "away": "بورنموث",
+   "hs": 4,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "كريستال بالاس",
+   "away": "سندرلاند",
+   "hs": 1,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "كأس الإنتركونتيننتال · النهائي",
+   "home": "باريس سان جيرمان",
+   "away": "صنداونز",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "أروسا",
+   "away": "أتلتيكو مدريد",
+   "hs": 0,
+   "as": 5,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "رايو ماخاداهوندا",
+   "away": "أوساسونا",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "سانت أندرو",
+   "away": "فالنسيا",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ريوس",
+   "away": "ريال سوسيداد",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "جيرونا",
+   "away": "ألافيس",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ميرانديس",
+   "away": "ديبورتيفو لاكورونيا",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "قادش",
+   "away": "سبورتنج خيخون",
+   "status": "scheduled",
+   "time": "8:00 م"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "أندورا",
+   "away": "تينيريفي",
+   "status": "scheduled",
+   "time": "8:00 م"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ريال أفيلا",
+   "away": "ريال مدريد",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "غرناطة",
+   "away": "أتلتيك بلباو",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "فليتوود تاون",
+   "away": "إيفرتون",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "ماتش الليلة · كأس ملك إسبانيا",
+  "time": "10:00 م",
+  "home": "ريال أفيلا",
+  "homeCode": "AVI",
+  "homeColor": "#4A5670",
+  "homeNote": "سيجوندا RFEF · خرّج خيتافي",
+  "away": "ريال مدريد",
+  "awayCode": "RMA",
+  "awayColor": "#FEBE10",
+  "awayNote": "التاني في الليجا · 40 نقطة"
+ },
+ "updatedLabel": "الخميس 9:30 ص"
+}
