@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T20:20:00+02:00",
- "updatedLabel": "الأربع 8:20 م",
+ "updated": "2026-12-17T12:20:37+02:00",
+ "updatedLabel": "الخميس 12:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -59,6 +59,44 @@
     }
    ],
    "updatedLabel": "10 ديسمبر"
+  },
+  {
+   "id": "nyoni-renewal-liv",
+   "player": "تري نيوني",
+   "position": "وسط",
+   "age": 19,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "ليفربول (تجديد)",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "official",
+   "summary": "ليفربول أعلن رسمياً إن لاعب الوسط الشاب تري نيوني مضى عقد جديد طويل المدى مع النادي. ده تاني تجديد ليه بعد عقده اللي مضاه صيف 2025. النادي مقالش مدة العقد بالظبط في الخبر، والتجديد بيأكد إن ليفربول شايفه جزء من مستقبل الوسط.",
+   "timeline": [
+    {
+     "date": "4 ديسمبر",
+     "text": "تقارير (عن رومانو): اتفاق على تمديد عقد نيوني"
+    },
+    {
+     "date": "4 ديسمبر",
+     "text": "ليفربول أعلن رسمياً توقيع نيوني على عقد جديد طويل المدى"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Liverpool FC (رسمي)",
+     "url": "https://www.liverpoolfc.com/news/trey-nyoni-signs-new-long-term-liverpool-contract"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-transfer-news-trey-nyoni-contract-extension-agreement-fabrizio-romano"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/mac-allister-and-nyoni-liverpool-handed-major-contract-boost"
+    }
+   ],
+   "updatedLabel": "17 ديسمبر"
   },
   {
    "id": "valverde-renewal-rma",
@@ -199,36 +237,6 @@
    "updatedLabel": "3 ديسمبر"
   },
   {
-   "id": "nyoni-renewal-liv",
-   "player": "تري نيوني",
-   "position": "وسط",
-   "age": 19,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "ليفربول (تجديد)",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "talks",
-   "summary": "تقارير النهارده بتقول إن ليفربول وصل لاتفاق على تمديد عقد لاعب الوسط الشاب نيوني، والكلام منسوب لفابريزيو رومانو. وفيه كمان أخبار إيجابية عن ملف تجديد ماك أليستر. مدة العقد والتفاصيل مش واضحة لحد دلوقتي، ومفيش إعلان رسمي.",
-   "timeline": [
-    {
-     "date": "4 ديسمبر",
-     "text": "تقارير (عن رومانو): اتفاق على تمديد عقد نيوني"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-transfer-news-trey-nyoni-contract-extension-agreement-fabrizio-romano"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/mac-allister-and-nyoni-liverpool-handed-major-contract-boost"
-    }
-   ],
-   "updatedLabel": "4 ديسمبر"
-  },
-  {
    "id": "balde-exit-bar",
    "player": "أليخاندرو بالدي",
    "position": "ظهير أيسر",
@@ -239,7 +247,7 @@
    "toColor": "#555555",
    "fee": "",
    "status": "talks",
-   "summary": "رومانو قال إن فيه احتمالات لخروج بالدي في يناير، وقيمته حوالي 40 مليون يورو. ليفربول دلوقتي الأكثر تحرك: TEAMtalk بيقول إنه اتكلم تاني مع معسكر اللاعب، وموندو ديبورتيفو أكد إن ليفربول من المهتمين. يونايتد وروما كمان في الصورة. بالدي نفسه قال إن عنده عقد مع برشلونة، ولسه مفيش عرض رسمي.",
+   "summary": "رومانو قال إن فيه احتمالات لخروج بالدي في يناير، وقيمته حوالي 40 مليون يورو. ليفربول دلوقتي الأكثر تحرك: TEAMtalk بيقول إنه اتكلم تاني مع معسكر اللاعب، وموندو ديبورتيفو أكد إن ليفربول من المهتمين. يونايتد وروما كمان في الصورة. بالدي نفسه قال إن عنده عقد مع برشلونة، ولسه مفيش عرض رسمي. بالدي ساب الباب مفتوح لما اتسأل عن مستقبله.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -256,6 +264,10 @@
     {
      "date": "16 ديسمبر",
      "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "بالدي لـTV3 عن مستقبله: \"اللي هيحصل هيحصل\"، وليفربول ويونايتد لسه مهتمين"
     }
    ],
    "sources": [
@@ -274,9 +286,13 @@
     {
      "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "TV3 / ESPN (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
     }
    ],
-   "updatedLabel": "16 ديسمبر"
+   "updatedLabel": "17 ديسمبر"
   },
   {
    "id": "haaland-new-bar",
@@ -485,36 +501,6 @@
     }
    ],
    "updatedLabel": "13 ديسمبر"
-  },
-  {
-   "id": "veiga-new-mun",
-   "player": "ريناتو فييجا",
-   "position": "مدافع",
-   "age": 23,
-   "from": "فياريال",
-   "fromColor": "#FFE667",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "يونايتد بيتابع مدافع تشيلسي السابق البرتغالي ريناتو فييجا قبل فتح ميركاتو يناير، وتقارير بتقول إنه في مقدمة المهتمين. فييجا بيلعب قلب دفاع وظهير شمال وكمان وسط، وده اللي عاجب بوكيتينو. لسه مفيش عرض رسمي أو مبلغ مؤكد من مصدر موثوق.",
-   "timeline": [
-    {
-     "date": "30 نوفمبر",
-     "text": "تقارير: يونايتد بيراقب فييجا لصالح بوكيتينو"
-    },
-    {
-     "date": "3 ديسمبر",
-     "text": "FootballTransfers: يونايتد في مقدمة السباق قبل يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-lead-race-for-renato-veiga-ahead-of-january-window"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
   },
   {
    "id": "endrick-new-che",
@@ -1047,6 +1033,58 @@
     }
    ],
    "updatedLabel": "16 ديسمبر"
+  },
+  {
+   "id": "mbappe-renewal-rma",
+   "player": "كيليان مبابي",
+   "position": "مهاجم",
+   "age": 28,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فابريزيو رومانو قال لـDAZN إن ريال مدريد ناوي يفتح مفاوضات تجديد عقد مبابي خلال 2027. الفرنساوي مش بيدوّر على نادي تاني ومبسوط في مدريد. لسه مفيش مفاوضات فعلية ولا تفاصيل عن مدة أو شروط.",
+   "timeline": [
+    {
+     "date": "17 ديسمبر",
+     "text": "رومانو: مدريد هيبدأ كلام التجديد مع مبابي في 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano / DAZN (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
+    }
+   ],
+   "updatedLabel": "17 ديسمبر"
+  },
+  {
+   "id": "kone-new-che",
+   "player": "مانو كونيه",
+   "position": "وسط",
+   "age": 25,
+   "from": "روما",
+   "fromColor": "#8E1F2F",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "لا ريبوبليكا بتقول إن اهتمام تشيلسي بلاعب وسط روما الفرنساوي رجع تاني، بعد ما كان عايزه في الصيف اللي فات. لسه مفيش عرض ولا مفاوضات مؤكدة، ومفيش رقم معروف لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "17 ديسمبر",
+     "text": "لا ريبوبليكا: تشيلسي رجع يفكر في كونيه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "La Repubblica (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
+    }
+   ],
+   "updatedLabel": "17 ديسمبر"
   }
  ]
 }
