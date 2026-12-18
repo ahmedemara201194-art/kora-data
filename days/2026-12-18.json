@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-18",
+ "label": "الجمعة 18 ديسمبر",
+ "short": "الجمعة 18",
+ "pressers": [],
+ "news": [
+  {
+   "id": "real-madrid-avila-copa",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد يعدّي ريال أفيلا 3-1 ويوصل دور الـ16 في الكاس",
+   "summary": "مورينيو غيّر 9 لاعيبة وريّح مبابي وبيلينجهام وفالفيردي. دومفريس جاب أول أهدافه مع الريال، وكارلوس إسبي وفينيسيوس زوّدوا، وأفيلا قلّل بهدف في مرمى لونين.",
+   "source": "ESPN",
+   "time": "12:21 ص",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401938083"
+  },
+  {
+   "id": "athletic-granada-copa-roundup",
+   "comp": "الدوري الإسباني",
+   "color": "#EE2523",
+   "title": "أتلتيك بلباو يكتسح غرناطة 6-0.. وسبورتنج وتينيريفي يعدّوا",
+   "summary": "أتلتيك عمل أكبر نتيجة في ليلة الكاس. سبورتنج خيخون قلبها على قادش 4-2 في الوقت الإضافي، وتينيريفي خرّج أندورا بالترجيح. قرعة دور الـ16 النهارده الساعة 2 الضهر بتوقيت القاهرة، والماتشات من 5 لـ 7 يناير.",
+   "source": "ESPN",
+   "time": "12:00 ص",
+   "url": "https://www.espn.com.co/futbol/partido/_/juegoId/401938070/athletic-club-granada"
+  },
+  {
+   "id": "everton-fleetwood-semis",
+   "comp": "الدوري الإنجليزي",
+   "color": "#003399",
+   "title": "إيفرتون يكتسح فليتوود 4-0 ويقابل سيتي في نص نهائي كأس الرابطة",
+   "summary": "تييرنو باري جاب دبل، وتاركوفسكي وتايريك جورج سجّلوا كمان. إيفرتون كمّل مربع نص النهائي، وهيواجه مانشستر سيتي حامل اللقب.",
+   "source": "Sky Sports",
+   "time": "1:56 ص",
+   "url": "https://www.skysports.com/football/news/13624892/fleetwood-0-4-everton-thierno-barry-scores-twice-as-toffees-thrash-league-two-side-to-complete-carabao-cup-semi-final-line-up"
+  },
+  {
+   "id": "weekend-arsenal-united",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "ويك إند ساخن: أرسنال المتصدر يستقبل يونايتد اللي ممكن يبقى الأخير",
+   "summary": "يونايتد ممكن يدخل ماتش الحد في المركز الـ20 لو بالاس مخسرش من سندرلاند قبلها. وبكرة ليفربول يستقبل توتنهام، وليفربول كسب 3 بس من 8 ماتشات في أنفيلد.",
+   "source": "AFP",
+   "time": "6:00 ص",
+   "url": "https://www.malaymail.com/news/sports/2026/12/18/premier-league-preview-man-utds-christmas-nightmare-liverpools-fading-anfield-fear-factor-and-oneils-fight-for-survival/247676"
+  },
+  {
+   "id": "scholes-man-united",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "سكولز: لاعيبة يونايتد عدّى عليهم الزمن.. بس الفريق مش هينزل",
+   "summary": "بول سكولز اتفق مع روني إن كذا لاعب في يونايتد مستواه نزل، لكنه شايف إن فريق بوكيتينو عنده اللي يكفي عشان يهرب من الهبوط.",
+   "source": "ESPN",
+   "time": "7:02 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford"
+  },
+  {
+   "id": "united-schlotterbeck",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "شائعة: يونايتد عينه على شلوتربيك مدافع دورتموند",
+   "summary": "حسب تقارير نقلتها ESPN، يونايتد بيتابع المدافع الألماني (27 سنة) وتمنه ممكن يوصل لحوالي 70 مليون يورو، وكمان بيدوّر على ظهير شمال في يناير.",
+   "source": "ESPN",
+   "time": "10:29 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund"
+  },
+  {
+   "id": "arsenal-hincapie-chelsea-nusa",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "شائعات: أرسنال يجدد لهينكابي وتشيلسي عايز يخطف نوسا",
+   "summary": "تقارير بتقول إن أرسنال اتفق مع هينكابي على عقد طويل، وإن تشيلسي ناوي يدخل على صفقة أنطونيو نوسا جناح لايبزيج، وبيجهّز عرض 50 مليون يورو لمانو كوني لاعب روما.",
+   "source": "FootballTransfers",
+   "time": "11:03 م",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-agree-deal-60m-star-chelsea-hijack-transfer-ft-recap"
+  },
+  {
+   "id": "trabzonspor-salah-conference",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "طرابزون من غير صلاح يخسر 2-1 من النجم الأحمر بس يطلع من التوب 8",
+   "summary": "صلاح غاب بشد في فخده الشمال حسب بيان النادي ومفيش ميعاد لرجوعه. طرابزون ضمن دور الـ16 في بطولة أوروبية كبيرة لأول مرة من 31 سنة.",
+   "source": "Flashscore",
+   "time": "11:55 م",
+   "url": "https://www.flashscore.com/news/crvena-trabzonspor-report-conference-league-december-17th-2026/Gnyuq5B7/"
+  },
+  {
+   "id": "conference-brighton-getafe",
+   "comp": "أوروبا",
+   "color": "#0057B8",
+   "title": "دوري المؤتمر: برايتون يتعادل ويوصل الـ16 وخيتافي يقلبها على أياكس",
+   "summary": "برايتون تعادل 1-1 مع باناثينايكوس وضمن دور الـ16، وخيتافي كسب أياكس 2-1 بعشرة لاعيبة وحجز مكان في الملحق.",
+   "source": "112.ua",
+   "time": "2:16 ص",
+   "url": "https://112.ua/en/liga-konferencij-17-grudna-2026-rezultati-6-go-turu-ta-klucovi-matci-turu-205538"
+  },
+  {
+   "id": "haaland-santa",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "هالاند يلبس بابا نويل ويهزّر مع مشجع ليونايتد",
+   "summary": "مهاجم سيتي ظهر بلبس سانتا كلوز في فيديو كريسماس ورمى إفيه على جمهور الجار، في أسبوع يونايتد فيه بيصارع تحت الجدول.",
+   "source": "ESPN",
+   "time": "7:02 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city"
+  },
+  {
+   "id": "belgium-balogun-fifa",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "بلجيكا بتفكر تاخد خطوة قانونية بسبب قرار فيفا في قضية بالوجن",
+   "summary": "الاتحاد البلجيكي هيستشير محامين من برا بعد ما فيفا علّق إيقاف مهاجم أمريكا في كاس العالم، ورئيسة الاتحاد قالت إنهم مستنيين إجابات وقرارات واضحة.",
+   "source": "ESPN",
+   "time": "3:15 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
+  },
+  {
+   "id": "lewandowski-bayern",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ليفاندوفسكي نفسه يساعد بايرن في أزمة الإصابات",
+   "summary": "مهاجم شيكاغو فاير قال إنه كان هيبقى مبسوط لو رجع يساعد بايرن، اللي بيعاني من غير هاري كين المصاب.",
+   "source": "ESPN",
+   "time": "7:02 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50810204/chicago-fire-robert-lewandowski-bayern-munich"
+  }
+ ],
+ "results": [
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "ريال أفيلا",
+   "away": "ريال مدريد",
+   "hs": 1,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32",
+   "home": "غرناطة",
+   "away": "أتلتيك بلباو",
+   "hs": 0,
+   "as": 6,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32 · بعد الوقت الإضافي",
+   "home": "قادش",
+   "away": "سبورتنج خيخون",
+   "hs": 2,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "كأس ملك إسبانيا · دور الـ32 · تينيريفي بالترجيح 3-1",
+   "home": "أندورا",
+   "away": "تينيريفي",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "كأس الرابطة الإنجليزية · ربع النهائي",
+   "home": "فليتوود تاون",
+   "away": "إيفرتون",
+   "hs": 0,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "دوري المؤتمر الأوروبي · الجولة 6",
+   "home": "باناثينايكوس",
+   "away": "برايتون",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري المؤتمر الأوروبي · الجولة 6",
+   "home": "خيتافي",
+   "away": "أياكس",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "دوري المؤتمر الأوروبي · الجولة 6",
+   "home": "النجم الأحمر",
+   "away": "طرابزون سبور",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "الجمعة 9:01 ص"
+}
