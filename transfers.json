@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:20:00+02:00",
- "updatedLabel": "الجمعة 12:20 م",
+ "updated": "2026-12-18T20:25:00+02:00",
+ "updatedLabel": "الجمعة 8:25 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -225,7 +225,7 @@
    "toColor": "#A50044",
    "fee": "",
    "status": "rumour",
-   "summary": "برشلونة حسب Foot Mercato بدأ كلام مع رافاييلا بيمنتا وكيلة هالاند، ولابورتا نفسه في صفقة الصيف الجاي. Football Insider كان قال إن برشلونة اختياره الأول لو ساب سيتي، وريال مدريد وأرسنال مهتمين. كل ده مربوط بقضية سيتي مع البريميرليج، وعقده لحد 2034، ومفيش أي كلام مع سيتي نفسه.",
+   "summary": "برشلونة حسب Foot Mercato فتح كلام مع وكيلة هالاند عشان الصيف، وماركا بتقول إن البارسا هيتحرك بجد لو مانشستر سيتي خد عقوبة كبيرة في قضيته مع البريميرليج. ماركا قدّرت التكلفة بحوالي 200 مليون يورو وراتب 30 مليون في السنة، وده رقم صعب على برشلونة. ريال مدريد وأرسنال مهتمين، وعقده لحد 2034، ومفيش أي كلام مع سيتي.",
    "timeline": [
     {
      "date": "12 ديسمبر",
@@ -234,6 +234,10 @@
     {
      "date": "16 ديسمبر",
      "text": "Foot Mercato: برشلونة فتح كلام مع وكيلة هالاند عشان الصيف"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "ماركا: برشلونة هيتحرك لو سيتي اتعاقب بشدة، والصفقة حوالي 200 مليون يورو"
     }
    ],
    "sources": [
@@ -244,9 +248,13 @@
     {
      "name": "Foot Mercato (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Marca)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
     }
    ],
-   "updatedLabel": "16 ديسمبر"
+   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "verbruggen-new-mun",
@@ -519,7 +527,7 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "ديفيد أورنستين قال لـThe Athletic إن نوسا الهدف رقم واحد لأرسنال في مركز الجناح الشمال، والإندبندنت بتقول إن اللاعب نفسه مفضّل أرسنال عن باريس. المشكلة في السعر: لايبزيج طالب حوالي 100 مليون يورو، وذا تايمز بتقول ممكن يوصل لـ108 مليون إسترليني، يعني رقم قياسي للنادي. تشيلسي كمان دخل على الخط. مفيش عرض رسمي ولا اتفاق مؤكد من مصدر كبير لحد دلوقتي.",
+   "summary": "أورنستين كان قال إن نوسا الهدف الأول لأرسنال في الجناح الشمال، وتقارير ألمانية تكلمت عن اتفاق مع اللاعب. بس مارسيل شيفر مدير لايبزيج الرياضي قفل الباب وقال لسكاي ألمانيا إن نوسا مش هيمشي في يناير. الميرور بتقول إن أرسنال اتطلب منه حوالي 120 مليون يورو، فبدأ يدوّر على بدايل زي الزلزولي وكروبي. تشيلسي كمان كان داخل الخط. الصفقة في يناير شبه مقفولة والكلام ممكن يرجع في الصيف.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -548,6 +556,14 @@
     {
      "date": "16 ديسمبر",
      "text": "أورنستين: نوسا الهدف الأول لأرسنال، وذا تايمز: لايبزيج ممكن يطلب 108 مليون إسترليني"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "مدير لايبزيج الرياضي لسكاي ألمانيا: نوسا هيفضل معانا بعد ميركاتو الشتا"
+    },
+    {
+     "date": "18 ديسمبر",
+     "text": "الميرور: أرسنال اتقال له 120 مليون يورو وبدأ يبص لأهداف تانية"
     }
    ],
    "sources": [
@@ -578,6 +594,14 @@
     {
      "name": "The Independent (عبر Football365)",
      "url": "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer"
+    },
+    {
+     "name": "ESPN (عن Sky Germany)",
+     "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Daily Mirror)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
     }
    ],
    "updatedLabel": "18 ديسمبر"
@@ -711,7 +735,7 @@
    "toColor": "#FB090B",
    "fee": "",
    "status": "rumour",
-   "summary": "رومانو بيقول إن ميلان مستعد يعمل أي حاجة عشان ياخد إندريك، والتقارير بتتكلم إنه ممكن يدفع لحد 80 مليون يورو سواء إعارة أو بيع نهائي. ريال مدريد لسه متردد ومش عايز يفرّط في البرازيلي. أرسنال وتشيلسي اتربطوا بيه برضه، ومفيش عرض رسمي معلن.",
+   "summary": "جازيتا ديلو سبورت بتقول إن إندريك نفسه قال إنه عايز يسيب ريال مدريد، وميلان مستعد يعرض 60 مليون يورو + متغيرات وممكن يوصل لـ80 مليون. ريال مدريد لو وافق هيطلب بند إعادة شراء. رومانو كان قال إن ميلان هيعمل اللي يقدر عليه. تشيلسي وأرسنال اتربطوا بيه، وكارلوس فوربس من بروج بديل أرخص لميلان. لسه مفيش عرض رسمي معلن.",
    "timeline": [
     {
      "date": "15 نوفمبر",
@@ -720,15 +744,23 @@
     {
      "date": "6 ديسمبر",
      "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "جازيتا: إندريك عايز يمشي، وميلان مستعد بـ60 مليون + متغيرات وممكن يوصل 80"
     }
    ],
    "sources": [
     {
      "name": "Fabrizio Romano (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Gazzetta dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
     }
    ],
-   "updatedLabel": "8 ديسمبر"
+   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "vinicius-new-ars",
@@ -839,20 +871,28 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "الديلي ميل بتقول إن أرسنال بيتابع جناح بيتيس المغربي ضمن أكتر من نادي أوروبي مهتم. التقرير بيقول إن بيتيس غالباً هيطلب حوالي 50 مليون إسترليني. ده اهتمام بس، مفيش مفاوضات أو عرض مؤكد، وأرسنال لسه بيدوّر على جناح شمال وعنده أسماء تانية زي نوسا.",
+   "summary": "بعد ما لايبزيج رفض يبيع نوسا في يناير، الميرور بتقول إن أرسنال حاطط الزلزولي في قايمة من 5 أجنحة، معاه كروبي (بورنموث) وكوفاني (ليفركوزن). الديلي ميل كانت قالت إن بيتيس ممكن يطلب حوالي 50 مليون إسترليني. لسه اهتمام بس، من غير مفاوضات أو عرض مؤكد.",
    "timeline": [
     {
      "date": "11 ديسمبر",
      "text": "الديلي ميل: أرسنال مهتم، والسعر المتوقع حوالي 50 مليون إسترليني"
+    },
+    {
+     "date": "18 ديسمبر",
+     "text": "الميرور: الزلزولي ضمن قايمة من 5 أجنحة لأرسنال بعد قفل باب نوسا"
     }
    ],
    "sources": [
     {
      "name": "ESPN Transfer Talk (عن Daily Mail)",
      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Daily Mirror)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
     }
    ],
-   "updatedLabel": "12 ديسمبر"
+   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "zirkzee-exit-mun",
@@ -921,24 +961,32 @@
    "age": 25,
    "from": "مانشستر سيتي",
    "fromColor": "#6CABDD",
-   "to": "غير محدد (يوفنتوس؟)",
+   "to": "غير محدد (يوفنتوس / ميلان؟)",
    "toColor": "#555555",
    "fee": "",
    "status": "rumour",
-   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير، من غير ما يحدد الوجهة. جازيتا ديلو سبورت قالت إن يوفنتوس حاططه في قايمته. لسه مفيش مفاوضات معلنة ولا رقم.",
+   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. جازيتا قالت إن يوفنتوس حاططه في قايمته، وكوريري ديلو سبورت بتقول إن ميلان كمان حاطه ضمن أهدافه. لسه مفيش مفاوضات معلنة ولا رقم.",
    "timeline": [
     {
      "date": "16 ديسمبر",
      "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
     }
    ],
    "sources": [
     {
      "name": "Fabrizio Romano (عبر Dave.sport)",
      "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
     }
    ],
-   "updatedLabel": "16 ديسمبر"
+   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "quansah-new-che",
