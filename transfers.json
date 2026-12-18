@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:20:00+02:00",
- "updatedLabel": "الخميس 8:20 م",
+ "updated": "2026-12-18T12:20:00+02:00",
+ "updatedLabel": "الجمعة 12:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -59,86 +59,6 @@
     }
    ],
    "updatedLabel": "10 ديسمبر"
-  },
-  {
-   "id": "nyoni-renewal-liv",
-   "player": "تري نيوني",
-   "position": "وسط",
-   "age": 19,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "ليفربول (تجديد)",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "official",
-   "summary": "ليفربول أعلن رسمياً إن لاعب الوسط الشاب تري نيوني مضى عقد جديد طويل المدى مع النادي. ده تاني تجديد ليه بعد عقده اللي مضاه صيف 2025. النادي مقالش مدة العقد بالظبط في الخبر، والتجديد بيأكد إن ليفربول شايفه جزء من مستقبل الوسط.",
-   "timeline": [
-    {
-     "date": "4 ديسمبر",
-     "text": "تقارير (عن رومانو): اتفاق على تمديد عقد نيوني"
-    },
-    {
-     "date": "4 ديسمبر",
-     "text": "ليفربول أعلن رسمياً توقيع نيوني على عقد جديد طويل المدى"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Liverpool FC (رسمي)",
-     "url": "https://www.liverpoolfc.com/news/trey-nyoni-signs-new-long-term-liverpool-contract"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-transfer-news-trey-nyoni-contract-extension-agreement-fabrizio-romano"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/mac-allister-and-nyoni-liverpool-handed-major-contract-boost"
-    }
-   ],
-   "updatedLabel": "17 ديسمبر"
-  },
-  {
-   "id": "valverde-renewal-rma",
-   "player": "فيدي فالفيردي",
-   "position": "وسط",
-   "age": 28,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "official",
-   "summary": "ريال مدريد أعلن رسمياً يوم 4 ديسمبر تمديد عقد الكابتن فيدي فالفيردي لحد 30 يونيو 2031 بدل 2029. الأوروجوياني جه مدريد سنة 2016 وهو عنده 18 سنة، ولعب 390 ماتش وجاب 45 جول وكسب 14 بطولة منهم دوري أبطال مرتين. النادي ماأعلنش الراتب ولا الشرط الجزائي. فاضل تجديد بيلينجهام.",
-   "timeline": [
-    {
-     "date": "20 نوفمبر",
-     "text": "AS ورومانو: اتفاق نهائي على التجديد لحد 2031"
-    },
-    {
-     "date": "4 ديسمبر",
-     "text": "FootballTransfers: مدريد ضمن بقاء الكابتن بعقد لحد 2031"
-    },
-    {
-     "date": "4 ديسمبر",
-     "text": "ريال مدريد يعلن رسمياً التجديد لحد 2031"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ريال مدريد (رسمي)",
-     "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-valverde-04-12-2026"
-    },
-    {
-     "name": "AS + Fabrizio Romano (عبر AfricaSoccer)",
-     "url": "https://africasoccer.com/real-madrid-make-federico-valverde-a-cornerstone-of-their-plans-with-deal-to-2031/"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-secure-captain-fede-valverde-on-new-deal-until-2031"
-    }
-   ],
-   "updatedLabel": "8 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -599,7 +519,7 @@
    "toColor": "#EF0107",
    "fee": "",
    "status": "rumour",
-   "summary": "أرسنال عايز جناح شمال جديد ونوسا اسم أساسي في القايمة، ودلوقتي تشيلسي دخل السباق كمان حسب الديلي ميل. مصادر ESPN بتقول إن لايبزيج مش هيبيع في يناير وإن السعر مش أقل من 100 مليون يورو. نوسا نفسه قال إنه مبسوط في ألمانيا. مفيش عرض رسمي من أي نادي لحد دلوقتي.",
+   "summary": "ديفيد أورنستين قال لـThe Athletic إن نوسا الهدف رقم واحد لأرسنال في مركز الجناح الشمال، والإندبندنت بتقول إن اللاعب نفسه مفضّل أرسنال عن باريس. المشكلة في السعر: لايبزيج طالب حوالي 100 مليون يورو، وذا تايمز بتقول ممكن يوصل لـ108 مليون إسترليني، يعني رقم قياسي للنادي. تشيلسي كمان دخل على الخط. مفيش عرض رسمي ولا اتفاق مؤكد من مصدر كبير لحد دلوقتي.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -624,6 +544,10 @@
     {
      "date": "11 ديسمبر",
      "text": "الديلي ميل: تشيلسي دخل السباق، ومصادر ESPN: السعر 100 مليون يورو على الأقل"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "أورنستين: نوسا الهدف الأول لأرسنال، وذا تايمز: لايبزيج ممكن يطلب 108 مليون إسترليني"
     }
    ],
    "sources": [
@@ -646,9 +570,17 @@
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    },
+    {
+     "name": "The Athletic / The Times (عبر CaughtOffside)",
+     "url": "https://caughtoffside.com/2026/12/16/arsenal-must-pay-108m-for-antonio-nusa-transfer"
+    },
+    {
+     "name": "The Independent (عبر Football365)",
+     "url": "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer"
     }
    ],
-   "updatedLabel": "12 ديسمبر"
+   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "richarlison-new-mun",
