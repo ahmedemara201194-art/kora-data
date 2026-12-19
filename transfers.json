@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T12:20:00+02:00",
- "updatedLabel": "السبت 12:20 م",
+ "updated": "2026-12-19T20:20:00+02:00",
+ "updatedLabel": "السبت 8:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -753,32 +753,6 @@
    "updatedLabel": "13 ديسمبر"
   },
   {
-   "id": "endrick-new-che",
-   "player": "إندريك",
-   "position": "مهاجم",
-   "age": 20,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "تقارير بتقول إن تشيلسي فتح اتصالات عشان يضم إندريك في يناير. ريال مدريد ومورينيو عايزين البرازيلي يفضل حسب رومانو، وميلان وروما كمان مهتمين. لسه مفيش عرض مؤكد من مصدر كبير.",
-   "timeline": [
-    {
-     "date": "3 ديسمبر",
-     "text": "FootballTransfers: تشيلسي اتصل بخصوص إندريك لشهر يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-endrick-real-madrid-january-2027"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
-  },
-  {
    "id": "gravenberch-new-che",
    "player": "رايان جرافنبرخ",
    "position": "وسط",
@@ -899,7 +873,7 @@
    "toColor": "#034694",
    "fee": "",
    "status": "rumour",
-   "summary": "تشيلسي بيضغط عشان يخطف سكوت وبقى المرشح الأول حسب Football Insider، بس بورنموث عايز يقفل الباب قدام أي عروض في يناير بعد ما رفض كذا عرض في الصيف. سكاي قالت قبل كده إن أرسنال وليفربول كمان في السباق وإن بورنموث ممكن يطلب لحد 100 مليون إسترليني شاملة المتغيرات. مفيش عرض رسمي لحد دلوقتي.",
+   "summary": "تشيلسي بقى المرشح الأول لضم سكوت، وصحفي تشيلسي سايمون فيليبس بيقول إن الاتفاق مع اللاعب نفسه شبه خلص. المشكلة في بورنموث اللي رفض عروض قبل كده وعايز يقفل باب يناير، والتقديرات بتقول إن العرض لازم يقرب من 120 مليون يورو. عقده لحد 2028، وأرسنال وليفربول كانوا في الصورة برضه. مفيش اتفاق بين الناديين.",
    "timeline": [
     {
      "date": "12 نوفمبر",
@@ -912,6 +886,10 @@
     {
      "date": "6 ديسمبر",
      "text": "Football Insider: تشيلسي المرشح الأول، وبورنموث عايز يرفض عروض يناير"
+    },
+    {
+     "date": "10 ديسمبر",
+     "text": "سايمون فيليبس (عبر FootballTransfers): الاتفاق مع اللاعب شبه خلص، وتشيلسي ممكن يحتاج يوصل لحوالي 120 مليون يورو"
     }
    ],
    "sources": [
@@ -926,9 +904,13 @@
     {
      "name": "Football Insider (عبر FootballTransfers)",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/chelsea-on-the-verge-of-eur120m-january-signing"
     }
    ],
-   "updatedLabel": "8 ديسمبر"
+   "updatedLabel": "19 ديسمبر"
   },
   {
    "id": "endrick-new-mil",
@@ -1185,6 +1167,36 @@
     }
    ],
    "updatedLabel": "17 ديسمبر"
+  },
+  {
+   "id": "malen-new-mun",
+   "player": "دونيل مالين",
+   "position": "مهاجم",
+   "age": 27,
+   "from": "روما",
+   "fromColor": "#8E1F2F",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "يونايتد وأرسنال اتواصلوا مع وكلاء مالين عشان يعرفوا موقفه قبل يناير، بس مفيش عرض رسمي من أي ناحية. روما مش ناوي يبيع وعقده لحد 2030، والكلام عن سعر مبدئي بين 80 و85 مليون يورو لو روما فكر يسمع. توتنهام ونيوكاسل وبرشلونة وبايرن وباريس كمان مهتمين حسب التقارير.",
+   "timeline": [
+    {
+     "date": "15 ديسمبر",
+     "text": "The Daily Briefing (عبر CaughtOffside): يونايتد وأرسنال اتصلوا بوكلائه وهيرجعوا يسألوا في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CaughtOffside",
+     "url": "https://www.caughtoffside.com/2026/12/15/man-united-arsenal-face-uphill-battle-for-striker-cost/"
+    },
+    {
+     "name": "FootballTransfers (عبر LiveScore)",
+     "url": "https://www.livescore.com/en/news/football/premier-league/man-utd-and-arsenal-contact-donyell-malen-over-january-transfer-footballtransfers/"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
   }
  ]
 }
