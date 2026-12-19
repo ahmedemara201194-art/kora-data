@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T20:25:00+02:00",
- "updatedLabel": "الجمعة 8:25 م",
+ "updated": "2026-12-19T12:20:00+02:00",
+ "updatedLabel": "السبت 12:20 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -71,7 +71,7 @@
    "toColor": "#FEBE10",
    "fee": "",
    "status": "advanced",
-   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد رسمياً، ورومانو بيقول الاتفاق الشفهي مع ريال مدريد جاهز والـ\"here we go\" جاية. الصحافة الإسبانية بتتكلم عن عقد 3 سنين، وهيلعب مع فريق الشباب لحد ما الكاستيا يقدر يسجّله في يناير. ريال مدريد لسه معلنش رسمياً. Sport قدّرت التكلفة الكاملة بحوالي 10 مليون يورو، وتقارير تانية بتقول التعويض ليونايتد أقل بكتير. وآخر الأخبار إن مدريد بدأ كلام رسمي مع يونايتد عشان يخلّص الورق قريب. آخر التقارير بتقول إن الشروط اتقفلت على عقد 3 سنين (الحد الأقصى للناشئين)، والتسجيل مستني موافقة فيفا الخاصة بانتقالات القُصّر.",
+   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد، ورومانو قال إن الاتفاق الشفهي مع ريال مدريد جاهز. التقارير بتتكلم عن عقد 3 سنين (الحد الأقصى للناشئين) والتسجيل مستني موافقة فيفا الخاصة بالقُصّر. حسب سكاي، المفاوضات بين الناديين ماشية ويونايتد متوقع ياخد مبلغ أعلى من تعويضات فيفا العادية مع نسبة مضمونة من أي بيع جاي، والديلي ميل بتقول إن وكلاءه عايزين يأكدوا الصفقة الأسبوع الجاي. المبلغ مش معلن.",
    "timeline": [
     {
      "date": "سبتمبر",
@@ -100,6 +100,10 @@
     {
      "date": "3 ديسمبر",
      "text": "جول: الشروط متفق عليها بالكامل وعقد 3 سنين، وفاضل موافقة فيفا عشان سنه"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "دان خان (سكاي): المفاوضات ماشية، ويونايتد هياخد أكتر من تعويض فيفا مع نسبة من البيع الجاي، والديلي ميل: التأكيد ممكن الأسبوع الجاي"
     }
    ],
    "sources": [
@@ -126,35 +130,43 @@
     {
      "name": "Goal",
      "url": "https://www.livescore.com/en/news/football/laliga/real-madrid-await-fifa-green-light-to-seal-transfer-of-ex-man-utd-wonderkid-jj-gabriel-goal/"
+    },
+    {
+     "name": "Sky Sports / Daily Mail (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "19 ديسمبر"
   },
   {
-   "id": "ndiaye-new-liv",
-   "player": "سيدي نداي",
-   "position": "جناح",
-   "age": 16,
-   "from": "السنغال (أكاديمية)",
-   "fromColor": "#00853F",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
+   "id": "odegaard-renewal-ars",
+   "player": "مارتن أوديجارد",
+   "position": "وسط هجومي",
+   "age": 28,
+   "from": "أرسنال",
+   "fromColor": "#EF0107",
+   "to": "أرسنال (تجديد)",
+   "toColor": "#EF0107",
    "fee": "",
-   "status": "advanced",
-   "summary": "رومانو بيقول إن ليفربول قفل الاتفاق مع الجناح السنغالي الصغير ووكلائه وناديه، والورق متجهز والصفقة هتتعلن رسمي. اللاعب مش هينضم دلوقتي، هيوصل ليفربول سنة 2028 لما يكمّل 18 سنة. المبلغ مش معروف.",
+   "status": "talks",
+   "summary": "أرتيتا أكد إن مفاوضات تجديد عقد كابتن أرسنال بدأت رسمياً. عقده الحالي لحد صيف 2028، والتجديد جزء من موجة تجديدات النادي بعد رايس. مفيش تفاصيل عن مدة العقد الجديد أو الراتب.",
    "timeline": [
     {
-     "date": "26 نوفمبر",
-     "text": "رومانو: الاتفاق اتقفل والورق جاهز، والانضمام في 2028"
+     "date": "19 ديسمبر",
+     "text": "أرتيتا: مفاوضات تجديد عقد أوديجارد بدأت"
     }
    ],
    "sources": [
     {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-liverpool-signing-done-man-utd-striker-blow-barca-targets"
+     "name": "Evening Standard",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-chelsea-man-utd-transfer-news-antonio-nusa-alex-scott-jean-philippe-mateta-endrick-footballtransfers-recap"
     }
    ],
-   "updatedLabel": "3 ديسمبر"
+   "updatedLabel": "19 ديسمبر"
   },
   {
    "id": "balde-exit-bar",
@@ -238,6 +250,10 @@
     {
      "date": "17 ديسمبر",
      "text": "ماركا: برشلونة هيتحرك لو سيتي اتعاقب بشدة، والصفقة حوالي 200 مليون يورو"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "موندو ديبورتيفو: هالاند أولوية برشلونة للصيف قبل جوليان ألفاريز"
     }
    ],
    "sources": [
@@ -252,9 +268,349 @@
     {
      "name": "ESPN Transfer Talk (عن Marca)",
      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "Mundo Deportivo (عبر Evening Standard)",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-agree-nusa-deal-chelsea-rival-7e627187"
     }
    ],
-   "updatedLabel": "18 ديسمبر"
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "bruno-exit-mun",
+   "player": "برونو فيرنانديز",
+   "position": "وسط هجومي",
+   "age": 32,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "غير محدد (بايرن / ميلان / جالطة سراي)",
+   "toColor": "#888888",
+   "fee": "",
+   "status": "rumour",
+   "summary": "ديفيد أورنستين قال إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، والصيف أقرب من يناير. TEAMtalk بيقول إن يونايتد رافض بيعه في يناير بأي سعر، وإن فيه شرط جزائي حوالي 65 مليون يورو للأندية برا إنجلترا. بايرن وميلان وجالطة سراي مهتمين حسب التقارير، ورومانو قال إن بقاءه مش مضمون. لسه مفيش عرض.",
+   "timeline": [
+    {
+     "date": "2 ديسمبر",
+     "text": "أورنستين: فرصة كبيرة يرحل في 2027، والصيف أقرب من يناير"
+    },
+    {
+     "date": "12 ديسمبر",
+     "text": "رومانو: التمديد لـ2028 كان تفعيل بند تلقائي، وبقاءه مش مضمون"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "TEAMtalk: يونايتد مش هيبيعه في يناير بأي سعر، وبايرن وميلان مهتمين، وفيه شرط 65 مليون يورو للأندية برا إنجلترا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "David Ornstein / The Athletic (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/david-ornstein-worrying-update-bruno-fernandes-man-utd-future"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/nico-paz-to-man-utd-fabrizio-romano-confirms-2027-move-likely"
+    },
+    {
+     "name": "TEAMtalk / BBC Gossip (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "tillman-new-mun",
+   "player": "مالك تيلمان",
+   "position": "وسط هجومي",
+   "age": 24,
+   "from": "باير ليفركوزن",
+   "fromColor": "#E32221",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "يونايتد بيفكر في الأمريكي تيلمان، وبوكيتينو معجب بيه حسب التقارير. TEAMtalk بيقول إن ليفركوزن مستعد يسمع عروض وقيمته حوالي 45 مليون يورو، وفولهام وبورنموث كمان بيتابعوا. مفيش عرض مؤكد لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "3 ديسمبر",
+     "text": "تقارير: تيلمان قال \"آه\" لانتقال يناير ليونايتد"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "TEAMtalk: يونايتد متابعه وليفركوزن هيسمع العروض، وقيمته حوالي 45 مليون يورو، وفولهام وبورنموث بيتابعوا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-malik-tillman-bayer-leverkusen-january-2027"
+    },
+    {
+     "name": "TEAMtalk (عبر Evening Standard)",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "nusa-new-ars",
+   "player": "أنطونيو نوسا",
+   "position": "جناح",
+   "age": 21,
+   "from": "لايبزيج",
+   "fromColor": "#DD0741",
+   "to": "أرسنال / تشيلسي",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "أورنستين قال إن نوسا الهدف الأول لأرسنال في الجناح الشمال، وبليتنبرج من سكاي ألمانيا بيقول إن فيه اتفاق مبدئي مع اللاعب نفسه وإنه متحمس للانتقال. المشكلة في لايبزيج: مديره الرياضي قال إن نوسا مش هيمشي في يناير، والتقارير بتتكلم عن سعر بين 100 و120 مليون يورو، وعقده باقي فيه سنتين ونص من غير شرط جزائي. تشيلسي كمان داخل الخط. يناير صعب والصيف أقرب.",
+   "timeline": [
+    {
+     "date": "18 نوفمبر",
+     "text": "سكاي: أرسنال بيتابع نوسا وشاده لمركز الجناح الشمال"
+    },
+    {
+     "date": "أواخر نوفمبر",
+     "text": "Bulinews: لايبزيج رافض البيع في الشتا، والسعر ممكن يعدّي 80 مليون"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
+    },
+    {
+     "date": "2 ديسمبر",
+     "text": "BBC: اجتماع أرتيتا وبيرتا مع كرونكي، وسكاي والإندبندنت: الاهتمام بنوسا حقيقي"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "نوسا للديلي ميل: مبسوط هنا في ألمانيا، ولايبزيج رافض البيع في يناير"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "الديلي ميل: تشيلسي دخل السباق، ومصادر ESPN: السعر 100 مليون يورو على الأقل"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "أورنستين: نوسا الهدف الأول لأرسنال، وذا تايمز: لايبزيج ممكن يطلب 108 مليون إسترليني"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "مدير لايبزيج الرياضي لسكاي ألمانيا: نوسا هيفضل معانا بعد ميركاتو الشتا"
+    },
+    {
+     "date": "18 ديسمبر",
+     "text": "الميرور: أرسنال اتقال له 120 مليون يورو وبدأ يبص لأهداف تانية"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "بليتنبرج (سكاي ألمانيا) عبر الإيفنينج ستاندرد: اتفاق مبدئي مع اللاعب، وفاضل إقناع لايبزيج"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613290"
+    },
+    {
+     "name": "Bulinews",
+     "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
+    },
+    {
+     "name": "FootballTransfers (عن BBC وSky وThe Independent)",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-today-arteta-plan-revealed-as-nusa-paz-messages-land"
+    },
+    {
+     "name": "Daily Mail (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-antonio-nusa-rb-leipzig-official-message-january-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    },
+    {
+     "name": "The Athletic / The Times (عبر CaughtOffside)",
+     "url": "https://caughtoffside.com/2026/12/16/arsenal-must-pay-108m-for-antonio-nusa-transfer"
+    },
+    {
+     "name": "The Independent (عبر Football365)",
+     "url": "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer"
+    },
+    {
+     "name": "ESPN (عن Sky Germany)",
+     "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Daily Mirror)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "Evening Standard (عن Sky Germany)",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-agree-nusa-deal-chelsea-rival-7e627187"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "baena-new-ars",
+   "player": "أليكس باينا",
+   "position": "جناح / صانع ألعاب",
+   "age": 25,
+   "from": "أتلتيكو مدريد",
+   "fromColor": "#CB3524",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "TEAMtalk قال إن أندريا بيرتا المدير الرياضي لأرسنال اتكلم مباشرة مع أتلتيكو على باينا، وتقارير إيطالية بتقول إن أرسنال مستعد يدفع الشرط الجزائي اللي حوالي 80 مليون يورو، ويوفنتوس كمان مهتم. أتلتيكو مش متحمس يبيع في نص الموسم، ولسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "TEAMtalk: بيرتا اتكلم مع أتلتيكو على باينا، وأتلتيكو رافض البيع في يناير"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "توتو يوفي (عن طريق الإيفنينج ستاندرد): أرسنال مستعد يدفع الشرط الجزائي 80 مليون يورو، ويوفنتوس كمان في السباق"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TEAMtalk (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "TuttoJuve (عبر Evening Standard)",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "aitnouri-exit-mci",
+   "player": "ريان آيت نوري",
+   "position": "ظهير أيسر",
+   "age": 25,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "غير محدد (يوفنتوس / ميلان)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. كوريري ديلو سبورت بتقول إن يوفنتوس فتح كلام مع سيتي، وكان قالت قبلها إن ميلان كمان حاطه ضمن أهدافه. الخبر من مصدر واحد، ومفيش رقم معروف.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "كوريري ديلو سبورت (عن طريق عمود BBC): يوفنتوس فتح كلام مع سيتي عشان يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر Dave.sport)",
+     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "Corriere dello Sport (عبر BBC Gossip / The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "kone-new-che",
+   "player": "مانو كونيه",
+   "position": "وسط",
+   "age": 25,
+   "from": "روما",
+   "fromColor": "#8E1F2F",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "اهتمام تشيلسي بلاعب وسط روما الفرنساوي رجع تاني بعد محاولة الصيف اللي فات. TEAMtalk بيقول إن تشيلسي قدّم عرض حوالي 50 مليون إسترليني، لكن روما مش هيبيع قبل ما يلاقي بديل، وتقارير إيطالية بتقول إنه عايز 60 مليون يورو على الأقل. العرض مش متأكد من مصدر تاني.",
+   "timeline": [
+    {
+     "date": "17 ديسمبر",
+     "text": "لا ريبوبليكا: تشيلسي رجع يفكر في كونيه"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "TEAMtalk: تشيلسي قدّم عرض 50 مليون إسترليني، وروما عايز يجيب بديل الأول"
+    }
+   ],
+   "sources": [
+    {
+     "name": "La Repubblica (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
+    },
+    {
+     "name": "TEAMtalk (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "alvarez-new-che",
+   "player": "جوليان ألفاريز",
+   "position": "مهاجم",
+   "age": 26,
+   "from": "أتلتيكو مدريد",
+   "fromColor": "#CB3524",
+   "to": "تشيلسي / أرسنال",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "Football365 بيقول إن وسيط ألفاريز بلّغ تشيلسي إنه حر يقدّم عرض، وأرسنال كمان مهتم. برشلونة حاطه بعد هالاند في أولوياته للصيف حسب موندو ديبورتيفو. مفيش عرض رسمي، والخبر من مصدر واحد.",
+   "timeline": [
+    {
+     "date": "19 ديسمبر",
+     "text": "Football365: وسيط ألفاريز قال لتشيلسي إنه يقدر يقدّم عرض"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Football365 (عبر Evening Standard)",
+     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
+  },
+  {
+   "id": "chiesa-exit-liv",
+   "player": "فيديريكو كييزا",
+   "position": "جناح",
+   "age": 29,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "غير محدد (لاتسيو / روما / كومو)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جازيتا ديلو سبورت بتقول إن كييزا عايز يمشي إعارة في يناير ويرجع إيطاليا، ووكيله فالي رمضاني هيطلب من ليفربول يسيبه. لاتسيو وروما وكومو مهتمين، وتوتوسبورت دخّلت نابولي. عقده لحد 2028، ومفيش كلام بين الأندية لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "19 ديسمبر",
+     "text": "جازيتا (عن طريق عمود BBC): كييزا عايز إعارة في يناير ولاتسيو وروما وكومو مهتمين"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Gazzetta dello Sport (عبر BBC Gossip / The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    }
+   ],
+   "updatedLabel": "19 ديسمبر"
   },
   {
    "id": "verbruggen-new-mun",
@@ -333,40 +689,6 @@
     }
    ],
    "updatedLabel": "13 ديسمبر"
-  },
-  {
-   "id": "bruno-exit-mun",
-   "player": "برونو فيرنانديز",
-   "position": "وسط هجومي",
-   "age": 32,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "غير محدد (يوفنتوس / جالطة سراي / السعودية)",
-   "toColor": "#888888",
-   "fee": "",
-   "status": "rumour",
-   "summary": "ديفيد أورنستين قال إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، والصيف أقرب من يناير. رومانو وضّح إن تمديد عقده لحد 2028 كان تفعيل تلقائي لبند في العقد مش عقد جديد، وإن بقاءه مش مضمون 100%. يوفنتوس وجالطة سراي مهتمين حسب التقارير، والسعودية احتمال وارد. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "2 ديسمبر",
-     "text": "أورنستين: فرصة كبيرة يرحل في 2027، والصيف أقرب من يناير"
-    },
-    {
-     "date": "12 ديسمبر",
-     "text": "رومانو: التمديد لـ2028 كان تفعيل بند تلقائي، وبقاءه مش مضمون"
-    }
-   ],
-   "sources": [
-    {
-     "name": "David Ornstein / The Athletic (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/david-ornstein-worrying-update-bruno-fernandes-man-utd-future"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/nico-paz-to-man-utd-fabrizio-romano-confirms-2027-move-likely"
-    }
-   ],
-   "updatedLabel": "15 ديسمبر"
   },
   {
    "id": "paz-new-mun",
@@ -457,32 +779,6 @@
    "updatedLabel": "3 ديسمبر"
   },
   {
-   "id": "tillman-new-mun",
-   "player": "مالك تيلمان",
-   "position": "وسط هجومي",
-   "age": 24,
-   "from": "باير ليفركوزن",
-   "fromColor": "#E32221",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "يونايتد بيفكر يتحرك في يناير لضم الأمريكي تيلمان، ولاعب بوكيتينو المفضل حسب التقارير. فيه كلام إن اللاعب موافق على الانتقال في الشتا. ليفركوزن مقالش حاجة رسمي ومفيش عرض مؤكد.",
-   "timeline": [
-    {
-     "date": "3 ديسمبر",
-     "text": "تقارير: تيلمان قال \"آه\" لانتقال يناير ليونايتد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-malik-tillman-bayer-leverkusen-january-2027"
-    }
-   ],
-   "updatedLabel": "3 ديسمبر"
-  },
-  {
    "id": "gravenberch-new-che",
    "player": "رايان جرافنبرخ",
    "position": "وسط",
@@ -515,96 +811,6 @@
     }
    ],
    "updatedLabel": "13 ديسمبر"
-  },
-  {
-   "id": "nusa-new-ars",
-   "player": "أنطونيو نوسا",
-   "position": "جناح",
-   "age": 21,
-   "from": "لايبزيج",
-   "fromColor": "#DD0741",
-   "to": "أرسنال / تشيلسي",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "أورنستين كان قال إن نوسا الهدف الأول لأرسنال في الجناح الشمال، وتقارير ألمانية تكلمت عن اتفاق مع اللاعب. بس مارسيل شيفر مدير لايبزيج الرياضي قفل الباب وقال لسكاي ألمانيا إن نوسا مش هيمشي في يناير. الميرور بتقول إن أرسنال اتطلب منه حوالي 120 مليون يورو، فبدأ يدوّر على بدايل زي الزلزولي وكروبي. تشيلسي كمان كان داخل الخط. الصفقة في يناير شبه مقفولة والكلام ممكن يرجع في الصيف.",
-   "timeline": [
-    {
-     "date": "18 نوفمبر",
-     "text": "سكاي: أرسنال بيتابع نوسا وشاده لمركز الجناح الشمال"
-    },
-    {
-     "date": "أواخر نوفمبر",
-     "text": "Bulinews: لايبزيج رافض البيع في الشتا، والسعر ممكن يعدّي 80 مليون"
-    },
-    {
-     "date": "1 ديسمبر",
-     "text": "تقارير: نوسا موافق على الانتقال لأرسنال"
-    },
-    {
-     "date": "2 ديسمبر",
-     "text": "BBC: اجتماع أرتيتا وبيرتا مع كرونكي، وسكاي والإندبندنت: الاهتمام بنوسا حقيقي"
-    },
-    {
-     "date": "7 ديسمبر",
-     "text": "نوسا للديلي ميل: مبسوط هنا في ألمانيا، ولايبزيج رافض البيع في يناير"
-    },
-    {
-     "date": "11 ديسمبر",
-     "text": "الديلي ميل: تشيلسي دخل السباق، ومصادر ESPN: السعر 100 مليون يورو على الأقل"
-    },
-    {
-     "date": "16 ديسمبر",
-     "text": "أورنستين: نوسا الهدف الأول لأرسنال، وذا تايمز: لايبزيج ممكن يطلب 108 مليون إسترليني"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "مدير لايبزيج الرياضي لسكاي ألمانيا: نوسا هيفضل معانا بعد ميركاتو الشتا"
-    },
-    {
-     "date": "18 ديسمبر",
-     "text": "الميرور: أرسنال اتقال له 120 مليون يورو وبدأ يبص لأهداف تانية"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    },
-    {
-     "name": "Bulinews",
-     "url": "https://bulinews.com/exclusive-leipzig-not-looking-sell-arsenal-target-antonio-nusa-this-winter-demand-more-than-80m-the-future"
-    },
-    {
-     "name": "FootballTransfers (عن BBC وSky وThe Independent)",
-     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-today-arteta-plan-revealed-as-nusa-paz-messages-land"
-    },
-    {
-     "name": "Daily Mail (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-antonio-nusa-rb-leipzig-official-message-january-2027"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
-    },
-    {
-     "name": "The Athletic / The Times (عبر CaughtOffside)",
-     "url": "https://caughtoffside.com/2026/12/16/arsenal-must-pay-108m-for-antonio-nusa-transfer"
-    },
-    {
-     "name": "The Independent (عبر Football365)",
-     "url": "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer"
-    },
-    {
-     "name": "ESPN (عن Sky Germany)",
-     "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Daily Mirror)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    }
-   ],
-   "updatedLabel": "18 ديسمبر"
   },
   {
    "id": "richarlison-new-mun",
@@ -929,66 +1135,6 @@
    "updatedLabel": "16 ديسمبر"
   },
   {
-   "id": "baena-new-ars",
-   "player": "أليكس باينا",
-   "position": "جناح / صانع ألعاب",
-   "age": 25,
-   "from": "أتلتيكو مدريد",
-   "fromColor": "#CB3524",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "TEAMtalk بيقول إن أندريا بيرتا المدير الرياضي لأرسنال اتكلم مباشرة مع أتلتيكو على باينا. الشرط الجزائي حسب التقارير 80 مليون يورو، لكن أتلتيكو مش متحمس يبيع في نص الموسم. لسه مفيش عرض رسمي، والخبر من مصدر واحد.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "TEAMtalk: بيرتا اتكلم مع أتلتيكو على باينا، وأتلتيكو رافض البيع في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TEAMtalk (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    }
-   ],
-   "updatedLabel": "16 ديسمبر"
-  },
-  {
-   "id": "aitnouri-exit-mci",
-   "player": "ريان آيت نوري",
-   "position": "ظهير أيسر",
-   "age": 25,
-   "from": "مانشستر سيتي",
-   "fromColor": "#6CABDD",
-   "to": "غير محدد (يوفنتوس / ميلان؟)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. جازيتا قالت إن يوفنتوس حاططه في قايمته، وكوريري ديلو سبورت بتقول إن ميلان كمان حاطه ضمن أهدافه. لسه مفيش مفاوضات معلنة ولا رقم.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر Dave.sport)",
-     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    }
-   ],
-   "updatedLabel": "18 ديسمبر"
-  },
-  {
    "id": "quansah-new-che",
    "player": "جاريل كوانسا",
    "position": "مدافع",
@@ -1035,32 +1181,6 @@
    "sources": [
     {
      "name": "Fabrizio Romano / DAZN (عبر Indkast)",
-     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
-    }
-   ],
-   "updatedLabel": "17 ديسمبر"
-  },
-  {
-   "id": "kone-new-che",
-   "player": "مانو كونيه",
-   "position": "وسط",
-   "age": 25,
-   "from": "روما",
-   "fromColor": "#8E1F2F",
-   "to": "تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "لا ريبوبليكا بتقول إن اهتمام تشيلسي بلاعب وسط روما الفرنساوي رجع تاني، بعد ما كان عايزه في الصيف اللي فات. لسه مفيش عرض ولا مفاوضات مؤكدة، ومفيش رقم معروف لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "17 ديسمبر",
-     "text": "لا ريبوبليكا: تشيلسي رجع يفكر في كونيه"
-    }
-   ],
-   "sources": [
-    {
-     "name": "La Repubblica (عبر Indkast)",
      "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
     }
    ],
