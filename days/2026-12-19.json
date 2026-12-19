@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-19",
+ "label": "السبت 19 ديسمبر",
+ "short": "السبت 19",
+ "pressers": [],
+ "news": [
+  {
+   "id": "copa-r16-draw",
+   "comp": "الدوري الإسباني",
+   "color": "#4A5670",
+   "title": "قرعة دور الـ16 في الكاس: الريال قدام أوروبا وبرشلونة في خيخون",
+   "summary": "الريال هيلعب مع نادي أوروبا اللي من الدرجات الأقل، وبرشلونة يروح لسبورتنج خيخون، وأتلتيكو يقابل رايو ماخاداهوندا. كل الماتشات من ماتش واحد على أرض الفريق الأقل، من 5 لـ 7 يناير.",
+   "source": "Goal",
+   "time": "الجمعة",
+   "url": "https://www.goal.com/en/news/barcelona-handed-easy-copa-del-rey-tie-as-real-madrid-face-the-surprise-package/blt867d003df28cfedc"
+  },
+  {
+   "id": "pedri-espart-return",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "بيدري وإسبارت راجعين قدام سوسيداد الليلة",
+   "summary": "فليك أكد رجوع بيدري بعد غياب 3 ماتشات بإصابة في الفخدة الداخلية، وإسبارت بعد إصابة الكاحل في الكلاسيكو. لامين يامال مستني رجوعه في يناير، وبرشلونة متصدر بفارق 8 نقط.",
+   "source": "AFP",
+   "time": "4:40 م",
+   "url": "https://sports.yahoo.com/soccer/articles/pedri-espart-set-return-barcelona-144050927.html"
+  },
+  {
+   "id": "endrick-wants-out",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "إندريك عايز يمشي من الريال في يناير",
+   "summary": "بعد ماتش أفيلا، إندريك قال إنه عايز يخرج عشان يلعب دقايق أكتر، رغم إن مورينيو قال إن باب الخروج اتقفل. وتقارير بتتكلم عن اهتمام من ميلان.",
+   "source": "Goal",
+   "time": "3:00 م",
+   "url": "https://www.sportscapemagazine.com/blog/endrick-real-madrid-mourinho-january-exit"
+  },
+  {
+   "id": "arteta-united-presser",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرتيتا: يونايتد مش هينزل.. وساكا راجع قريب",
+   "summary": "قبل ماتش الحد في الإمارات، أرتيتا قال إن يونايتد لسه خطير وعنده لاعيبة تكسب. ساكا هيرجع للتمرين قريب بس من غير ميعاد، والماتش غالباً بدري عليه.",
+   "source": "BBC Sport",
+   "time": "4:56 م",
+   "url": "https://www.aol.com/articles/arteta-saka-fitness-seven-years-145646000.html"
+  },
+  {
+   "id": "liverpool-spurs-team-news",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "فان دايك مشكوك فيه قبل ليفربول وتوتنهام النهارده",
+   "summary": "إيراولا قال إن لحاق فان دايك صعب بس مش مستبعد، وجرافنبيرخ برا بسبب الكعب. وعند توتنهام، دي زيربي من غير أداراباويو وتشافي سيمونز ومودريك.",
+   "source": "Liverpool FC",
+   "time": "الجمعة",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026"
+  },
+  {
+   "id": "chelsea-joao-pedro",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "جواو بيدرو رجع للتمرين في تشيلسي",
+   "summary": "المهاجم رجع للتمرين الجماعي بعد إصابة في الفخدة من أكتوبر، وألونسو هيقرر بعد تقييم أخير قبل ماتش أستون فيلا يوم الاتنين. وكايسيدو جاهز.",
+   "source": "dave.sport",
+   "time": "8:34 م",
+   "url": "https://dave.sport/news/chelsea-news-today-18-december-2026"
+  },
+  {
+   "id": "vancouver-mls-cup",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "فانكوفر بطل أمريكا لأول مرة.. وتوماس مولر يكسب لقب جديد",
+   "summary": "فانكوفر كسب نيو إنجلاند 1-0 في نهائي MLS بهدف ماتياس لابوردا في الشوط التاني، قدام 54,620 متفرج. نيو إنجلاند خسر سادس نهائي على التوالي.",
+   "source": "ESPN",
+   "time": "6:24 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+  },
+  {
+   "id": "odegaard-contract",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "أرسنال بيتفاوض مع أوديجارد على عقد جديد",
+   "summary": "أرتيتا قال إن المفاوضات مع القائد شغالة ويتمنى تخلص بشكل حلو، وأكد إن النادي هيدور على فرص يقوّي بيها الفريق في يناير.",
+   "source": "BBC Sport",
+   "time": "4:56 م",
+   "url": "https://www.aol.com/articles/arteta-saka-fitness-seven-years-145646000.html"
+  },
+  {
+   "id": "chelsea-alex-scott",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "شائعة: ألونسو سلّم قايمة طلباته وأليكس سكوت فيها",
+   "summary": "حسب ذا ستاندرد، ألونسو اداها لإدارة تشيلسي والنادي مركّز على الصيف أكتر من يناير. لاعب بورنموث أليكس سكوت من الأسماء اللي معجبين بيها.",
+   "source": "The Standard",
+   "time": "8:34 م",
+   "url": "https://dave.sport/news/chelsea-news-today-18-december-2026"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الأمريكي · نهائي كأس MLS",
+   "home": "فانكوفر",
+   "away": "نيو إنجلاند",
+   "hs": 1,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "برينتفورد",
+   "away": "نيوكاسل",
+   "status": "scheduled",
+   "time": "2:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "بورنموث",
+   "away": "كوفنتري",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "ليدز",
+   "away": "فولهام",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "مانشستر سيتي",
+   "away": "هال سيتي",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "ليفربول",
+   "away": "توتنهام",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "إشبيلية",
+   "away": "راسينج سانتاندير",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "فالنسيا",
+   "away": "إسبانيول",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "أوساسونا",
+   "away": "فياريال",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "برشلونة",
+   "away": "ريال سوسيداد",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 28
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 27
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 26
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 48
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإسباني",
+  "time": "10:00 م",
+  "home": "برشلونة",
+  "homeCode": "BAR",
+  "homeColor": "#A50044",
+  "homeNote": "الأول · 48 نقطة",
+  "away": "ريال سوسيداد",
+  "awayCode": "RSO",
+  "awayColor": "#0067B1",
+  "awayNote": "السادس · 25 نقطة"
+ },
+ "updatedLabel": "السبت 9:01 ص"
+}
