@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-20",
+ "label": "الأحد 20 ديسمبر",
+ "short": "الأحد 20",
+ "pressers": [],
+ "news": [
+  {
+   "id": "barca-sociedad-3-0",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "برشلونة بـ10 لاعيبة يكتسح سوسيداد 3-0 ويبعد بـ11 نقطة",
+   "summary": "رافينيا جاب هدفين في أول 5 دقايق (الأول بعد 33 ثانية والتاني فاول مباشر) وكانسيلو زود التالت، رغم طرد جيرارد مارتين. برشلونة بقى 51 نقطة وكمّل 12 فوز ورا بعض في كل البطولات.",
+   "source": "Flashscore",
+   "time": "السبت",
+   "url": "https://www.flashscore.com/news/soccer-laliga-barcelona-real-sociedad-report-19-12-2026/nkSKA4Cm/"
+  },
+  {
+   "id": "liverpool-spurs-2-1",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "جاكبو بيكسب توتنهام لوحده في أنفيلد",
+   "summary": "ليفربول فاز 2-1 على توتنهام بهدفين لجاكبو قبل وبعد هدف ماديسون. دي زيربي هاجم التحكيم بعد الماتش، وليفربول وصل للمركز التالت.",
+   "source": "ESPN",
+   "time": "السبت",
+   "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city"
+  },
+  {
+   "id": "city-hull-2-1",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "دبل هالاند ينقذ سيتي قدام هال رغم غلطة دوناروما",
+   "summary": "مانشستر سيتي كسب هال سيتي 2-1 في الاتحاد وفضل تاني ورا أرسنال بفارق 3 نقط. ماريسكا دافع عن دوناروما بعد غلطة جابت هدف هال.",
+   "source": "ESPN",
+   "time": "السبت",
+   "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city"
+  },
+  {
+   "id": "brentford-newcastle-1-4",
+   "comp": "الدوري الإنجليزي",
+   "color": "#241F20",
+   "title": "نيوكاسل يدك برينتفورد 4-1 بعد طرد كيليهر",
+   "summary": "حارس برينتفورد كيليهر اتطرد في الدقيقة 31، ونيوكاسل سجل 3 أهداف في 10 دقايق بعد الاستراحة. هارفي بارنز جاب هدفين ووصل لـ8 أهداف في الدوري.",
+   "source": "AP",
+   "time": "السبت",
+   "url": "https://www.news4jax.com/sports/2026/12/19/premier-leagues-highest-scoring-fixture-delivers-again-as-newcastle-powers-past-10-man-brentford/"
+  },
+  {
+   "id": "leeds-fulham-3-0",
+   "comp": "الدوري الإنجليزي",
+   "color": "#1D428A",
+   "title": "ليدز يضرب فولهام بالتلاتة ويطلع رابع",
+   "summary": "كالفرت لوين جاب هدفين ودان جيمس هدف، وفولهام لعب الشوط التاني بـ10 بعد طرد أنتوني روبنسون بالإنذار التاني. ليدز طلع للمركز الرابع حسب سكاي.",
+   "source": "ESPN",
+   "time": "5:59 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds"
+  },
+  {
+   "id": "osasuna-villarreal-1-3",
+   "comp": "الدوري الإسباني",
+   "color": "#FFE114",
+   "title": "ميكاوتادزي يقلب الماتش لفياريال في بامبلونا",
+   "summary": "أوساسونا سجل الأول، وفياريال رد بـ3 منهم هدفين لميكاوتادزي في 4 دقايق قبل الاستراحة. فياريال بقى سادس بـ27 نقطة وقرب من المراكز الأوروبية.",
+   "source": "Flashscore",
+   "time": "السبت",
+   "url": "https://www.flashscore.com/news/soccer-laliga-osasuna-villarreal-report-19-12-2026/S4olGQlQ/"
+  },
+  {
+   "id": "sevilla-espanyol-wins",
+   "comp": "الدوري الإسباني",
+   "color": "#4A5670",
+   "title": "إشبيلية برباعية وإسبانيول يكسب في فالنسيا",
+   "summary": "إشبيلية فاز على راسينج 4-0 وطلع خامس بـ29 نقطة، وإسبانيول كسب فالنسيا 2-0 في الميستايا. فالنسيا بقى 15 بـ17 نقطة بس.",
+   "source": "La Grada",
+   "time": "السبت",
+   "url": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-sabado/"
+  },
+  {
+   "id": "endrick-mourinho",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "مورينيو: باب رحيل إندريك اتقفل أكتر",
+   "summary": "قبل ماتش ديبورتيفو الليلة، مورينيو قال إن خروج إندريك من ريال مدريد بقى أبعد من الأول. الريال تاني بـ40 نقطة وبعيد عن برشلونة بـ11.",
+   "source": "ESPN",
+   "time": "3:38 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid"
+  },
+  {
+   "id": "watkins-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعة: أرسنال ويونايتد عينهم على واتكينز",
+   "summary": "حسب تقارير جمعتها ESPN، أرسنال ومانشستر يونايتد وتوتنهام مهتمين بأولي واتكينز مهاجم الهلال بعد خناقة مع زميل له. لسه كلام شائعات.",
+   "source": "ESPN",
+   "time": "2:15 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins"
+  },
+  {
+   "id": "martinez-usmnt",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "روبرتو مارتينيز قرب يمسك منتخب أمريكا",
+   "summary": "مصادر ESPN بتقول إن مارتينيز مدرب بلجيكا والبرتغال السابق قرب يخلف بوكيتينو اللي راح مانشستر يونايتد.",
+   "source": "ESPN",
+   "time": "3:38 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino"
+  },
+  {
+   "id": "pulisic-50-milan",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "بوليسيتش يوصل لهدفه الـ50 مع ميلان",
+   "summary": "بوليسيتش سجل في تعادل ميلان 1-1 مع كومو في سان سيرو. وفي ألمانيا دورتموند خسر 2-0 من لايبزيج بهدفين لنكونكو وخسر الصدارة.",
+   "source": "ESPN",
+   "time": "السبت",
+   "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "برينتفورد",
+   "away": "نيوكاسل",
+   "hs": 1,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "ليدز",
+   "away": "فولهام",
+   "hs": 3,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "مانشستر سيتي",
+   "away": "هال سيتي",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "ليفربول",
+   "away": "توتنهام",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "إشبيلية",
+   "away": "راسينج سانتاندير",
+   "hs": 4,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "فالنسيا",
+   "away": "إسبانيول",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "أوساسونا",
+   "away": "فياريال",
+   "hs": 1,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "برشلونة",
+   "away": "ريال سوسيداد",
+   "hs": 3,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "برايتون",
+   "away": "إيبسويتش",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "نوتنجهام فورست",
+   "away": "إيفرتون",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "سندرلاند",
+   "away": "كريستال بالاس",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "أرسنال",
+   "away": "مانشستر يونايتد",
+   "status": "scheduled",
+   "time": "6:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "رايو فاييكانو",
+   "away": "مالاجا",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "سيلتا فيجو",
+   "away": "أتلتيكو مدريد",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "ألافيس",
+   "away": "إلتشي",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "خيتافي",
+   "away": "ليفانتي",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "ديبورتيفو لاكورونيا",
+   "away": "ريال مدريد",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 34
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 31
+    },
+    {
+     "pos": 3,
+     "team": "ليفربول",
+     "pts": 29
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 40
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 35
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "6:30 م",
+  "home": "أرسنال",
+  "homeCode": "ARS",
+  "homeColor": "#DB0007",
+  "homeNote": "الأول · 34 نقطة",
+  "away": "مانشستر يونايتد",
+  "awayCode": "MUN",
+  "awayColor": "#DA291C",
+  "awayNote": "في صراع الهبوط"
+ },
+ "updatedLabel": "الأحد 9:00 ص"
+}
