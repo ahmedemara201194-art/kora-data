@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T12:30:00+02:00",
- "updatedLabel": "الحد 12:30 م",
+ "updated": "2026-12-20T20:15:00+02:00",
+ "updatedLabel": "الحد 8:15 م",
  "items": [
   {
    "id": "rice-renewal-ars",
@@ -233,6 +233,62 @@
     }
    ],
    "updatedLabel": "17 ديسمبر"
+  },
+  {
+   "id": "havertz-exit-ars",
+   "player": "كاي هافيرتز",
+   "position": "مهاجم",
+   "age": 27,
+   "from": "أرسنال",
+   "fromColor": "#EF0107",
+   "to": "بايرن ميونخ",
+   "toColor": "#DC052D",
+   "fee": "",
+   "status": "rumour",
+   "summary": "بايرن مهتم برجوع هافيرتز ألمانيا، بس مفيش حاجة في يناير والكلام كله عن صيف 2027. عقده مع أرسنال لحد صيف 2028 ومفيش مفاوضات تجديد. أورنستين قال إن اهتمام بايرن أقرب لانتظار نهاية عقده، والرئيس التنفيذي لبايرن قال إن صفقات الشتا مش مطروحة دلوقتي. TEAMtalk بيقول إن اللاعب منفتح على الرجوع وإن بايرن مش عايز يدفع أكتر من 60 مليون إسترليني.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "أورنستين: اهتمام بايرن أقرب لضمه بعد نهاية عقده"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "دريسن (بايرن): صفقات يناير مش مطروحة دلوقتي، والصيف وارد حسب بليتنبرج"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Football365 (نقلاً عن أورنستين)",
+     "url": "https://www.football365.com/news/bayern-munich-chief-january-plans-kai-havertz-arsenal"
+    }
+   ],
+   "updatedLabel": "20 ديسمبر"
+  },
+  {
+   "id": "ngumoha-exit-liv",
+   "player": "ريو نجوموها",
+   "position": "جناح",
+   "age": 18,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "بايرن ميونخ",
+   "toColor": "#DC052D",
+   "fee": "",
+   "status": "rumour",
+   "summary": "حسب سكاي ألمانيا، بايرن اتفق مع وكلاء نجوموها على عقد لو اللاعب مشي، ومستعد يتحرك في يناير لو ليفربول وافق. ليفربول مش عايز يبيع وشغال على تجديد عقده اللي هيدخل آخر 18 شهر في يناير. مفيش مبلغ معروف.",
+   "timeline": [
+    {
+     "date": "20 ديسمبر",
+     "text": "سكاي ألمانيا: بايرن اتفق مع وكلاء اللاعب على العقد ومستني موافقة ليفربول"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Football Muse (نقلاً عن سكاي ألمانيا)",
+     "url": "https://www.footballmuse.com/transfers/bayern-munich-ready-to-move-for-liverpools-rio-ngumoha-if-january-deal-gets-green-light"
+    }
+   ],
+   "updatedLabel": "20 ديسمبر"
   },
   {
    "id": "haaland-new-bar",
@@ -829,48 +885,6 @@
    "updatedLabel": "12 ديسمبر"
   },
   {
-   "id": "vandijk-exit-liv",
-   "player": "فيرجيل فان دايك",
-   "position": "مدافع",
-   "age": 35,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "غير محدد (ميلان / تشيلسي)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فان دايك عقده بيخلص صيف 2027، واسمه اتربط بميلان وتشيلسي، وAS قالت إنه بيتعرض على أندية تانية. بس تقرير يوم 6 ديسمبر بيقول إنه مبسوط في ليفربول ومستعد يجدد لو النادي أظهر رغبة. مفيش مفاوضات مؤكدة مع أي نادي، والكلام لسه شائعات.",
-   "timeline": [
-    {
-     "date": "30 نوفمبر",
-     "text": "إكرم كونور: ميلان وطرابزون سبور حاطين فان دايك في القايمة"
-    },
-    {
-     "date": "1 ديسمبر",
-     "text": "ESPN: ميلان بيفكر في ضربة لفان دايك"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "Football Insider: فان دايك مستعد يجدد لو ليفربول عايزه، وتشيلسي دخل الصورة"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espnwilmington.com/2026/12/01/transfer-rumors-news-ac-milan-eye-swoop-for-van-dijk-fernandes/"
-    },
-    {
-     "name": "FootballTransfers (عن Football Insider)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-news-updates-gossip-virgil-van-dijk-liverpool-chelsea-adam-wharton-crystal-palace-arsenal-7-december"
-    }
-   ],
-   "updatedLabel": "9 ديسمبر"
-  },
-  {
    "id": "scott-new-che",
    "player": "أليكس سكوت",
    "position": "وسط",
@@ -957,40 +971,6 @@
     }
    ],
    "updatedLabel": "18 ديسمبر"
-  },
-  {
-   "id": "vinicius-new-ars",
-   "player": "فينيسيوس جونيور",
-   "position": "جناح",
-   "age": 26,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "الصحفي الإسباني باكو جونزاليس قال إن ريال مدريد ممكن يوافق يبيع فينيسيوس في يناير لو جاله عرض 130 مليون يورو، وأرسنال هو الاسم الأكتر ارتباطاً بيه من الصيف. بس فيني مجدد عقده رسمياً في أغسطس لحد 2032، ومفيش أي عرض مؤكد من مصدر موثوق لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "6 أغسطس",
-     "text": "ريال مدريد يعلن تجديد عقد فيني لحد 2032"
-    },
-    {
-     "date": "7 ديسمبر",
-     "text": "باكو جونزاليس: ريال ممكن يبيعه في يناير مقابل 130 مليون يورو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/49546343/vinicius-junior-agrees-real-madrid-contract-arsenal"
-    },
-    {
-     "name": "TEAMtalk (عن Goal)",
-     "url": "https://www.teamtalk.com/arsenal/real-madrid-approve-e130m-vinicius-junior-sale-january"
-    }
-   ],
-   "updatedLabel": "10 ديسمبر"
   },
   {
    "id": "camara-new-liv",
