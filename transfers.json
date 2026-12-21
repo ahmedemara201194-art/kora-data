@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T12:21:00+02:00",
- "updatedLabel": "الاتنين 12:21 م",
+ "updated": "2026-12-21T20:21:33+02:00",
+ "updatedLabel": "الاتنين 8:21 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -89,6 +89,68 @@
     }
    ],
    "updatedLabel": "10 ديسمبر"
+  },
+  {
+   "id": "richarlison-new-mun",
+   "player": "ريتشارليسون",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "توتنهام",
+   "fromColor": "#132257",
+   "to": "طرابزون سبور",
+   "toColor": "#7A1531",
+   "fee": "10 مليون يورو + 2 متغيرات",
+   "status": "advanced",
+   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\" بعد اتفاق شفهي مع اللاعب، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. ذا صن ووكالة dpa أكدوا اتفاق الناديين. الكشف الطبي محجوز الأسبوع ده وبعده السفر لتركيا. لسه مفيش إعلان رسمي، ومدة العقد الجديد مش معروفة.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "ذا صن: بوكيتينو بيفكر في الصفقة واللاعب متحمس، والرقم حوالي 20 مليون إسترليني"
+    },
+    {
+     "date": "20 ديسمبر",
+     "text": "TEAMtalk: مفاوضات طرابزون سبور وصلت لمرحلة متقدمة، والميرور قالت إنه ممكن ينتقل هناك"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو قال \"here we go\": اتفاق شفهي مع اللاعب والكشف الطبي محجوز الأسبوع ده"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن The Sun)",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    },
+    {
+     "name": "Sky Sports Paper Talk",
+     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
+    },
+    {
+     "name": "Romano / Sky Sports (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/richarlison-man-utd-sky-sports-de-zerbi-romano-20-december.html"
+    },
+    {
+     "name": "Fabrizio Romano / The Sun (عبر Football365)",
+     "url": "https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict"
+    },
+    {
+     "name": "dpa (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-agree-sell-richarlison-trabzonspor-143328951.html"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -249,6 +311,114 @@
    "from": "أرسنال"
   },
   {
+   "id": "balde-exit-bar",
+   "player": "أليخاندرو بالدي",
+   "position": "ظهير أيسر",
+   "age": 23,
+   "from": "برشلونة",
+   "fromColor": "#A50044",
+   "to": "غير محدد (مانشستر يونايتد / ليفربول / روما)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "talks",
+   "summary": "بالدي بعيد عن حسابات فليك، ورومانو قال قبل كده إن خروجه في يناير وارد. TEAMtalk بيقول إن اللاعب ووكيله خورخي مينديز مستنيين عرض ليفربول، ولو جه متوقع يوافق، وكان فيه كلام استكشافي بين الطرفين. يونايتد مهتم كمان. رومانو استبعد كلام نابولي عن صفقة بـ20 مليون يورو. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "18 نوفمبر",
+     "text": "رومانو: خروج بالدي في يناير جدّي"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "بالدي لـTV3 عن مستقبله: \"اللي هيحصل هيحصل\"، وليفربول ويونايتد لسه مهتمين"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "TEAMtalk: بالدي ووكيله مينديز مستنيين عرض ليفربول، ورومانو نفى إن نابولي متحمس"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
+    },
+    {
+     "name": "Sport",
+     "url": "https://www.sport.es/es/barca/"
+    },
+    {
+     "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "TV3 / ESPN (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
+    },
+    {
+     "name": "TEAMtalk",
+     "url": "https://teamtalk.com/liverpool/barcelona-alejandro-balde-expected-agree-january-transfer"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر"
+  },
+  {
+   "id": "simakan-new-mun",
+   "player": "محمد سيماكان",
+   "position": "قلب دفاع",
+   "age": 26,
+   "fromColor": "#FCD116",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "talks",
+   "summary": "سكاي أكدت إن مانشستر يونايتد عمل اتصال أولي مع النصر عشان المدافع الفرنساوي. يونايتد عايز إعارة بأوبشن شراء في الصيف، والنصر غالباً هيصمم على إلزام بالشراء. TEAMtalk نقل عن الجارديان إن قيمة الأوبشن حوالي 45 مليون إسترليني. رومانو قال إن النصر مش عايز يخسره في يناير بإعارة من غير ضمان بيع. بوكيتينو قال إن النادي هيتحرك في يناير.",
+   "timeline": [
+    {
+     "date": "18 ديسمبر",
+     "text": "سكاي: يونايتد عمل اتصال أولي مع النصر على إعارة بأوبشن شراء"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "TEAMtalk: النصر هيوافق على بيع نهائي أو إعارة بإلزام شراء بس"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "بوكيتينو: يونايتد هيدوّر على صفقات في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender"
+    },
+    {
+     "name": "TEAMtalk",
+     "url": "https://www.teamtalk.com/manchester-united/man-utd-al-nassr-ready-accept-mohamed-simakan-bid"
+    },
+    {
+     "name": "World Today News (عن ميرور وستاندرد وسكاي)",
+     "url": "https://www.world-today-news.com/pochettino-united-chase-january-signings-simakan-contact/"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر",
+   "from": "النصر"
+  },
+  {
    "id": "odegaard-renewal-ars",
    "player": "مارتن أوديجارد",
    "position": "وسط هجومي",
@@ -285,114 +455,6 @@
     }
    ],
    "updatedLabel": "20 ديسمبر"
-  },
-  {
-   "id": "richarlison-new-mun",
-   "player": "ريتشارليسون",
-   "position": "مهاجم",
-   "age": 29,
-   "from": "توتنهام",
-   "fromColor": "#132257",
-   "to": "طرابزون سبور",
-   "toColor": "#7A1531",
-   "fee": "",
-   "status": "talks",
-   "summary": "ريتشارليسون بقى أقرب لتركيا: TEAMtalk بيقول إن الكلام مع طرابزون سبور على بيع نهائي في مرحلة متقدمة، والديلي ميرور قالت نفس الاتجاه. توتنهام مش عايز إعارة، وإيفرتون كان مهتم برجوعه. رومانو قال إن مانشستر يونايتد مش مهتم رغم الكلام عنه. مفيش مبلغ معروف ولا تأكيد من الناديين.",
-   "timeline": [
-    {
-     "date": "30 نوفمبر",
-     "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
-    },
-    {
-     "date": "11 ديسمبر",
-     "text": "ذا صن: بوكيتينو بيفكر في الصفقة واللاعب متحمس، والرقم حوالي 20 مليون إسترليني"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "TEAMtalk: مفاوضات طرابزون سبور وصلت لمرحلة متقدمة، والميرور قالت إنه ممكن ينتقل هناك"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن The Sun)",
-     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    },
-    {
-     "name": "Sky Sports Paper Talk",
-     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
-    },
-    {
-     "name": "Romano / Sky Sports (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/richarlison-man-utd-sky-sports-de-zerbi-romano-20-december.html"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر"
-  },
-  {
-   "id": "balde-exit-bar",
-   "player": "أليخاندرو بالدي",
-   "position": "ظهير أيسر",
-   "age": 23,
-   "from": "برشلونة",
-   "fromColor": "#A50044",
-   "to": "غير محدد (مانشستر يونايتد / ليفربول / روما)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "talks",
-   "summary": "رومانو قال إن فيه احتمالات لخروج بالدي في يناير، وقيمته حوالي 40 مليون يورو. ليفربول دلوقتي الأكثر تحرك: TEAMtalk بيقول إنه اتكلم تاني مع معسكر اللاعب، وموندو ديبورتيفو أكد إن ليفربول من المهتمين. يونايتد وروما كمان في الصورة. بالدي نفسه قال إن عنده عقد مع برشلونة، ولسه مفيش عرض رسمي. بالدي ساب الباب مفتوح لما اتسأل عن مستقبله.",
-   "timeline": [
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: خروج بالدي في يناير جدّي"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
-    },
-    {
-     "date": "7 ديسمبر",
-     "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
-    },
-    {
-     "date": "16 ديسمبر",
-     "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "بالدي لـTV3 عن مستقبله: \"اللي هيحصل هيحصل\"، وليفربول ويونايتد لسه مهتمين"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
-    },
-    {
-     "name": "Sport",
-     "url": "https://www.sport.es/es/barca/"
-    },
-    {
-     "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    },
-    {
-     "name": "TV3 / ESPN (عبر Indkast)",
-     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
-    }
-   ],
-   "updatedLabel": "17 ديسمبر"
   },
   {
    "id": "ngumoha-exit-liv",
@@ -631,6 +693,162 @@
    "updatedLabel": "21 ديسمبر"
   },
   {
+   "id": "endrick-new-mil",
+   "player": "إندريك",
+   "position": "مهاجم",
+   "age": 20,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ميلان",
+   "toColor": "#FB090B",
+   "fee": "",
+   "status": "rumour",
+   "summary": "بليتنبرج من سكاي ألمانيا قال إن ميلان اتفق مع إندريك على الشروط الشخصية، بس ريال مدريد رافض يسيبه. الصحافة اتكلمت عن عرض من ميلان بين 60 و80 مليون يورو. الجديد إن الصحفي سيباستيان فيدال بيقول إن ليفربول قدّم عرض إعارة، والخبر لسه من مصدر واحد. مفيش اتفاق مع مدريد.",
+   "timeline": [
+    {
+     "date": "15 نوفمبر",
+     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "جازيتا: إندريك عايز يمشي، وميلان مستعد بـ60 مليون + متغيرات وممكن يوصل 80"
+    },
+    {
+     "date": "20 ديسمبر",
+     "text": "بليتنبرج: ميلان اتفق مع اللاعب، بس ريال مدريد قافل الباب والأمل ضعيف"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "سيباستيان فيدال: ليفربول قدّم عرض إعارة لريال مدريد (مصدر واحد)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Gazzetta dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    },
+    {
+     "name": "OneFootball (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر"
+  },
+  {
+   "id": "camara-new-liv",
+   "player": "لامين كامارا",
+   "position": "وسط",
+   "age": 22,
+   "from": "موناكو",
+   "fromColor": "#E2001A",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو قال إن ليفربول شغال على ضم كامارا في يناير وإنه وجهة أقرب للواقع من تشيلسي، اللي صفقته معاه وقعت آخر يوم في الصيف لما موناكو رفض. في المقابل الصحفي ديفيد لينش شايف إن مفيش حاجة اتحركت. قيمته حوالي 70 مليون يورو حسب Football365، ومفيش عرض رسمي مؤكد.",
+   "timeline": [
+    {
+     "date": "2 سبتمبر",
+     "text": "موناكو يلغي انتقاله لتشيلسي في آخر يوم، وبن جيكوبس: ليفربول قال له استنى"
+    },
+    {
+     "date": "10 ديسمبر",
+     "text": "تقارير إنجليزية: ليفربول فتح كلام مع اللاعب"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "تقارير عن أورنستين: الانتقال غالباً في الصيف"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو على DAZN: ليفربول شغال على ضمه في يناير، وديفيد لينش شايف إن مفيش جديد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "David Ornstein / The Athletic (عبر TEAMtalk)",
+     "url": "https://www.teamtalk.com/liverpool/david-ornstein-major-clue-2027-liverpool-signing-lamine-camara-make-chelsea-sick"
+    },
+    {
+     "name": "Football365",
+     "url": "https://www.football365.com/news/lamine-camara-liverpool-as-monaco-thiago-scuro"
+    },
+    {
+     "name": "Fabrizio Romano / DAZN (عبر Football365)",
+     "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر"
+  },
+  {
+   "id": "rodrygo-renewal-rma",
+   "player": "رودريجو",
+   "position": "جناح",
+   "age": 25,
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "rumour",
+   "summary": "كادينا سير (أنطون ميانا) بتقول إن ريال مدريد بيجهز عرض تجديد لرودريجو، اللي قرّب يرجع من إصابة طويلة. عقده الحالي لحد صيف 2028. لسه مفيش تفاصيل عن المدة أو الراتب، ومفيش اتفاق.",
+   "timeline": [
+    {
+     "date": "21 ديسمبر",
+     "text": "كادينا سير: ريال مدريد بيجهز عرض تجديد لرودريجو"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Cadena SER (عبر Madrid Universal / Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-preparing-renewal-offer-153100335.html"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر",
+   "from": "ريال مدريد"
+  },
+  {
+   "id": "kroupi-new-bar",
+   "player": "إيلي جونيور كروبي",
+   "position": "مهاجم",
+   "fromColor": "#DA291C",
+   "to": "برشلونة",
+   "toColor": "#A50044",
+   "fee": "",
+   "status": "rumour",
+   "summary": "صحيفة سبورت بتقول إن باريس سان جيرمان خرج من سباق كروبي، وده بيفتح الطريق قدام برشلونة. المشكلة في السعر: بورنموث عايز أكتر من 100 مليون إسترليني حسب التقرير. مفيش عرض ولا مفاوضات مؤكدة، والميرور كانت ربطته بأرسنال كمان.",
+   "timeline": [
+    {
+     "date": "21 ديسمبر",
+     "text": "سبورت: باريس انسحب، وبورنموث عايز أكتر من 100 مليون إسترليني"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+    },
+    {
+     "name": "OneFootball (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر",
+   "from": "بورنموث",
+   "age": 21
+  },
+  {
    "id": "havertz-exit-ars",
    "player": "كاي هافيرتز",
    "position": "مهاجم",
@@ -761,52 +979,6 @@
    "updatedLabel": "20 ديسمبر"
   },
   {
-   "id": "endrick-new-mil",
-   "player": "إندريك",
-   "position": "مهاجم",
-   "age": 20,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ميلان",
-   "toColor": "#FB090B",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بليتنبرج من سكاي ألمانيا بيقول إن ميلان اتفق مع إندريك على الشروط الشخصية، بس الأمل ضعيف لأن ريال مدريد رافض يسيبه. جازيتا كانت قالت إن اللاعب عايز يمشي وإن ميلان مستعد يعرض 60 مليون يورو + متغيرات. تشيلسي وأرسنال اتربطوا بيه كمان. مفيش عرض رسمي معلن.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "جازيتا: إندريك عايز يمشي، وميلان مستعد بـ60 مليون + متغيرات وممكن يوصل 80"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "بليتنبرج: ميلان اتفق مع اللاعب، بس ريال مدريد قافل الباب والأمل ضعيف"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Gazzetta dello Sport)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر"
-  },
-  {
    "id": "szoboszlai-new-rma",
    "player": "دومينيك سوبوسلاي",
    "position": "وسط",
@@ -831,36 +1003,6 @@
    ],
    "updatedLabel": "20 ديسمبر",
    "from": "ليفربول"
-  },
-  {
-   "id": "watkins-new-ars",
-   "player": "أولي واتكينز",
-   "position": "مهاجم",
-   "age": 30,
-   "fromColor": "#0055A5",
-   "to": "أرسنال / مانشستر يونايتد",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "الديلي ميل بتقول إن أرسنال ويونايتد وتوتنهام وإيفرتون اتناقشوا داخلياً في رجوع واتكينز للبريميرليج. المهاجم راح الهلال آخر أغسطس بعقد 3 سنين. رومانو قال إن الهلال مش ناوي يسيبه في يناير، ومفيش عرض من أي نادي.",
-   "timeline": [
-    {
-     "date": "20 ديسمبر",
-     "text": "الديلي ميل: 4 أندية إنجليزية ناقشت ضمه، ورومانو: الهلال مش ناوي يبيع في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Daily Mail / Romano (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/ollie-watkins-transfer-man-utd-arsenal-spurs-everton-al-hilal-20-december.html"
-    },
-    {
-     "name": "Sky Sports Paper Talk",
-     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر",
-   "from": "الهلال"
   },
   {
    "id": "haaland-new-bar",
@@ -1083,70 +1225,6 @@
    "updatedLabel": "19 ديسمبر"
   },
   {
-   "id": "malen-new-mun",
-   "player": "دونيل مالين",
-   "position": "مهاجم",
-   "age": 27,
-   "from": "روما",
-   "fromColor": "#8E1F2F",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "يونايتد وأرسنال اتواصلوا مع وكلاء مالين عشان يعرفوا موقفه قبل يناير، بس مفيش عرض رسمي من أي ناحية. روما مش ناوي يبيع وعقده لحد 2030، والكلام عن سعر مبدئي بين 80 و85 مليون يورو لو روما فكر يسمع. توتنهام ونيوكاسل وبرشلونة وبايرن وباريس كمان مهتمين حسب التقارير.",
-   "timeline": [
-    {
-     "date": "15 ديسمبر",
-     "text": "The Daily Briefing (عبر CaughtOffside): يونايتد وأرسنال اتصلوا بوكلائه وهيرجعوا يسألوا في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CaughtOffside",
-     "url": "https://www.caughtoffside.com/2026/12/15/man-united-arsenal-face-uphill-battle-for-striker-cost/"
-    },
-    {
-     "name": "FootballTransfers (عبر LiveScore)",
-     "url": "https://www.livescore.com/en/news/football/premier-league/man-utd-and-arsenal-contact-donyell-malen-over-january-transfer-footballtransfers/"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "abde-new-ars",
-   "player": "عبد الصمد الزلزولي",
-   "position": "جناح",
-   "age": 24,
-   "from": "ريال بيتيس",
-   "fromColor": "#00954C",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بعد ما لايبزيج رفض يبيع نوسا في يناير، الميرور بتقول إن أرسنال حاطط الزلزولي في قايمة من 5 أجنحة، معاه كروبي (بورنموث) وكوفاني (ليفركوزن). الديلي ميل كانت قالت إن بيتيس ممكن يطلب حوالي 50 مليون إسترليني. لسه اهتمام بس، من غير مفاوضات أو عرض مؤكد.",
-   "timeline": [
-    {
-     "date": "11 ديسمبر",
-     "text": "الديلي ميل: أرسنال مهتم، والسعر المتوقع حوالي 50 مليون إسترليني"
-    },
-    {
-     "date": "18 ديسمبر",
-     "text": "الميرور: الزلزولي ضمن قايمة من 5 أجنحة لأرسنال بعد قفل باب نوسا"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk (عن Daily Mail)",
-     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Daily Mirror)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    }
-   ],
-   "updatedLabel": "18 ديسمبر"
-  },
-  {
    "id": "mbappe-renewal-rma",
    "player": "كيليان مبابي",
    "position": "مهاجم",
@@ -1259,44 +1337,6 @@
     }
    ],
    "updatedLabel": "13 ديسمبر"
-  },
-  {
-   "id": "camara-new-liv",
-   "player": "لامين كامارا",
-   "position": "وسط",
-   "age": 22,
-   "from": "موناكو",
-   "fromColor": "#E2001A",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "لاعب الوسط السنغالي كان قريب جداً من تشيلسي آخر يوم في ميركاتو الصيف (اتفاق بحوالي 47 مليون إسترليني وكشف طبي) بس موناكو لغى الصفقة. من ساعتها ليفربول بيتابعه، وأورنستين قال إنه أول اختيار لليفربول لو ماك أليستر مشي. تقارير إنجليزية الأيام اللي فاتت بتقول إن ليفربول فتح كلام والانتقال الأقرب يكون في الصيف، بس لسه مفيش عرض رسمي مؤكد من مصدر كبير، وتشيلسي ممكن يرجع للسباق.",
-   "timeline": [
-    {
-     "date": "2 سبتمبر",
-     "text": "موناكو يلغي انتقاله لتشيلسي في آخر يوم، وبن جيكوبس: ليفربول قال له استنى"
-    },
-    {
-     "date": "10 ديسمبر",
-     "text": "تقارير إنجليزية: ليفربول فتح كلام مع اللاعب"
-    },
-    {
-     "date": "11 ديسمبر",
-     "text": "تقارير عن أورنستين: الانتقال غالباً في الصيف"
-    }
-   ],
-   "sources": [
-    {
-     "name": "David Ornstein / The Athletic (عبر TEAMtalk)",
-     "url": "https://www.teamtalk.com/liverpool/david-ornstein-major-clue-2027-liverpool-signing-lamine-camara-make-chelsea-sick"
-    },
-    {
-     "name": "Football365",
-     "url": "https://www.football365.com/news/lamine-camara-liverpool-as-monaco-thiago-scuro"
-    }
-   ],
-   "updatedLabel": "11 ديسمبر"
   }
  ]
 }
