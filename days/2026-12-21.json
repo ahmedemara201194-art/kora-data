@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-21",
+ "label": "الاتنين 21 ديسمبر",
+ "short": "الاتنين 21",
+ "pressers": [],
+ "news": [
+  {
+   "id": "arsenal-united-3-2",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال يكسب يونايتد 3-2 ويبعد بـ6 نقط",
+   "summary": "تزوليس وهينكابي وهافيرتز سجلوا لأرسنال، وبرونو فرنانديز رد بهدفين منهم ضربة جزاء. أرتيتا متنرفز من الضربة وشايف إنها عمرها ما كانت ضربة جزاء.",
+   "source": "ESPN",
+   "time": "10:03 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty"
+  },
+  {
+   "id": "united-bottom-christmas",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد هيقضي الكريسماس في المركز الأخير",
+   "summary": "المرتين اللي يونايتد كان فيهم الأخير في الكريسماس، موسمي 1930-31 و1936-37، انتهوا بالهبوط. رصيده دلوقتي 11 نقطة من 16 ماتش.",
+   "source": "ESPN",
+   "time": "8:26 م",
+   "url": "https://www.espn.co.uk/football/story/_/id/50838438/manchester-united-premier-league-bottom-christmas"
+  },
+  {
+   "id": "depor-madrid-0-3",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "دبل مبابي في عيد ميلاده والريال يكسب في الريازور 3-0",
+   "summary": "مبابي سجل من ضربة جزاء وبعدها هدف تاني من تمريرة أردا جولر، وبيلينجهام قفلها. الريال بقى 43 نقطة وبعيد عن برشلونة بـ8.",
+   "source": "موقع ريال مدريد",
+   "time": "الأحد",
+   "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026"
+  },
+  {
+   "id": "mourinho-vinicius",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "مورينيو: قعدة فينيسيوس على الدكة وجعت قلبي",
+   "summary": "مورينيو قال إن قرار إنه يقعّد فينيسيوس كان صعب جداً عليه، وشال مسؤولية مشاكل الشوط الأول. وأكد إن النتيجة مش بتعبر عن صعوبة الماتش.",
+   "source": "موقع ريال مدريد",
+   "time": "الأحد",
+   "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026"
+  },
+  {
+   "id": "celta-atletico-0-2",
+   "comp": "الدوري الإسباني",
+   "color": "#C8102E",
+   "title": "أتلتيكو يكسب سيلتا 2-0 وسيميوني مش مرتاح",
+   "summary": "يورينتي وهانكو سجلوا في بالايدوس، وأتلتيكو بقى 38 نقطة في المركز التالت. سيميوني قال إن الفوز ده مش مطمنه وعايز أكتر من الفريق.",
+   "source": "EFE عبر Unitel",
+   "time": "الأحد",
+   "url": "https://unitel.bo/noticias/agencias/simeone-esta-victoria-no-me-da-ninguna-tranquilidad-necesitamos-ser-exigidos-BC25633075"
+  },
+  {
+   "id": "chelsea-villa-preview",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي قدام فيلا الليلة.. وجواو بيدرو ممكن يرجع",
+   "summary": "فيلا مخسرش في آخر 11 ماتش في الدوري، ونقطة واحدة بس بين الفريقين. أوبتا مدية تشيلسي 46.9% للفوز، وجواو بيدرو قريب من الرجوع بعد إصابة في الفخذ.",
+   "source": "Opta Analyst",
+   "time": "1:24 م",
+   "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026"
+  },
+  {
+   "id": "brighton-ipswich-4-0",
+   "comp": "الدوري الإنجليزي",
+   "color": "#0057B8",
+   "title": "برايتون يكتسح إيبسويتش 4-0 ويطلع تالت",
+   "summary": "دييجو جوميز سجل هدفين في الأمكس، وبرايتون وصل لـ30 نقطة وعدّى ليفربول. ودي رابع مرة يكسب فيها بفارق 4 أهداف أو أكتر الموسم ده.",
+   "source": "Dave.sport",
+   "time": "الأحد",
+   "url": "https://dave.sport/news/premier-league-news-today-20-december-2026/"
+  },
+  {
+   "id": "sunderland-palace-forest",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "دانسو يخطف التعادل لسندرلاند في الدقيقة 95",
+   "summary": "سندرلاند رجع من 2-0 لـ2-2 قدام كريستال بالاس برأسية دانسو في الوقت الضايع. وفورست كسب إيفرتون 2-1 بهدفي ندوي وديلاب.",
+   "source": "Dave.sport",
+   "time": "الأحد",
+   "url": "https://dave.sport/news/premier-league-news-today-20-december-2026/"
+  },
+  {
+   "id": "ngumoha-bayern-rumour",
+   "comp": "سوق الانتقالات",
+   "color": "#C8102E",
+   "title": "شائعة: بايرن جاهز يخطف نجوموها من ليفربول",
+   "summary": "فلوريان بليتنبرج من سكاي بيقول إن ريو نجوموها (18 سنة) متفق بالكامل مع بايرن على العقد. ليفربول بيتفاوض معاه على التجديد، وعقده لحد يونيو 2028.",
+   "source": "GiveMeSport عن سكاي",
+   "time": "2:24 م",
+   "url": "https://www.givemesport.com/breaking-bayern-talks-rio-ngumoha-liverpool-january-transfer/"
+  },
+  {
+   "id": "messi-tevez-farewell",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ميسي يسجل هاتريك في وداع تيفيز",
+   "summary": "ماتش وداع كارلوس تيفيز في لا بومبونيرا خلص 7-5 لأصحابه على أساطير بوكا. ميسي جاب 3 أهداف، وتيفيز نفسه سجل 4.",
+   "source": "The News Mill عن ANI",
+   "time": "5:14 ص",
+   "url": "https://thenewsmill.com/2026/12/messi-scores-hat-trick-as-tevez-nets-four-in-farewell-match/"
+  },
+  {
+   "id": "salah-doubt-kocaelispor",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "صلاح غالباً غايب عن طرابزون سبور الليلة",
+   "summary": "التقارير التركية بتقول إن صلاح مش متوقع يلعب قدام كوجالي سبور الساعة 7:00 م بسبب شد في الفخذ الشمال. ولسه مفيش إعلان رسمي من النادي.",
+   "source": "Van Haber",
+   "time": "الأحد",
+   "url": "https://www.vanhaber.tr/trabzonspor-kocaelispor-maci-ne-zaman-saat-kacta-salah-kadroda-olacak-mi-fabinho-oynayacak-mi"
+  },
+  {
+   "id": "lazio-top-2026",
+   "comp": "أوروبا",
+   "color": "#4A5670",
+   "title": "لاتسيو يقفل 2026 على قمة إيطاليا",
+   "summary": "لاتسيو جاتوزو عنده 42 نقطة بفارق 5 عن إنتر اللي كسب ليتشي 5-1. ويوفنتوس فاز على روما 3-0 في الأوليمبيكو.",
+   "source": "La Voce di New York",
+   "time": "2:25 ص",
+   "url": "https://lavocedinewyork.com/lifestyles/sport/2026/12/20/serie-a-la-lazio-chiude-il-2026-in-vetta-a-5-sullinter/"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "أرسنال",
+   "away": "مانشستر يونايتد",
+   "hs": 3,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "برايتون",
+   "away": "إيبسويتش",
+   "hs": 4,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "نوتنجهام فورست",
+   "away": "إيفرتون",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "سندرلاند",
+   "away": "كريستال بالاس",
+   "hs": 2,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "ديبورتيفو لاكورونيا",
+   "away": "ريال مدريد",
+   "hs": 0,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "سيلتا فيجو",
+   "away": "أتلتيكو مدريد",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "رايو فاييكانو",
+   "away": "مالاجا",
+   "hs": 3,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "ألافيس",
+   "away": "إلتشي",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "خيتافي",
+   "away": "ليفانتي",
+   "hs": 1,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 16",
+   "home": "تشيلسي",
+   "away": "أستون فيلا",
+   "status": "scheduled",
+   "time": "10:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "أتلتيك بلباو",
+   "away": "ريال بيتيس",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 37
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 31
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 30
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 29
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "10:00 م",
+  "home": "تشيلسي",
+  "homeCode": "CHE",
+  "homeColor": "#034694",
+  "homeNote": "التاسع · 23 نقطة",
+  "away": "أستون فيلا",
+  "awayCode": "AVL",
+  "awayColor": "#670E36",
+  "awayNote": "الحداشر · 22 نقطة"
+ },
+ "updatedLabel": "الاتنين 9:02 ص"
+}
