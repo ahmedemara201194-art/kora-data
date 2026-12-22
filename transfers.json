@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T12:30:00+02:00",
- "updatedLabel": "التلات 12:30 م",
+ "updated": "2026-12-22T20:15:00+02:00",
+ "updatedLabel": "التلات 8:15 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -101,7 +101,7 @@
    "toColor": "#7A1531",
    "fee": "10 مليون يورو + 2 متغيرات",
    "status": "advanced",
-   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\" بعد اتفاق شفهي مع اللاعب، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. ذا صن ووكالة dpa أكدوا اتفاق الناديين. الكشف الطبي محجوز الأسبوع ده وبعده السفر لتركيا. لسه مفيش إعلان رسمي، ومدة العقد الجديد مش معروفة.",
+   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\" بعد اتفاق شفهي مع اللاعب، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. ذا صن ووكالة dpa أكدوا اتفاق الناديين. الكشف الطبي محجوز الأسبوع ده وبعده السفر لتركيا. لسه مفيش إعلان رسمي، والتقارير بتقول إن رحيله هيبقى رسمي مع فتح سوق يناير، ومدة العقد الجديد مش معروفة.",
    "timeline": [
     {
      "date": "30 نوفمبر",
@@ -118,6 +118,10 @@
     {
      "date": "21 ديسمبر",
      "text": "رومانو قال \"here we go\": اتفاق شفهي مع اللاعب والكشف الطبي محجوز الأسبوع ده"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "FootballTransfers: الاتفاق مع طرابزون سبور خلص، والرحيل الرسمي متوقع مع فتح سوق يناير"
     }
    ],
    "sources": [
@@ -148,9 +152,13 @@
     {
      "name": "dpa (عبر Yahoo Sports)",
      "url": "https://sports.yahoo.com/soccer/articles/tottenham-agree-sell-richarlison-trabzonspor-143328951.html"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/premier-league-transfer-news-january-winter-window-player-sales-loans-2027"
     }
    ],
-   "updatedLabel": "21 ديسمبر"
+   "updatedLabel": "22 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
