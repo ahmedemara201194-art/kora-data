@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T20:21:33+02:00",
- "updatedLabel": "الاتنين 8:21 م",
+ "updated": "2026-12-22T12:30:00+02:00",
+ "updatedLabel": "التلات 12:30 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -849,6 +849,32 @@
    "age": 21
   },
   {
+   "id": "watkins-new-ars",
+   "player": "أولي واتكينز",
+   "position": "مهاجم",
+   "age": 31,
+   "from": "الهلال",
+   "fromColor": "#005BAC",
+   "to": "غير محدد (أرسنال / مانشستر يونايتد / توتنهام / إيفرتون)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "الديلي ميل بتقول إن أرسنال ناقش داخلياً فكرة ضم واتكينز في يناير، وإن يونايتد وتوتنهام وإيفرتون كمان عملوا كلام مبدئي. واتكينز راح الهلال من أستون فيلا الصيف اللي فات. مفيش عرض رسمي ولا مبلغ متداول، والموضوع لسه في مرحلة الاهتمام.",
+   "timeline": [
+    {
+     "date": "20 ديسمبر",
+     "text": "ديلي ميل: أرسنال ويونايتد وتوتنهام وإيفرتون عملوا مناقشات مبدئية بخصوص واتكينز"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Mail (عبر Brit Brief)",
+     "url": "https://britbrief.co.uk/sports/football/transfer-news-live-arsenal-striker-talks-man-utd-boost-chelsea-liverpool.html"
+    }
+   ],
+   "updatedLabel": "20 ديسمبر"
+  },
+  {
    "id": "havertz-exit-ars",
    "player": "كاي هافيرتز",
    "position": "مهاجم",
@@ -1275,68 +1301,6 @@
     }
    ],
    "updatedLabel": "16 ديسمبر"
-  },
-  {
-   "id": "paz-new-mun",
-   "player": "نيكو باز",
-   "position": "وسط هجومي",
-   "age": 22,
-   "from": "كومو",
-   "fromColor": "#004B9E",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "رومانو قال إن باز هيكمّل الموسم مع كومو، وفيه احتمال كبير إنه يتنقل الصيف الجاي. يونايتد شايفه بديل محتمل لبرونو فرنانديز وبوكيتينو عايزه، وتشيلسي وأرسنال بيراقبوه. ريال مدريد هو المتحكم ببند إعادة شراء 80 مليون يورو يتفعّل في يوليو 2027. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "14 نوفمبر",
-     "text": "رومانو: يونايتد من ضمن أندية كتير مهتمة، ومدريد متحكم ببند الـ80 مليون"
-    },
-    {
-     "date": "16 نوفمبر",
-     "text": "BBC Gossip: أرسنال دخل على الخط وبيراقب باز"
-    },
-    {
-     "date": "30 نوفمبر",
-     "text": "talkSPORT: يونايتد سأل كومو عن إمكانية ضمه، وتشيلسي ومدريد مهتمين"
-    },
-    {
-     "date": "3 ديسمبر",
-     "text": "تقارير: يونايتد عمل نقاش داخلي عن ضم باز"
-    },
-    {
-     "date": "13 ديسمبر",
-     "text": "رومانو: باقي في كومو لآخر الموسم، ويونايتد شايفه بديل لبرونو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر Yardbarker)",
-     "url": "https://www.yardbarker.com/soccer/articles/romano_man_utd_would_be_keen_to_sign_nico_paz_for_mauricio_pochettino/s1_17898_44559587"
-    },
-    {
-     "name": "Marca (عبر LiveScore)",
-     "url": "https://livescore.com/en/news/football/team/real-madrid/daily/saturday-real-madrid-daily-news-20261114"
-    },
-    {
-     "name": "BBC Sport Gossip",
-     "url": "https://sports.yahoo.com/articles/gossip-arsenal-monitor-ex-real-073442228.html"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-nico-paz-como-latest-2027"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن رومانو)",
-     "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
-    }
-   ],
-   "updatedLabel": "13 ديسمبر"
   }
  ]
 }
