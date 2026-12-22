@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-22",
+ "label": "التلات 22 ديسمبر",
+ "short": "التلات 22",
+ "pressers": [],
+ "news": [
+  {
+   "id": "villa-beat-chelsea",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "فيلا بعشرة يكسب تشيلسي 2-0 في ستامفورد بريدج",
+   "summary": "البرازيلي أليسون جاب الجونين في الدقيقة 9 و37، وجواو جوميز اتطرد في الدقيقة 55 بالإنذار التاني. فيلا عدّى تشيلسي وطلع سابع، وبقاله 12 ماتش مابيخسرش في الدوري.",
+   "source": "Sky Sports",
+   "time": "1:33 ص",
+   "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+  },
+  {
+   "id": "emery-gomes-red",
+   "comp": "الدوري الإنجليزي",
+   "color": "#670E36",
+   "title": "إيمري زعلان من طرد جوميز رغم الفوز",
+   "summary": "إيمري شاف إن الإنذار التاني كان «سوفت جداً» ومش عادل. جوميز هيغيب عن ماتش ليفربول يوم 30 ديسمبر، وكان أصلاً موقوف قدام ليدز يوم البوكسينج داي. وكارت أحمر لأليسون اتلغى بالـVAR.",
+   "source": "Sports Mole",
+   "time": "1:24 ص",
+   "url": "https://www.sportsmole.co.uk/football/aston-villa/news/im-so-respectful-but--emery-hits-out-at-gomes-red-despite-villa-beating-chelsea_611620.html"
+  },
+  {
+   "id": "athletic-comeback-betis",
+   "comp": "الدوري الإسباني",
+   "color": "#EE2523",
+   "title": "أتلتيك بلباو بعشرة يقلبها على بيتيس 2-1",
+   "summary": "ديوسا قدّم بيتيس بدري، وإينياكي ويليامز اتطرد قبل الاستراحة، بس روبرت نافارو عادل ونيكو ويليامز جاب جون الفوز من فري كيك مباشر. أتلتيك بقى سادس بـ27 نقطة، وبيتيس فضل رابع بـ31.",
+   "source": "Estrella Digital",
+   "time": "12:56 ص",
+   "url": "https://www.estrelladigital.es/deportes/athletic-betis-2-1-cronica-remontada-navarro-nico-williams-clasificacion-laliga-jornada-17/20261221235609455497.html"
+  },
+  {
+   "id": "flick-extra-day-off",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "فليك يدّي لعيبة برشلونة يوم أجازة زيادة",
+   "summary": "بعد التلاتة نضيف في ريال سوسيداد، التمرين هيرجع يوم 29 ديسمبر بدل 28. برشلونة فوق بفرق 8 نقط، وأول ماتش جاي هو ديربي كتالونيا قدام إسبانيول يوم 2 يناير.",
+   "source": "Sporting Tribune",
+   "time": "7:37 ص",
+   "url": "https://sportingtribune.com/flick-gives-barcelona-players-extra-day-off-after-real-sociedad-win/"
+  },
+  {
+   "id": "salah-trabzon-home-loss",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "صلاح أساسي.. وطرابزون سبور يخسر أول مرة في أرضه",
+   "summary": "محمد صلاح لعب أساسي رغم القلق من الإرهاق، بس كوجالي سبور خطف الفوز 1-0 بجون في الوقت بدل الضايع. طرابزون فضل تالت بـ34 نقطة.",
+   "source": "Goal عبر News Minimalist",
+   "time": "10:01 م",
+   "url": "https://www.newsminimalist.com/articles/trabzonspors-palestine-solidarity-night-ends-in-stoppage-time-loss-to-kocaelispor-b5e89a67"
+  },
+  {
+   "id": "benfica-porto-wins",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ليلة أهداف في البرتغال: بنفيكا وبورتو يكسبوا برا",
+   "summary": "بنفيكا كسب ريو آفي 5-2، وبورتو عدّى فاماليكاو 4-3 في ماتش مجنون. الاتنين كسبوا برا أرضهم.",
+   "source": "Football Web Pages",
+   "time": "امبارح",
+   "url": "https://www.footballwebpages.co.uk/20261221"
+  },
+  {
+   "id": "arsenal-nusa-target",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "شائعة: نوسا أول اسم في قايمة أرسنال لشهر يناير",
+   "summary": "حسب BBC Sport، الجناح النرويجي أنطونيو نوسا لاعب لايبزيج على راس اهتمامات أرسنال في الميركاتو الشتوي. لسه مفيش عرض رسمي.",
+   "source": "BBC Sport عبر Flashscore",
+   "time": "امبارح",
+   "url": "https://www.flashscore.co.uk/news/football-premier-league-transfer-tracker-jan27/nkMGINMh/"
+  },
+  {
+   "id": "de-bruyne-psv",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "دي بروين ممكن يسيب نابولي.. وآيندهوفن بيتحرك",
+   "summary": "حسب فابريزيو رومانو، نابولي هيسمح لكيفن دي بروين بالرحيل، وPSV آيندهوفن شغال على الصفقة. لسه مفيش اتفاق نهائي.",
+   "source": "Fabrizio Romano عبر Flashscore",
+   "time": "امبارح",
+   "url": "https://www.flashscore.co.uk/news/football-premier-league-transfer-tracker-jan27/nkMGINMh/"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي",
+   "home": "تشيلسي",
+   "away": "أستون فيلا",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 17",
+   "home": "أتلتيك بلباو",
+   "away": "ريال بيتيس",
+   "hs": 2,
+   "as": 1,
+   "status": "final"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 37
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 31
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 30
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 29
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "التلات 9:20 ص"
+}
