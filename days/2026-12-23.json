@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-23",
+ "label": "الأربع 23 ديسمبر",
+ "short": "الأربع 23",
+ "pressers": [],
+ "news": [
+  {
+   "id": "city-appeal-verdict",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "جلسة استئناف سيتي خلصت.. والحكم آخر يناير",
+   "summary": "جلسة استئناف مانشستر سيتي على إدانته بمخالفات مالية خطيرة خلصت يوم الاتنين. حسب مصادر ESPN الحكم متوقع آخر يناير أو أول فبراير، ولو الإدانة اتثبتت هتبقى فيه جلسة عقوبات.",
+   "source": "ESPN",
+   "time": "10:26 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+  },
+  {
+   "id": "united-fans-protest",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "جمهور يونايتد بيجهز لاحتجاج جديد قدام فورست",
+   "summary": "يونايتد قاعد في ذيل جدول الدوري في الكريسماس، وروابط المشجعين بتحضّر لاحتجاج بلافتات خضرا وصفرا في ماتش نوتنجهام فورست يوم الأحد، ضد خطط الاستاد الجديد.",
+   "source": "ESPN",
+   "time": "8:25 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest"
+  },
+  {
+   "id": "var-gomes-red",
+   "comp": "الدوري الإنجليزي",
+   "color": "#670E36",
+   "title": "مراجعة الـVAR: طرد جواو جوميز ماكانش صح",
+   "summary": "تحليل ESPN لماتش تشيلسي وأستون فيلا (0-2) شايف إن الإنذار التاني لجوميز ماكانش يستاهل طرد، وإن الحكم جون بروكس والـVAR كان عندهم ليلة صعبة.",
+   "source": "ESPN",
+   "time": "6:59 م",
+   "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+  },
+  {
+   "id": "yamal-dubai-boca",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "يامال بيتأهل في دبي.. وبيتمنى يرجع في ديربي إسبانيول",
+   "summary": "يامال غايب عن آخر 5 ماتشات لبرشلونة بإصابة في العضلة الخلفية، واتصوّر في دبي بتيشيرت بوكا جونيورز. بيتمنى يرجع قدام إسبانيول يوم 2 يناير، والتمرين بيرجع 29 ديسمبر.",
+   "source": "ESPN",
+   "time": "2:11 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50857006/barcelona-lamine-yamal-sports-boca-juniors-dubai"
+  },
+  {
+   "id": "richarlison-trabzonspor",
+   "comp": "سوق الانتقالات",
+   "color": "#132257",
+   "title": "ريتشارليسون اتفق شفهياً مع طرابزون سبور",
+   "summary": "حسب مصادر ESPN، توتنهام بيخلّص صفقة بحوالي 12 مليون يورو (10 ثابتين + 2 متغيرات) و20% من البيعة الجاية. ريتشارليسون كان برا قايمة توتنهام في الدوري بعد ما طلب يمشي.",
+   "source": "ESPN",
+   "time": "2:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
+  },
+  {
+   "id": "kerr-back-chelsea",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "سام كير راجعة تشيلسي بعد 6 شهور بس",
+   "summary": "تشيلسي أعلن رجوع الهدافة سام كير من جوثام الأمريكي بعقد 3 سنين ونص، والصفقة تبقى رسمية مع فتح ميركاتو يناير. كير شريكة الرقم القياسي لأهداف النادي بـ116 جون.",
+   "source": "ESPN",
+   "time": "6:46 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc"
+  },
+  {
+   "id": "rumours-robinson-froholdt",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعات: يونايتد ورا روبنسون.. وأرسنال عينه على فروهولدت",
+   "summary": "حسب ذا صن، يونايتد رجع يفكر في أنطوني روبنسون ظهير فولهام. وحسب كوريو دا مانيا، أرسنال مهتم بفيكتور فروهولدت لاعب بورتو اللي شرطه الجزائي بقى 100 مليون يورو.",
+   "source": "ESPN",
+   "time": "10:32 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+  },
+  {
+   "id": "lazio-supercoppa",
+   "comp": "باقي العالم",
+   "color": "#87D8F7",
+   "title": "لاتسيو يكسب إنتر 2-1 وجاتوزو ياخد أول بطولة",
+   "summary": "جوستاف إيزاكسن جاب جونين ولاتسيو كسب السوبر الإيطالي في سان سيرو، وجول إنتر جه من دجيد سبينس. دي سادس سوبر للاتسيو والأولى من 2019.",
+   "source": "ESPN",
+   "time": "12:52 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup"
+  },
+  {
+   "id": "maradona-verdict",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "أحكام بالسجن على الفريق الطبي لمارادونا",
+   "summary": "محكمة أرجنتينية حكمت على 6 من الأطباء والممرضين بالسجن من 3 لـ10 سنين في قضية وفاة مارادونا سنة 2020، بعد محاكمة استمرت 8 شهور. الأحكام لسه قابلة للاستئناف.",
+   "source": "ESPN",
+   "time": "5:54 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences"
+  },
+  {
+   "id": "tevez-farewell-messi",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ميسي في حفلة اعتزال تيفيز في البومبونيرا",
+   "summary": "كارلوس تيفيز ودّع الملاعب في ماتش اعتزال مليان نجوم في ملعب بوكا جونيورز، وميسي كان على راس المشاركين في التحية.",
+   "source": "ESPN",
+   "time": "10:11 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera"
+  }
+ ],
+ "results": [],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 37
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 31
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 30
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 29
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "الأربع 9:00 ص"
+}
