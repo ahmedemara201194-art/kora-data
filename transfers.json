@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T20:15:00+02:00",
- "updatedLabel": "التلات 8:15 م",
+ "updated": "2026-12-23T12:15:00+02:00",
+ "updatedLabel": "الأربع 12:15 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -31,64 +31,6 @@
    ],
    "updatedLabel": "16 ديسمبر",
    "from": "أرسنال"
-  },
-  {
-   "id": "rice-renewal-ars",
-   "player": "ديكلان رايس",
-   "position": "وسط",
-   "age": 27,
-   "from": "أرسنال",
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "official",
-   "summary": "أرسنال أعلن رسمياً يوم 8 ديسمبر تجديد عقد ديكلان رايس لحد 2031، مع أوبشن للنادي يمده سنة كمان. عقده القديم كان لحد صيف 2028. حسب سكاي هيبقى أعلى لاعب أجراً في الفريق مع ساكا، والنادي ماأعلنش الراتب. ده كان أول إعلان في موجة تجديدات أرسنال، وبعده جه إعلان تيمبر، ورايا وهينكابي قريبين.",
-   "timeline": [
-    {
-     "date": "16 نوفمبر",
-     "text": "سكاي: رايس وافق شفهياً على العقد الجديد"
-    },
-    {
-     "date": "17 نوفمبر",
-     "text": "أورنستين والجارديان: اتفاق على عقد 5 سنين لحد 2031"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: رايس مضى على العقد الجديد"
-    },
-    {
-     "date": "8 ديسمبر",
-     "text": "أرسنال يعلن رسمياً التجديد لحد 2031 مع أوبشن سنة زيادة"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/12691/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year"
-    },
-    {
-     "name": "The Guardian (عبر Irish Examiner)",
-     "url": "https://www.irishexaminer.com/sport/soccer/arid-41938641.html"
-    },
-    {
-     "name": "David Ornstein / The Athletic (عبر Daily Cannon)",
-     "url": "https://dailycannon.com/2026/11/rice-new-contract-agreed-arsenal/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/10/arsenal-transfer-news-declan-rice-contract-extension-fabrizio-romano"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/arsenal-new-contracts-rice-hincapie-timber-raya"
-    }
-   ],
-   "updatedLabel": "10 ديسمبر"
   },
   {
    "id": "richarlison-new-mun",
@@ -122,6 +64,10 @@
     {
      "date": "22 ديسمبر",
      "text": "FootballTransfers: الاتفاق مع طرابزون سبور خلص، والرحيل الرسمي متوقع مع فتح سوق يناير"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "ذا تايمز (عبر ESPN): توتنهام متفق مع طرابزون سبور على صفقة بـ10 مليون يورو"
     }
    ],
    "sources": [
@@ -156,6 +102,10 @@
     {
      "name": "FootballTransfers",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/premier-league-transfer-news-january-winter-window-player-sales-loans-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن The Times)",
+     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
     }
    ],
    "updatedLabel": "22 ديسمبر"
@@ -465,6 +415,90 @@
    "updatedLabel": "20 ديسمبر"
   },
   {
+   "id": "aitnouri-exit-mci",
+   "player": "ريان آيت نوري",
+   "position": "ظهير أيسر",
+   "age": 25,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "غير محدد (أتلتيكو مدريد / روما / يوفنتوس)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. حسب عمود شائعات BBC النهارده، أتلتيكو مدريد دخل الصورة جنب روما. قبل كده كوريري ديلو سبورت قالت إن يوفنتوس فتح كلام مع سيتي وإن ميلان حاطه في أهدافه. مفيش رقم معروف ولا عرض مؤكد.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "كوريري ديلو سبورت (عن طريق عمود BBC): يوفنتوس فتح كلام مع سيتي عشان يناير"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "توتو ميركاتو: روما عايز آيت نوري ومعاه جيتنز (تشيلسي) في يناير"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "عمود BBC: أتلتيكو مدريد وروما مهتمين بضمه في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر Dave.sport)",
+     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "Corriere dello Sport (عبر BBC Gossip / The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    },
+    {
+     "name": "Tuttomercatoweb / BBC Gossip (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-21-december-2026.html"
+    },
+    {
+     "name": "BBC Gossip (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/gossip-european-clubs-eye-ait-080009430.html"
+    }
+   ],
+   "updatedLabel": "23 ديسمبر"
+  },
+  {
+   "id": "froholdt-new-ars",
+   "player": "فيكتور فروهولدت",
+   "position": "وسط",
+   "age": 20,
+   "from": "بورتو",
+   "fromColor": "#00428C",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "حسب جريدة كوريو دا مانيا البرتغالية (عبر ESPN)، أرسنال بيفكر يقدم عرض للاعب الوسط الدنماركي، يا في يناير يا آخر الموسم. بورتو رفع الشرط الجزائي من 85 لـ100 مليون يورو، وعقده لحد 2031، والنادي مش ناوي يبيعه في يناير غير لو حد دفع الشرط. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "22 ديسمبر",
+     "text": "كوريو دا مانيا: أرسنال بيدرس عرض، وبورتو رفع الشرط الجزائي لـ100 مليون يورو"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk (عن Correio da Manhã)",
+     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+    }
+   ],
+   "updatedLabel": "22 ديسمبر"
+  },
+  {
    "id": "ngumoha-exit-liv",
    "player": "ريو نجوموها",
    "position": "جناح",
@@ -604,56 +638,6 @@
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر"
-  },
-  {
-   "id": "aitnouri-exit-mci",
-   "player": "ريان آيت نوري",
-   "position": "ظهير أيسر",
-   "age": 25,
-   "from": "مانشستر سيتي",
-   "fromColor": "#6CABDD",
-   "to": "غير محدد (روما / يوفنتوس / ميلان)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. روما آخر المهتمين حسب توتو ميركاتو، وكوريري ديلو سبورت قالت إن يوفنتوس فتح كلام مع سيتي وإن ميلان حاطه في أهدافه. مفيش رقم معروف ولا عرض مؤكد.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "كوريري ديلو سبورت (عن طريق عمود BBC): يوفنتوس فتح كلام مع سيتي عشان يناير"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "توتو ميركاتو: روما عايز آيت نوري ومعاه جيتنز (تشيلسي) في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر Dave.sport)",
-     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    },
-    {
-     "name": "Corriere dello Sport (عبر BBC Gossip / The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    },
-    {
-     "name": "Tuttomercatoweb / BBC Gossip (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-21-december-2026.html"
     }
    ],
    "updatedLabel": "21 ديسمبر"
