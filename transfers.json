@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T12:15:00+02:00",
- "updatedLabel": "الأربع 12:15 م",
+ "updated": "2026-12-23T20:15:00+02:00",
+ "updatedLabel": "الأربع 8:15 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -43,7 +43,7 @@
    "toColor": "#7A1531",
    "fee": "10 مليون يورو + 2 متغيرات",
    "status": "advanced",
-   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\" بعد اتفاق شفهي مع اللاعب، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. ذا صن ووكالة dpa أكدوا اتفاق الناديين. الكشف الطبي محجوز الأسبوع ده وبعده السفر لتركيا. لسه مفيش إعلان رسمي، والتقارير بتقول إن رحيله هيبقى رسمي مع فتح سوق يناير، ومدة العقد الجديد مش معروفة.",
+   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\"، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. اللاعب وافق على الشروط الشخصية، وكشف طبي عن بُعد في لندن اتعمل ونجح حسب رومانو. لايال توماس من سكاي قال إن ولا نادي إنجليزي (ومنهم يونايتد) قدّم حاجة جدية، فاللاعب هيسافر تركيا خلال يوم أو اتنين. لسه مفيش إعلان رسمي ومدة العقد مش معروفة.",
    "timeline": [
     {
      "date": "30 نوفمبر",
@@ -68,6 +68,14 @@
     {
      "date": "22 ديسمبر",
      "text": "ذا تايمز (عبر ESPN): توتنهام متفق مع طرابزون سبور على صفقة بـ10 مليون يورو"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "سكاي (لايال توماس): يونايتد ماخطفش الصفقة، والكشف الطبي في لندن عدّى، والسفر خلال 24-48 ساعة"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: ريتشارليسون في طريقه لطرابزون سبور بـ10 مليون إسترليني"
     }
    ],
    "sources": [
@@ -106,9 +114,17 @@
     {
      "name": "ESPN Transfer Talk (عن The Times)",
      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+    },
+    {
+     "name": "Sky Sports / Fabrizio Romano (عبر Football365)",
+     "url": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
     }
    ],
-   "updatedLabel": "22 ديسمبر"
+   "updatedLabel": "23 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -158,6 +174,10 @@
     {
      "date": "19 ديسمبر",
      "text": "دان خان (سكاي): المفاوضات ماشية، ويونايتد هياخد أكتر من تعويض فيفا مع نسبة من البيع الجاي، والديلي ميل: التأكيد ممكن الأسبوع الجاي"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: المفاوضات مع ريال مدريد ماشية كويس بعد ما أعلن رحيله عن يونايتد"
     }
    ],
    "sources": [
@@ -192,9 +212,13 @@
     {
      "name": "The Athletic (عبر Sports Illustrated)",
      "url": "https://www.si.com/soccer/real-madrid-pay-man-utd-higher-fee-jj-gabriel"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
     }
    ],
-   "updatedLabel": "20 ديسمبر"
+   "updatedLabel": "23 ديسمبر"
   },
   {
    "id": "hincapie-renewal-ars",
@@ -269,6 +293,56 @@
    "from": "أرسنال"
   },
   {
+   "id": "simakan-new-mun",
+   "player": "محمد سيماكان",
+   "position": "قلب دفاع",
+   "age": 26,
+   "fromColor": "#FCD116",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "talks",
+   "summary": "سكاي أكدت إن مانشستر يونايتد عمل اتصال أولي مع النصر عشان المدافع الفرنساوي. يونايتد عايز إعارة بأوبشن شراء في الصيف، والنصر غالباً هيصمم على إلزام بالشراء. TEAMtalk نقل عن الجارديان إن قيمة الأوبشن حوالي 45 مليون إسترليني. رومانو قال إن النصر مش عايز يخسره في يناير بإعارة من غير ضمان بيع. بوكيتينو قال إن النادي هيتحرك في يناير.",
+   "timeline": [
+    {
+     "date": "18 ديسمبر",
+     "text": "سكاي: يونايتد عمل اتصال أولي مع النصر على إعارة بأوبشن شراء"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "TEAMtalk: النصر هيوافق على بيع نهائي أو إعارة بإلزام شراء بس"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "بوكيتينو: يونايتد هيدوّر على صفقات في يناير"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: يونايتد عمل اتصال أولي مع النصر، وسيماكان من أبرز خيارات قلب الدفاع"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender"
+    },
+    {
+     "name": "TEAMtalk",
+     "url": "https://www.teamtalk.com/manchester-united/man-utd-al-nassr-ready-accept-mohamed-simakan-bid"
+    },
+    {
+     "name": "World Today News (عن ميرور وستاندرد وسكاي)",
+     "url": "https://www.world-today-news.com/pochettino-united-chase-january-signings-simakan-contact/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    }
+   ],
+   "updatedLabel": "23 ديسمبر",
+   "from": "النصر"
+  },
+  {
    "id": "balde-exit-bar",
    "player": "أليخاندرو بالدي",
    "position": "ظهير أيسر",
@@ -333,48 +407,6 @@
     }
    ],
    "updatedLabel": "21 ديسمبر"
-  },
-  {
-   "id": "simakan-new-mun",
-   "player": "محمد سيماكان",
-   "position": "قلب دفاع",
-   "age": 26,
-   "fromColor": "#FCD116",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "talks",
-   "summary": "سكاي أكدت إن مانشستر يونايتد عمل اتصال أولي مع النصر عشان المدافع الفرنساوي. يونايتد عايز إعارة بأوبشن شراء في الصيف، والنصر غالباً هيصمم على إلزام بالشراء. TEAMtalk نقل عن الجارديان إن قيمة الأوبشن حوالي 45 مليون إسترليني. رومانو قال إن النصر مش عايز يخسره في يناير بإعارة من غير ضمان بيع. بوكيتينو قال إن النادي هيتحرك في يناير.",
-   "timeline": [
-    {
-     "date": "18 ديسمبر",
-     "text": "سكاي: يونايتد عمل اتصال أولي مع النصر على إعارة بأوبشن شراء"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "TEAMtalk: النصر هيوافق على بيع نهائي أو إعارة بإلزام شراء بس"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "بوكيتينو: يونايتد هيدوّر على صفقات في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender"
-    },
-    {
-     "name": "TEAMtalk",
-     "url": "https://www.teamtalk.com/manchester-united/man-utd-al-nassr-ready-accept-mohamed-simakan-bid"
-    },
-    {
-     "name": "World Today News (عن ميرور وستاندرد وسكاي)",
-     "url": "https://www.world-today-news.com/pochettino-united-chase-january-signings-simakan-contact/"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر",
-   "from": "النصر"
   },
   {
    "id": "odegaard-renewal-ars",
@@ -473,32 +505,6 @@
    "updatedLabel": "23 ديسمبر"
   },
   {
-   "id": "froholdt-new-ars",
-   "player": "فيكتور فروهولدت",
-   "position": "وسط",
-   "age": 20,
-   "from": "بورتو",
-   "fromColor": "#00428C",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "حسب جريدة كوريو دا مانيا البرتغالية (عبر ESPN)، أرسنال بيفكر يقدم عرض للاعب الوسط الدنماركي، يا في يناير يا آخر الموسم. بورتو رفع الشرط الجزائي من 85 لـ100 مليون يورو، وعقده لحد 2031، والنادي مش ناوي يبيعه في يناير غير لو حد دفع الشرط. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "22 ديسمبر",
-     "text": "كوريو دا مانيا: أرسنال بيدرس عرض، وبورتو رفع الشرط الجزائي لـ100 مليون يورو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk (عن Correio da Manhã)",
-     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
-    }
-   ],
-   "updatedLabel": "22 ديسمبر"
-  },
-  {
    "id": "ngumoha-exit-liv",
    "player": "ريو نجوموها",
    "position": "جناح",
@@ -518,6 +524,10 @@
     {
      "date": "21 ديسمبر",
      "text": "إيراولا: عايزين نحافظ عليه، وبليتنبرج: لو رفض التجديد بايرن هيتفاوض على صفقة ممكن توصل 70 مليون يورو"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: ليفربول مش هيقبل أي تحرك من بايرن في يناير"
     }
    ],
    "sources": [
@@ -532,9 +542,13 @@
     {
      "name": "Sky Sports / talkSPORT (عبر The False 9)",
      "url": "https://thefalse9.com/2026/12/rio-ngumoha-bayern-munich-iraola-liverpool-keep-him-21-december.html"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
     }
    ],
-   "updatedLabel": "21 ديسمبر"
+   "updatedLabel": "23 ديسمبر"
   },
   {
    "id": "nusa-new-ars",
@@ -592,6 +606,10 @@
     {
      "date": "21 ديسمبر",
      "text": "TEAMtalk: أرسنال مستعد يكسر رقمه القياسي، وباريس كمان مهتم"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي سبورتس نيوز: أرسنال صعّد اهتمامه، بس لايبزيج مش هيبيع في نص الموسم"
     }
    ],
    "sources": [
@@ -638,9 +656,93 @@
     {
      "name": "ESPN Transfer Talk",
      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
     }
    ],
-   "updatedLabel": "21 ديسمبر"
+   "updatedLabel": "23 ديسمبر"
+  },
+  {
+   "id": "camara-new-liv",
+   "player": "لامين كامارا",
+   "position": "وسط",
+   "age": 22,
+   "from": "موناكو",
+   "fromColor": "#E2001A",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو قال إن ليفربول شغال على ضم كامارا في يناير وإنه وجهة أقرب للواقع من تشيلسي، اللي صفقته معاه وقعت آخر يوم في الصيف لما موناكو رفض. في المقابل الصحفي ديفيد لينش شايف إن مفيش حاجة اتحركت. قيمته حوالي 70 مليون يورو حسب Football365، ومفيش عرض رسمي مؤكد.",
+   "timeline": [
+    {
+     "date": "2 سبتمبر",
+     "text": "موناكو يلغي انتقاله لتشيلسي في آخر يوم، وبن جيكوبس: ليفربول قال له استنى"
+    },
+    {
+     "date": "10 ديسمبر",
+     "text": "تقارير إنجليزية: ليفربول فتح كلام مع اللاعب"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "تقارير عن أورنستين: الانتقال غالباً في الصيف"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو على DAZN: ليفربول شغال على ضمه في يناير، وديفيد لينش شايف إن مفيش جديد"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: كامارا هدف طويل المدى لليفربول ويناير وارد لو باع الأول، وتشيلسي كمان حاطه في القايمة"
+    }
+   ],
+   "sources": [
+    {
+     "name": "David Ornstein / The Athletic (عبر TEAMtalk)",
+     "url": "https://www.teamtalk.com/liverpool/david-ornstein-major-clue-2027-liverpool-signing-lamine-camara-make-chelsea-sick"
+    },
+    {
+     "name": "Football365",
+     "url": "https://www.football365.com/news/lamine-camara-liverpool-as-monaco-thiago-scuro"
+    },
+    {
+     "name": "Fabrizio Romano / DAZN (عبر Football365)",
+     "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    }
+   ],
+   "updatedLabel": "23 ديسمبر"
+  },
+  {
+   "id": "froholdt-new-ars",
+   "player": "فيكتور فروهولدت",
+   "position": "وسط",
+   "age": 20,
+   "from": "بورتو",
+   "fromColor": "#00428C",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "حسب جريدة كوريو دا مانيا البرتغالية (عبر ESPN)، أرسنال بيفكر يقدم عرض للاعب الوسط الدنماركي، يا في يناير يا آخر الموسم. بورتو رفع الشرط الجزائي من 85 لـ100 مليون يورو، وعقده لحد 2031، والنادي مش ناوي يبيعه في يناير غير لو حد دفع الشرط. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "22 ديسمبر",
+     "text": "كوريو دا مانيا: أرسنال بيدرس عرض، وبورتو رفع الشرط الجزائي لـ100 مليون يورو"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk (عن Correio da Manhã)",
+     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+    }
+   ],
+   "updatedLabel": "22 ديسمبر"
   },
   {
    "id": "zirkzee-exit-mun",
@@ -734,52 +836,6 @@
     {
      "name": "OneFootball (عبر Yahoo Sports)",
      "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر"
-  },
-  {
-   "id": "camara-new-liv",
-   "player": "لامين كامارا",
-   "position": "وسط",
-   "age": 22,
-   "from": "موناكو",
-   "fromColor": "#E2001A",
-   "to": "ليفربول",
-   "toColor": "#C8102E",
-   "fee": "",
-   "status": "rumour",
-   "summary": "رومانو قال إن ليفربول شغال على ضم كامارا في يناير وإنه وجهة أقرب للواقع من تشيلسي، اللي صفقته معاه وقعت آخر يوم في الصيف لما موناكو رفض. في المقابل الصحفي ديفيد لينش شايف إن مفيش حاجة اتحركت. قيمته حوالي 70 مليون يورو حسب Football365، ومفيش عرض رسمي مؤكد.",
-   "timeline": [
-    {
-     "date": "2 سبتمبر",
-     "text": "موناكو يلغي انتقاله لتشيلسي في آخر يوم، وبن جيكوبس: ليفربول قال له استنى"
-    },
-    {
-     "date": "10 ديسمبر",
-     "text": "تقارير إنجليزية: ليفربول فتح كلام مع اللاعب"
-    },
-    {
-     "date": "11 ديسمبر",
-     "text": "تقارير عن أورنستين: الانتقال غالباً في الصيف"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "رومانو على DAZN: ليفربول شغال على ضمه في يناير، وديفيد لينش شايف إن مفيش جديد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "David Ornstein / The Athletic (عبر TEAMtalk)",
-     "url": "https://www.teamtalk.com/liverpool/david-ornstein-major-clue-2027-liverpool-signing-lamine-camara-make-chelsea-sick"
-    },
-    {
-     "name": "Football365",
-     "url": "https://www.football365.com/news/lamine-camara-liverpool-as-monaco-thiago-scuro"
-    },
-    {
-     "name": "Fabrizio Romano / DAZN (عبر Football365)",
-     "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer"
     }
    ],
    "updatedLabel": "21 ديسمبر"
