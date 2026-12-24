@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T20:15:00+02:00",
- "updatedLabel": "الأربع 8:15 م",
+ "updated": "2026-12-24T12:15:00+02:00",
+ "updatedLabel": "الخميس 12:15 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -719,6 +719,32 @@
    "updatedLabel": "23 ديسمبر"
   },
   {
+   "id": "pochettino-exit-mun",
+   "player": "ماوريسيو بوكيتينو",
+   "position": "مدرب",
+   "age": 54,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "مستقبله غامض (إيدي هاو مطروح)",
+   "toColor": "#241F20",
+   "fee": "",
+   "status": "rumour",
+   "summary": "إل باييس الإسبانية قالت إن مستشاري إينيوس بيضغطوا على راتكليف عشان يقيل بوكيتينو ويجيب إيدي هاو، خوفاً من شبح الهبوط. بوكيتينو كسب ماتش واحد بس من 8 في كل البطولات من ساعة ما خلف كاريك. في المقابل الصحفي كريستيان فاكيرو نفى وجود أي كلام عن إقالة، وقال إن الإدارة مش مبسوطة بالبداية بس لسه واثقة في مشروعه.",
+   "timeline": [
+    {
+     "date": "22 ديسمبر",
+     "text": "إل باييس: مستشارين إينيوس عايزين إقالة بوكيتينو وتعيين هاو، وفاكيرو بينفي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Football365",
+     "url": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen"
+    }
+   ],
+   "updatedLabel": "22 ديسمبر"
+  },
+  {
    "id": "froholdt-new-ars",
    "player": "فيكتور فروهولدت",
    "position": "وسط",
@@ -1323,32 +1349,6 @@
     }
    ],
    "updatedLabel": "17 ديسمبر"
-  },
-  {
-   "id": "quansah-new-che",
-   "player": "جاريل كوانسا",
-   "position": "مدافع",
-   "age": 23,
-   "from": "باير ليفركوزن",
-   "fromColor": "#E32221",
-   "to": "تشيلسي / مانشستر يونايتد",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "سكاي ألمانيا بتقول إن تشيلسي ويونايتد بيستكشفوا ضم كوانسا في يناير، وريال مدريد وأرسنال بيتابعوا. ليفركوزن رفض كل الاتصالات ومش عايز يبيع في نص الموسم. ليفربول عنده بند إعادة شراء الصيف الجاي، والتقارير مختلفة على قيمته.",
-   "timeline": [
-    {
-     "date": "15 ديسمبر",
-     "text": "سكاي ألمانيا: تشيلسي ويونايتد مهتمين، وليفركوزن رافض البيع في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sky Germany (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-transfer-news-jarell-quansah-bayer-leverkusen-man-utd-january-2027"
-    }
-   ],
-   "updatedLabel": "16 ديسمبر"
   }
  ]
 }
