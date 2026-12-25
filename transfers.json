@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T20:15:00+02:00",
- "updatedLabel": "الخميس 8:15 م",
+ "updated": "2026-12-25T12:15:00+02:00",
+ "updatedLabel": "الجمعة 12:15 م",
  "items": [
   {
    "id": "timber-renewal-ars",
@@ -787,6 +787,32 @@
    "updatedLabel": "22 ديسمبر"
   },
   {
+   "id": "mateta-new-mun",
+   "player": "جان فيليب ماتيتا",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "كريستال بالاس",
+   "fromColor": "#1B458F",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو أكد إن اسم ماتيتا اتطرح على يونايتد عن طريق وكلاء، واللاعب نفسه متحمس للانتقال لأولد ترافورد. بس بالاس مش عايز يبيعه في يناير، رغم إن عقده بيخلص الصيف الجاي. يونايتد بيدوّر على مهاجم كأولوية لبوكيتينو، ولسه مفيش عرض أو مفاوضات رسمية.",
+   "timeline": [
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو: ماتيتا اتعرض على يونايتد ومتحمس للنقلة، وبالاس رافض البيع في يناير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر UtdReport / LiveScore)",
+     "url": "https://www.livescore.com/en/news/football/premier-league/i-can-confirm-romano-verifies-man-utd-interest-in-premier-league-attacker-whos-keen-on-old-trafford-move-in-jan-utdreport/"
+    }
+   ],
+   "updatedLabel": "21 ديسمبر"
+  },
+  {
    "id": "zirkzee-exit-mun",
    "player": "جوشوا زيركزي",
    "position": "مهاجم",
@@ -1339,32 +1365,6 @@
     }
    ],
    "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "mbappe-renewal-rma",
-   "player": "كيليان مبابي",
-   "position": "مهاجم",
-   "age": 28,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فابريزيو رومانو قال لـDAZN إن ريال مدريد ناوي يفتح مفاوضات تجديد عقد مبابي خلال 2027. الفرنساوي مش بيدوّر على نادي تاني ومبسوط في مدريد. لسه مفيش مفاوضات فعلية ولا تفاصيل عن مدة أو شروط.",
-   "timeline": [
-    {
-     "date": "17 ديسمبر",
-     "text": "رومانو: مدريد هيبدأ كلام التجديد مع مبابي في 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano / DAZN (عبر Indkast)",
-     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
-    }
-   ],
-   "updatedLabel": "17 ديسمبر"
   }
  ]
 }
