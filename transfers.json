@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-25T12:15:00+02:00",
- "updatedLabel": "الجمعة 12:15 م",
+ "updated": "2026-12-25T20:15:00+02:00",
+ "updatedLabel": "الجمعة 8:15 م",
  "items": [
+  {
+   "id": "hincapie-renewal-ars",
+   "player": "بييرو هينكابي",
+   "position": "مدافع",
+   "age": 24,
+   "fromColor": "#EF0107",
+   "to": "أرسنال (تجديد)",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "official",
+   "summary": "أرسنال أعلن رسمياً يوم 23 ديسمبر إن هينكابي مضى عقد جديد طويل المدى، وفي بيان النادي قال إنه سعيد إن اللاعب ربط مستقبله بالنادي. حسب AFP وأورنستين العقد الجديد لحد 2032 بدل 2031، براتب أحسن من غير رقم معلن. هينكابي تالت لاعب يجدد الشهر ده بعد رايس وتيمبر.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "التليجراف: هينكابي ورايا في طريقهم لتوقيع عقود جديدة"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "سكيرا: هينكابي مدد لحد 2032، والإعلان الرسمي متوقع قريب"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "تقارير إنجليزية: هينكابي مضى العقد الجديد لحد 2032، والإعلان الرسمي من النادي لسه"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "أرسنال يعلن رسمياً تجديد هينكابي، والعقد لحد 2032 حسب AFP"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AFP (عبر Arab News)",
+     "url": "https://www.arabnews.com/football/arsenal-defender-hincapie-signs-new-deal-3017546"
+    },
+    {
+     "name": "AFP (عبر theScore)",
+     "url": "https://www.thescore.com/news/3691672/arsenal-defender-hincapie-signs-new-deal"
+    },
+    {
+     "name": "David Ornstein / نيكولو سكيرا (عبر CaughtOffside)",
+     "url": "https://www.caughtoffside.com/2026/12/17/done-deal-journo-confirms-arsenal-agree-deal-versatile-defender/"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-piero-hincapie-contract-extension-agreement"
+    },
+    {
+     "name": "The Telegraph / Football.London (عبر Daily Cannon)",
+     "url": "https://dailycannon.com/2026/12/raya-hincapie-arsenal-new-contracts/"
+    },
+    {
+     "name": "Daily Cannon",
+     "url": "https://dailycannon.com/2026/12/hincapie-new-arsenal-contract/"
+    }
+   ],
+   "updatedLabel": "23 ديسمبر",
+   "from": "أرسنال"
+  },
   {
    "id": "timber-renewal-ars",
    "player": "يورين تيمبر",
@@ -227,52 +285,6 @@
     }
    ],
    "updatedLabel": "23 ديسمبر"
-  },
-  {
-   "id": "hincapie-renewal-ars",
-   "player": "بييرو هينكابي",
-   "position": "مدافع",
-   "age": 24,
-   "fromColor": "#EF0107",
-   "to": "أرسنال (تجديد)",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "advanced",
-   "summary": "أورنستين ونيكولو سكيرا قالوا إن هينكابي مدد عقده مع أرسنال سنة زيادة، يعني لحد 2032 بدل 2031، براتب أحسن من غير رقم معلن. التليجراف كمان قالت إن التوقيع في الطريق. النادي لسه ماأعلنش، والإعلان متوقع قريب.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "التليجراف: هينكابي ورايا في طريقهم لتوقيع عقود جديدة"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "سكيرا: هينكابي مدد لحد 2032، والإعلان الرسمي متوقع قريب"
-    },
-    {
-     "date": "23 ديسمبر",
-     "text": "تقارير إنجليزية: هينكابي مضى العقد الجديد لحد 2032، والإعلان الرسمي من النادي لسه"
-    }
-   ],
-   "sources": [
-    {
-     "name": "David Ornstein / نيكولو سكيرا (عبر CaughtOffside)",
-     "url": "https://www.caughtoffside.com/2026/12/17/done-deal-journo-confirms-arsenal-agree-deal-versatile-defender/"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-transfer-news-piero-hincapie-contract-extension-agreement"
-    },
-    {
-     "name": "The Telegraph / Football.London (عبر Daily Cannon)",
-     "url": "https://dailycannon.com/2026/12/raya-hincapie-arsenal-new-contracts/"
-    },
-    {
-     "name": "Daily Cannon",
-     "url": "https://dailycannon.com/2026/12/hincapie-new-arsenal-contract/"
-    }
-   ],
-   "updatedLabel": "23 ديسمبر",
-   "from": "أرسنال"
   },
   {
    "id": "raya-renewal-ars",
