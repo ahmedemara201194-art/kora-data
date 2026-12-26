@@ -1,7 +1,121 @@
 {
- "updated": "2026-12-25T20:15:00+02:00",
- "updatedLabel": "الجمعة 8:15 م",
+ "updated": "2026-12-26T12:15:00+02:00",
+ "updatedLabel": "السبت 12:15 م",
  "items": [
+  {
+   "id": "richarlison-new-mun",
+   "player": "ريتشارليسون",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "توتنهام",
+   "fromColor": "#132257",
+   "to": "طرابزون سبور",
+   "toColor": "#7A1531",
+   "fee": "8 مليون يورو + متغيرات",
+   "status": "official",
+   "summary": "طرابزون سبور أعلن رسمياً ضم ريتشارليسون من توتنهام يوم 24 ديسمبر، وبعت إفصاح للبورصة التركية (KAP). حسب الإفصاح اللي نقلته فاناتيك وNTV: توتنهام هياخد 8 مليون يورو على 12 قسط في 6 سنين + حوافز حسب الأداء، و20% من أي بيع جاي. العقد سنتين ونص + سنة اختيارية، والراتب 6 مليون يورو في الموسم. الانتقال يبدأ رسمي أول يناير 2027.",
+   "timeline": [
+    {
+     "date": "30 نوفمبر",
+     "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
+    },
+    {
+     "date": "11 ديسمبر",
+     "text": "ذا صن: بوكيتينو بيفكر في الصفقة واللاعب متحمس، والرقم حوالي 20 مليون إسترليني"
+    },
+    {
+     "date": "20 ديسمبر",
+     "text": "TEAMtalk: مفاوضات طرابزون سبور وصلت لمرحلة متقدمة، والميرور قالت إنه ممكن ينتقل هناك"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو قال \"here we go\": اتفاق شفهي مع اللاعب والكشف الطبي محجوز الأسبوع ده"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "FootballTransfers: الاتفاق مع طرابزون سبور خلص، والرحيل الرسمي متوقع مع فتح سوق يناير"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "ذا تايمز (عبر ESPN): توتنهام متفق مع طرابزون سبور على صفقة بـ10 مليون يورو"
+    },
+    {
+     "date": "22 ديسمبر",
+     "text": "سكاي (لايال توماس): يونايتد ماخطفش الصفقة، والكشف الطبي في لندن عدّى، والسفر خلال 24-48 ساعة"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: ريتشارليسون في طريقه لطرابزون سبور بـ10 مليون إسترليني"
+    },
+    {
+     "date": "24 ديسمبر",
+     "text": "فاناتيك عن beIN Sports: سفر ريتشارليسون لتركيا اتأجل وفيه تفاصيل لسه بتتقفل مع توتنهام ووكلاء اللاعب"
+    },
+    {
+     "date": "24 ديسمبر",
+     "text": "طرابزون سبور يعلن الصفقة رسمياً: 8 مليون يورو وعقد 2.5+1 سنة حسب إفصاح KAP"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن The Sun)",
+     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    },
+    {
+     "name": "Sky Sports Paper Talk",
+     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
+    },
+    {
+     "name": "Romano / Sky Sports (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/richarlison-man-utd-sky-sports-de-zerbi-romano-20-december.html"
+    },
+    {
+     "name": "Fabrizio Romano / The Sun (عبر Football365)",
+     "url": "https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict"
+    },
+    {
+     "name": "dpa (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-agree-sell-richarlison-trabzonspor-143328951.html"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/premier-league-transfer-news-january-winter-window-player-sales-loans-2027"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن The Times)",
+     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+    },
+    {
+     "name": "Sky Sports / Fabrizio Romano (عبر Football365)",
+     "url": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    },
+    {
+     "name": "Fanatik (عن beIN Sports)",
+     "url": "https://www.fanatik.com.tr/en/shock-for-trabzonspor-richarlison-cant-come-to-turkey-2649207"
+    },
+    {
+     "name": "Fanatik (إفصاح KAP)",
+     "url": "https://www.fanatik.com.tr/en/trabzonspor-has-officially-announced-the-richarlison-transfer-heres-his-salary-and-the-transfer-fee-to-be-paid-2649449"
+    },
+    {
+     "name": "NTV Spor",
+     "url": "https://www.ntv.com.tr/sporskor/galeri-trabzonspor-richarlisonu-resmen-acikladi-1757089"
+    }
+   ],
+   "updatedLabel": "24 ديسمبر"
+  },
   {
    "id": "hincapie-renewal-ars",
    "player": "بييرو هينكابي",
@@ -89,108 +203,6 @@
    ],
    "updatedLabel": "16 ديسمبر",
    "from": "أرسنال"
-  },
-  {
-   "id": "richarlison-new-mun",
-   "player": "ريتشارليسون",
-   "position": "مهاجم",
-   "age": 29,
-   "from": "توتنهام",
-   "fromColor": "#132257",
-   "to": "طرابزون سبور",
-   "toColor": "#7A1531",
-   "fee": "10 مليون يورو + 2 متغيرات",
-   "status": "advanced",
-   "summary": "ريتشارليسون رايح طرابزون سبور: رومانو قال \"here we go\"، والناديين متفقين على 10 مليون يورو + 2 مليون متغيرات، ولتوتنهام 20% من أي بيع جاي. اللاعب وافق على الشروط الشخصية، وكشف طبي عن بُعد في لندن اتعمل ونجح حسب رومانو. لايال توماس من سكاي قال إن ولا نادي إنجليزي (ومنهم يونايتد) قدّم حاجة جدية، والسفر لتركيا كان متوقع يوم 22 ديسمبر بس اتأجل حسب beIN Sports عشان تفاصيل لسه بتتقفل، والصفقة مش ملغية. لسه مفيش إعلان رسمي ومدة العقد مش معروفة.",
-   "timeline": [
-    {
-     "date": "30 نوفمبر",
-     "text": "talkSPORT: يونايتد بيدرس ضم ريتشارليسون في يناير"
-    },
-    {
-     "date": "11 ديسمبر",
-     "text": "ذا صن: بوكيتينو بيفكر في الصفقة واللاعب متحمس، والرقم حوالي 20 مليون إسترليني"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "TEAMtalk: مفاوضات طرابزون سبور وصلت لمرحلة متقدمة، والميرور قالت إنه ممكن ينتقل هناك"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "رومانو قال \"here we go\": اتفاق شفهي مع اللاعب والكشف الطبي محجوز الأسبوع ده"
-    },
-    {
-     "date": "22 ديسمبر",
-     "text": "FootballTransfers: الاتفاق مع طرابزون سبور خلص، والرحيل الرسمي متوقع مع فتح سوق يناير"
-    },
-    {
-     "date": "22 ديسمبر",
-     "text": "ذا تايمز (عبر ESPN): توتنهام متفق مع طرابزون سبور على صفقة بـ10 مليون يورو"
-    },
-    {
-     "date": "22 ديسمبر",
-     "text": "سكاي (لايال توماس): يونايتد ماخطفش الصفقة، والكشف الطبي في لندن عدّى، والسفر خلال 24-48 ساعة"
-    },
-    {
-     "date": "23 ديسمبر",
-     "text": "سكاي: ريتشارليسون في طريقه لطرابزون سبور بـ10 مليون إسترليني"
-    },
-    {
-     "date": "24 ديسمبر",
-     "text": "فاناتيك عن beIN Sports: سفر ريتشارليسون لتركيا اتأجل وفيه تفاصيل لسه بتتقفل مع توتنهام ووكلاء اللاعب"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن The Sun)",
-     "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    },
-    {
-     "name": "Sky Sports Paper Talk",
-     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
-    },
-    {
-     "name": "Romano / Sky Sports (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/richarlison-man-utd-sky-sports-de-zerbi-romano-20-december.html"
-    },
-    {
-     "name": "Fabrizio Romano / The Sun (عبر Football365)",
-     "url": "https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict"
-    },
-    {
-     "name": "dpa (عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-agree-sell-richarlison-trabzonspor-143328951.html"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/premier-league-transfer-news-january-winter-window-player-sales-loans-2027"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن The Times)",
-     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
-    },
-    {
-     "name": "Sky Sports / Fabrizio Romano (عبر Football365)",
-     "url": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-    },
-    {
-     "name": "Fanatik (عن beIN Sports)",
-     "url": "https://www.fanatik.com.tr/en/shock-for-trabzonspor-richarlison-cant-come-to-turkey-2649207"
-    }
-   ],
-   "updatedLabel": "24 ديسمبر"
   },
   {
    "id": "gabriel-new-rma",
@@ -473,6 +485,72 @@
     }
    ],
    "updatedLabel": "20 ديسمبر"
+  },
+  {
+   "id": "scott-new-che",
+   "player": "أليكس سكوت",
+   "position": "وسط",
+   "age": 23,
+   "from": "بورنموث",
+   "fromColor": "#DA291C",
+   "to": "تشيلسي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تشيلسي بقى المرشح الأول لضم سكوت، وصحفي تشيلسي سايمون فيليبس بيقول إن الاتفاق مع اللاعب نفسه شبه خلص. المشكلة في بورنموث اللي رفض عروض قبل كده وعايز يقفل باب يناير، والتقديرات بتقول إن العرض لازم يقرب من 120 مليون يورو. عقده لحد 2028، وأرسنال وليفربول كانوا في الصورة برضه. مفيش اتفاق بين الناديين. سكاي رجعت أكدت إن أرسنال لسه بيطارده، بس الصيف شكله أسهل من يناير.",
+   "timeline": [
+    {
+     "date": "12 نوفمبر",
+     "text": "iNews: أرسنال اتواصل مع بورنموث، وتشيلسي وليفربول الأكثر حماس ليناير"
+    },
+    {
+     "date": "18 نوفمبر",
+     "text": "سكاي: أرسنال وتشيلسي وليفربول في السباق، وبورنموث ممكن يطلب لحد 100 مليون إسترليني"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "Football Insider: تشيلسي المرشح الأول، وبورنموث عايز يرفض عروض يناير"
+    },
+    {
+     "date": "10 ديسمبر",
+     "text": "سايمون فيليبس (عبر FootballTransfers): الاتفاق مع اللاعب شبه خلص، وتشيلسي ممكن يحتاج يوصل لحوالي 120 مليون يورو"
+    },
+    {
+     "date": "20 ديسمبر",
+     "text": "ذا صن: سكوت لسه على رادار تشيلسي"
+    },
+    {
+     "date": "24 ديسمبر",
+     "text": "سكاي (عبر FootballTransfers): أرسنال لسه بيطارد سكوت، وتشيلسي في الصدارة من شهور"
+    }
+   ],
+   "sources": [
+    {
+     "name": "iNews / Sky Sports (عبر CaughtOffside)",
+     "url": "https://www.caughtoffside.com/2026/11/12/arsenal-make-contact-over-alex-scott-transfer/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613290"
+    },
+    {
+     "name": "Football Insider (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/chelsea-on-the-verge-of-eur120m-january-signing"
+    },
+    {
+     "name": "Sky Sports Paper Talk",
+     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
+    },
+    {
+     "name": "Sky Sports (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-24-december-arsenal-chelsea-man-utd-alex-scott-alejandro-garnacho-martin-baturina"
+    }
+   ],
+   "updatedLabel": "24 ديسمبر"
   },
   {
    "id": "aitnouri-exit-mci",
@@ -1066,64 +1144,6 @@
     {
      "name": "Gazzetta dello Sport (عبر BBC Gossip / The False 9)",
      "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    },
-    {
-     "name": "Sky Sports Paper Talk",
-     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر"
-  },
-  {
-   "id": "scott-new-che",
-   "player": "أليكس سكوت",
-   "position": "وسط",
-   "age": 23,
-   "from": "بورنموث",
-   "fromColor": "#DA291C",
-   "to": "تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "تشيلسي بقى المرشح الأول لضم سكوت، وصحفي تشيلسي سايمون فيليبس بيقول إن الاتفاق مع اللاعب نفسه شبه خلص. المشكلة في بورنموث اللي رفض عروض قبل كده وعايز يقفل باب يناير، والتقديرات بتقول إن العرض لازم يقرب من 120 مليون يورو. عقده لحد 2028، وأرسنال وليفربول كانوا في الصورة برضه. مفيش اتفاق بين الناديين.",
-   "timeline": [
-    {
-     "date": "12 نوفمبر",
-     "text": "iNews: أرسنال اتواصل مع بورنموث، وتشيلسي وليفربول الأكثر حماس ليناير"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "سكاي: أرسنال وتشيلسي وليفربول في السباق، وبورنموث ممكن يطلب لحد 100 مليون إسترليني"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "Football Insider: تشيلسي المرشح الأول، وبورنموث عايز يرفض عروض يناير"
-    },
-    {
-     "date": "10 ديسمبر",
-     "text": "سايمون فيليبس (عبر FootballTransfers): الاتفاق مع اللاعب شبه خلص، وتشيلسي ممكن يحتاج يوصل لحوالي 120 مليون يورو"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "ذا صن: سكوت لسه على رادار تشيلسي"
-    }
-   ],
-   "sources": [
-    {
-     "name": "iNews / Sky Sports (عبر CaughtOffside)",
-     "url": "https://www.caughtoffside.com/2026/11/12/arsenal-make-contact-over-alex-scott-transfer/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13613290"
-    },
-    {
-     "name": "Football Insider (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/chelsea-on-the-verge-of-eur120m-january-signing"
     },
     {
      "name": "Sky Sports Paper Talk",
