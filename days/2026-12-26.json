@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-26",
+ "label": "السبت 26 ديسمبر",
+ "short": "السبت 26",
+ "pressers": [],
+ "news": [
+  {
+   "id": "pochettino-united-warriors",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو: عايز محاربين في يناير",
+   "summary": "مدرب مانشستر يونايتد قال إنه مش هيضم غير لاعيبة عندها روح المحارب، والفريق في قاع الجدول وبيعوّل على سوق يناير عشان ينقذ الموسم.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+  },
+  {
+   "id": "lammens-forest-crucial",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "لامينز: ماتش فورست الأهم في حياتنا",
+   "summary": "حارس يونايتد سيني لامينز شايف إن ماتش نوتنجهام فورست بكرة مصيري للفريق اللي في آخر الترتيب، وطالب زمايله يتعاملوا معاه على الأساس ده.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
+  },
+  {
+   "id": "maresca-city-arsenal",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "ماريسكا: سيتي لازم يرجع لمستوى بداية الموسم",
+   "summary": "مدرب مانشستر سيتي اعترف إن فريقه محتاج يستعيد ثباته اللي كان عليه في أول الموسم عشان يقدر ينافس أرسنال المتصدر على اللقب.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
+  },
+  {
+   "id": "de-zerbi-solanke",
+   "comp": "الدوري الإنجليزي",
+   "color": "#132257",
+   "title": "دي زيربي يساند سولانكي",
+   "summary": "مدرب توتنهام قال إن مهاجمه سولانكي فاقد الثقة بعد هدف واحد بس في 9 ماتشات، وإنه حضنه كتير عشان يرفع معنوياته قبل ماتش بورنموث النهارده.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke"
+  },
+  {
+   "id": "arsenal-vinicius-loan-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "شائعة: أرسنال بيفكر في إعارة فينيسيوس",
+   "summary": "حسب تقارير نقلتها ESPN، أرسنال رجع يفكر في ضم فينيسيوس جونيور من ريال مدريد على سبيل الإعارة في يناير. لسه كلام صحافة ومفيش حاجة رسمية.",
+   "source": "ESPN",
+   "time": "10:38 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid"
+  },
+  {
+   "id": "ronaldo-992-super-cup",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "رونالدو يوصل للهدف 992 والنصر بطل السوبر",
+   "summary": "كريستيانو رونالدو جاب ضربة جزاء في الشوط التاني، والنصر كسب الأهلي 3-1 وخد كاس السوبر السعودي، وبقى قرّب أكتر من الهدف رقم 1000.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup"
+  },
+  {
+   "id": "martinez-usmnt-risk",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "مارتينيز مدرب أمريكا.. مغامرة؟",
+   "summary": "تحليل في ESPN شايف إن تعيين روبرتو مارتينيز مدرب لمنتخب أمريكا فيه مخاطرة، لأنه مطلوب منه حاجات مأثبتهاش قبل كده مع البرتغال وبلجيكا.",
+   "source": "ESPN",
+   "time": "2:47 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
+  },
+  {
+   "id": "south-africa-lightning",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "حادث صاعقة في بطولة بجنوب أفريقيا",
+   "summary": "صاعقة ضربت بطولة كورة للهواة في شمال جنوب أفريقيا، وراح ضحيتها 6 أشخاص منهم لاعيبة واتصاب 11 تانيين. خالص العزاء لأسر الضحايا.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
+  },
+  {
+   "id": "vilda-morocco-exit",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "رحيل فيلدا عن منتخب المغرب للسيدات",
+   "summary": "الاتحاد المغربي أعلن رسمياً نهاية فترة خورخي فيلدا، المدرب اللي كسب كاس العالم للسيدات 2023 مع إسبانيا، مع منتخب السيدات.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement"
+  },
+  {
+   "id": "sophia-wilson-portland",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "صوفيا ويلسون تودّع بورتلاند",
+   "summary": "نجمة منتخب أمريكا للسيدات أعلنت إنها مش هتكمل مع بورتلاند ثورنز في موسم 2027 بعد 7 سنين مع النادي.",
+   "source": "ESPN",
+   "time": "12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "أستون فيلا",
+   "away": "ليدز يونايتد",
+   "status": "scheduled",
+   "time": "2:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "إيفرتون",
+   "away": "سندرلاند",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "فولهام",
+   "away": "برايتون",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "إبسويتش تاون",
+   "away": "برينتفورد",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "توتنهام",
+   "away": "بورنموث",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "هال سيتي",
+   "away": "ليفربول",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "نيوكاسل",
+   "away": "مانشستر سيتي",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 37
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 31
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 30
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 29
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "10:00 م",
+  "home": "نيوكاسل",
+  "homeCode": "NEW",
+  "homeColor": "#241F20",
+  "homeNote": "صاحب الأرض",
+  "away": "مانشستر سيتي",
+  "awayCode": "MCI",
+  "awayColor": "#6CABDD",
+  "awayNote": "المركز 2 · 31 نقطة"
+ },
+ "updatedLabel": "السبت 9:05 ص"
+}
