@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-27",
+ "label": "الأحد 27 ديسمبر",
+ "short": "الأحد 27",
+ "pressers": [],
+ "news": [
+  {
+   "id": "brighton-thrash-fulham",
+   "comp": "الدوري الإنجليزي",
+   "color": "#0057B8",
+   "title": "برايتون يكتسح فولهام برباعية",
+   "summary": "برايتون فاز 4-0 على أرض فولهام في بوكسينج داي، وطلع المركز التالت بـ33 نقطة، بفارق نقطة واحدة بس عن مانشستر سيتي.",
+   "source": "Football Web Pages",
+   "time": "امبارح 5:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+  },
+  {
+   "id": "city-win-newcastle",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يخطف الفوز من نيوكاسل",
+   "summary": "مانشستر سيتي كسب نيوكاسل 2-1 في سانت جيمس بارك، وبقى تاني بـ34 نقطة على بعد 3 نقط من أرسنال اللي لسه عنده ماتش ناقص.",
+   "source": "Football Web Pages",
+   "time": "امبارح 10:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+  },
+  {
+   "id": "hull-liverpool-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "ليفربول يتعطل في هال وسط جدل",
+   "summary": "هال سيتي خطف تعادل 1-1 مع ليفربول في ماتش مثير للجدل وغضب في معسكر ليفربول. الريدز بقوا رابع بـ30 نقطة.",
+   "source": "theScore",
+   "time": "امبارح 7:30 م",
+   "url": "https://www.thescore.com/epl/news/3693245/liverpool-rage-as-hull-rescue-controversial-draw"
+  },
+  {
+   "id": "villa-beat-leeds",
+   "comp": "الدوري الإنجليزي",
+   "color": "#670E36",
+   "title": "فيلا يعدي ليدز بهدفين",
+   "summary": "أستون فيلا كسب ليدز 2-0 في فيلا بارك، وكان من ضمن الأهداف هدف عكسي غريب من جروييف لاعب ليدز.",
+   "source": "theScore",
+   "time": "امبارح 2:30 م",
+   "url": "https://www.thescore.com/epl/news/3693058/gruevs-comical-own-goal-helps-villa-beat-leeds-on-boxing-day"
+  },
+  {
+   "id": "sunderland-win-everton",
+   "comp": "الدوري الإنجليزي",
+   "color": "#EB172B",
+   "title": "سندرلاند يكسب في جوديسون",
+   "summary": "سندرلاند فاز على إيفرتون 2-0 برا أرضه، في واحدة من أقوى نتايج بوكسينج داي للفرق الصاعدة.",
+   "source": "Football Web Pages",
+   "time": "امبارح 5:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+  },
+  {
+   "id": "spurs-edge-bournemouth",
+   "comp": "الدوري الإنجليزي",
+   "color": "#132257",
+   "title": "توتنهام يعدي بورنموث بصعوبة",
+   "summary": "توتنهام كسب بورنموث 1-0 على أرضه، فوز مريح لدي زيربي بعد كلامه عن أزمة ثقة سولانكي قبل الماتش.",
+   "source": "Football Web Pages",
+   "time": "امبارح 5:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+  },
+  {
+   "id": "palace-arsenal-tonight",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال قدام فرصة يبعد بـ6 نقط",
+   "summary": "أرسنال المتصدر بـ37 نقطة بيزور كريستال بالاس الليلة الساعة 9. لو كسب هيوصل 40 ويبعد بـ6 نقط عن سيتي.",
+   "source": "Sport News Africa",
+   "time": "24 ديسمبر",
+   "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-26-27-december-2026/"
+  },
+  {
+   "id": "united-forest-must-win",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد قدام فورست.. ماتش مصيري",
+   "summary": "مانشستر يونايتد اللي في قاع الجدول بيستضيف فورست النهارده 6:30 م، والحارس لامينز وصفه بإنه أهم ماتش في حياتهم.",
+   "source": "ESPN",
+   "time": "امبارح 12:48 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
+  },
+  {
+   "id": "coventry-chelsea",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي يفتتح يوم الأحد في كوفنتري",
+   "summary": "تشيلسي بيزور كوفنتري الصاعد في أول ماتش النهارده الساعة 4 العصر بتوقيت القاهرة.",
+   "source": "Sport News Africa",
+   "time": "24 ديسمبر",
+   "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-26-27-december-2026/"
+  },
+  {
+   "id": "ipswich-brentford-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "تعادل سلبي بين إبسويتش وبرينتفورد",
+   "summary": "إبسويتش وبرينتفورد خلصوا من غير أهداف 0-0 في بورتمان رود، الماتش الوحيد في بوكسينج داي اللي ماشفش جول.",
+   "source": "Football Web Pages",
+   "time": "امبارح 5:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "أستون فيلا",
+   "away": "ليدز يونايتد",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "إيفرتون",
+   "away": "سندرلاند",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "فولهام",
+   "away": "برايتون",
+   "hs": 0,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "إبسويتش تاون",
+   "away": "برينتفورد",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "توتنهام",
+   "away": "بورنموث",
+   "hs": 1,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "هال سيتي",
+   "away": "ليفربول",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · بوكسينج داي",
+   "home": "نيوكاسل",
+   "away": "مانشستر سيتي",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "كوفنتري سيتي",
+   "away": "تشيلسي",
+   "status": "scheduled",
+   "time": "4:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "مانشستر يونايتد",
+   "away": "نوتنجهام فورست",
+   "status": "scheduled",
+   "time": "6:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "كريستال بالاس",
+   "away": "أرسنال",
+   "status": "scheduled",
+   "time": "9:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 37
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 34
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 33
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 30
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "9:00 م",
+  "home": "كريستال بالاس",
+  "homeCode": "CRY",
+  "homeColor": "#1B458F",
+  "homeNote": "صاحب الأرض",
+  "away": "أرسنال",
+  "awayCode": "ARS",
+  "awayColor": "#DB0007",
+  "awayNote": "المركز 1 · 37 نقطة"
+ },
+ "updatedLabel": "الأحد 9:00 ص"
+}
