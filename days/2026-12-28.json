@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-28",
+ "label": "الاتنين 28 ديسمبر",
+ "short": "الاتنين 28",
+ "pressers": [],
+ "news": [
+  {
+   "id": "arsenal-held-palace",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال يتعادل مع كريستال بالاس",
+   "summary": "أرسنال وقع في فخ التعادل 1-1 على ملعب كريستال بالاس، بس فضل في الصدارة بـ38 نقطة وبفارق 4 نقط عن مانشستر سيتي.",
+   "source": "Football Web Pages",
+   "time": "امبارح 9:00 م",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261227"
+  },
+  {
+   "id": "joao-pedro-hattrick",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "هاتريك لجواو بيدرو وتشيلسي يكسب كوفنتري",
+   "summary": "جواو بيدرو رجع للتشكيلة وسجل 3 أهداف في فوز تشيلسي 3-1 على كوفنتري، وحسب التغطية المباشرة خرج مصاب بعدها.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401878736"
+  },
+  {
+   "id": "rashford-united-forest",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "راشفورد يسجل ويونايتد يهرب من الهبوط",
+   "summary": "مانشستر يونايتد كسب نوتنجهام فورست 2-0، وراشفورد سجل أول جول ليه مع يونايتد من أكتر من سنتين، والفريق وصل 14 نقطة وطلع من منطقة الهبوط.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+  },
+  {
+   "id": "united-fans-protest",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "جماهير يونايتد تلوّن أولد ترافورد بالأخضر والدهبي",
+   "summary": "آلاف المشجعين لبسوا الأخضر والدهبي في المدرجات، في احتجاج جديد ضد ملكية عيلة جليزر للنادي.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold"
+  },
+  {
+   "id": "alonso-fofana",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشابي ألونسو: فوفانا لازم يعتذر",
+   "summary": "مدرب تشيلسي طلب من فوفانا يعتذر عن الغلطة اللي جه منها جول كوفنتري، رغم إن الفريق كسب الماتش.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise"
+  },
+  {
+   "id": "arteta-january",
+   "comp": "سوق الانتقالات",
+   "color": "#DB0007",
+   "title": "أرتيتا يلمّح لصفقات في يناير",
+   "summary": "أرتيتا قال إن الاعتماد على إن اللعيبة يفضلوا جاهزين طول الموسم \"مخاطرة\"، وده معناه إن أرسنال ممكن يدعم الفريق في يناير.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
+  },
+  {
+   "id": "city-beat-newcastle",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يكسب نيوكاسل رغم غلطة دوناروما",
+   "summary": "دوكو سجل جول الفوز لمانشستر سيتي 2-1 في نيوكاسل، والفريق فضل تاني بـ34 نقطة رغم غلطة جديدة من الحارس دوناروما.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
+  },
+  {
+   "id": "de-zerbi-marmoush",
+   "comp": "الدوري الإنجليزي",
+   "color": "#132257",
+   "title": "دي زيربي عن استبعاد مرموش: اللي بيعمله مش كفاية",
+   "summary": "مدرب توتنهام شال عمر مرموش من تشكيلة الفوز 1-0 على بورنموث، وقال إن مستواه الحالي مش كفاية.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league"
+  },
+  {
+   "id": "madrid-haaland-olise-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "شائعة: ريال مدريد يفكر في هالاند وأوليسيه",
+   "summary": "حسب تقارير جمعتها ESPN، ريال مدريد هيدوّر على هالاند أو أوليسيه لو فينيسيوس مشي، وبايرن بيراقب راشفورد لصفقة في يناير.",
+   "source": "ESPN",
+   "time": "امبارح 4:01 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+  },
+  {
+   "id": "hottest-teams-2026",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد على قمة أقوى فرق أوروبا آخر 2026",
+   "summary": "تحليل بالأرقام من ESPN حط ريال مدريد في المركز الأول بين أكتر الفرق فورمة في أوروبا، وبرشلونة من أكبر المنافسين.",
+   "source": "ESPN",
+   "time": "امبارح 12:09 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
+  },
+  {
+   "id": "liverpool-salah-successor",
+   "comp": "سوق الانتقالات",
+   "color": "#C8102E",
+   "title": "مين ممكن يخلف صلاح في ليفربول؟",
+   "summary": "ESPN عملت تحليل بالأرقام للأجنحة اللي ليفربول ممكن يجيبها على المدى الطويل مكان محمد صلاح، ومنهم بوليسيتش.",
+   "source": "ESPN",
+   "time": "امبارح 12:08 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah"
+  },
+  {
+   "id": "river-plate-attendance",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ريفر بليت الأول في الحضور الجماهيري للسنة الرابعة",
+   "summary": "ريفر بليت تصدّر ترتيب الحضور الجماهيري في العالم بمتوسط حوالي 85 ألف مشجع في الماتش، قدام يونايتد وبايرن وإنتر.",
+   "source": "ESPN",
+   "time": "امبارح 8:32 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "كوفنتري سيتي",
+   "away": "تشيلسي",
+   "hs": 1,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "مانشستر يونايتد",
+   "away": "نوتنجهام فورست",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 17",
+   "home": "كريستال بالاس",
+   "away": "أرسنال",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 38
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 34
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 33
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 30
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "الاتنين 9:10 ص"
+}
