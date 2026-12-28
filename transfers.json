@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T12:15:00+02:00",
- "updatedLabel": "الاتنين 12:15 م",
+ "updated": "2026-12-28T20:15:00+02:00",
+ "updatedLabel": "الاتنين 8:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -414,6 +414,10 @@
     {
      "name": "Sport / Standard (عبر dave.sport)",
      "url": "https://dave.sport/news/liverpool-transfer-news-27-december-2026"
+    },
+    {
+     "name": "Sport (عبر Goal)",
+     "url": "https://www.goal.com/en/news/balde-picks-english-giants-but-obstacle-sparks-dispute-with-barcelona/blta5b59eb126eecac9"
     }
    ],
    "updatedLabel": "28 ديسمبر"
@@ -989,20 +993,28 @@
    "toColor": "#DA291C",
    "fee": "",
    "status": "rumour",
-   "summary": "رومانو أكد إن اسم ماتيتا اتطرح على يونايتد عن طريق وكلاء، واللاعب نفسه متحمس للانتقال لأولد ترافورد. بس بالاس مش عايز يبيعه في يناير، رغم إن عقده بيخلص الصيف الجاي. يونايتد بيدوّر على مهاجم كأولوية لبوكيتينو، ولسه مفيش عرض أو مفاوضات رسمية.",
+   "summary": "رومانو أكد إن اسم ماتيتا اتطرح على يونايتد عن طريق وكلاء، واللاعب نفسه متحمس للانتقال لأولد ترافورد. ذا صن (عبر سكاي) قالت إن يونايتد اتكلم مع معسكر اللاعب، وإنه منفتح جداً على النقلة. بس بالاس مش عايز يبيعه في يناير رغم إن عقده بيخلص الصيف الجاي. لسه مفيش عرض رسمي.",
    "timeline": [
     {
      "date": "21 ديسمبر",
      "text": "رومانو: ماتيتا اتعرض على يونايتد ومتحمس للنقلة، وبالاس رافض البيع في يناير"
+    },
+    {
+     "date": "25 ديسمبر",
+     "text": "ذا صن: يونايتد اتكلم مع معسكر ماتيتا واللاعب منفتح جداً على الانتقال"
     }
    ],
    "sources": [
     {
      "name": "Fabrizio Romano (عبر UtdReport / LiveScore)",
      "url": "https://www.livescore.com/en/news/football/premier-league/i-can-confirm-romano-verifies-man-utd-interest-in-premier-league-attacker-whos-keen-on-old-trafford-move-in-jan-utdreport/"
+    },
+    {
+     "name": "The Sun (عبر Sky Sports Paper Talk)",
+     "url": "https://www.skysports.com/football/news/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk"
     }
    ],
-   "updatedLabel": "21 ديسمبر"
+   "updatedLabel": "25 ديسمبر"
   },
   {
    "id": "zirkzee-exit-mun",
