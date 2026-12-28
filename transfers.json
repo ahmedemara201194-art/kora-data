@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T20:15:00+02:00",
- "updatedLabel": "الحد 8:15 م",
+ "updated": "2026-12-28T12:15:00+02:00",
+ "updatedLabel": "الاتنين 12:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -215,7 +215,7 @@
    "toColor": "#FEBE10",
    "fee": "",
    "status": "advanced",
-   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد، ورومانو قال إن الاتفاق الشفهي مع ريال مدريد جاهز. التقارير بتتكلم عن عقد 3 سنين (الحد الأقصى للناشئين) والتسجيل مستني موافقة فيفا الخاصة بالقُصّر. ذا أثلتيك وسكاي قالوا إن مدريد هيدفع ليونايتد أكتر من تعويض فيفا العادي مع نسبة من أي بيع جاي، ويونايتد مش ناوي يطوّل الموضوع. الانضمام متوقع في يناير، والمبلغ الدقيق مش معلن.",
+   "summary": "الموهبة الصغيرة ودّع مانشستر يونايتد، ورومانو قال يوم 26 ديسمبر إن الاتفاق مع اللاعب نفسه خلص وإن الخطوة الأخيرة هي الاتفاق على التعويض مع يونايتد، ولسه مقالش here we go. مدريد مستعد يدفع مبلغ بالملايين، أكتر بكتير من تعويض التدريب العادي، مع نسبة من أي بيع جاي حسب ذا أثلتيك. التقارير بتتكلم عن عقد 3 سنين والتسجيل مستني موافقة فيفا الخاصة بالقُصّر. المبلغ الدقيق مش معلن.",
    "timeline": [
     {
      "date": "سبتمبر",
@@ -256,6 +256,10 @@
     {
      "date": "23 ديسمبر",
      "text": "سكاي: المفاوضات مع ريال مدريد ماشية كويس بعد ما أعلن رحيله عن يونايتد"
+    },
+    {
+     "date": "26 ديسمبر",
+     "text": "رومانو: الاتفاق مع اللاعب خلص، وفاضل بس الاتفاق على مبلغ التعويض قبل الـhere we go"
     }
    ],
    "sources": [
@@ -294,9 +298,13 @@
     {
      "name": "Sky Sports",
      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    },
+    {
+     "name": "Fabrizio Romano (عبر TEAMtalk)",
+     "url": "https://www.teamtalk.com/news/jj-gabriel-manchester-united-real-madrid-january-2027-transfer"
     }
    ],
-   "updatedLabel": "23 ديسمبر"
+   "updatedLabel": "28 ديسمبر"
   },
   {
    "id": "raya-renewal-ars",
@@ -331,6 +339,84 @@
    ],
    "updatedLabel": "17 ديسمبر",
    "from": "أرسنال"
+  },
+  {
+   "id": "balde-exit-bar",
+   "player": "أليخاندرو بالدي",
+   "position": "ظهير أيسر",
+   "age": 23,
+   "from": "برشلونة",
+   "fromColor": "#A50044",
+   "to": "ليفربول (ويونايتد مهتم)",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "talks",
+   "summary": "بالدي بعيد عن حسابات فليك. فوت ميركاتو بيقول إنه مفتوح للانتقال لليفربول والمفاوضات مع وكيله هتبدأ خلال أيام، وSport قالت إن خورخي مينديز بيقابل لابورتا يوم 28 ديسمبر. برشلونة مقيّمه بحوالي 30 مليون يورو وعايز بيع نهائي، بينما ليفربول بيفكر في إعارة. يونايتد متابع كمان. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "18 نوفمبر",
+     "text": "رومانو: خروج بالدي في يناير جدّي"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
+    },
+    {
+     "date": "7 ديسمبر",
+     "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "بالدي لـTV3 عن مستقبله: \"اللي هيحصل هيحصل\"، وليفربول ويونايتد لسه مهتمين"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "TEAMtalk: بالدي ووكيله مينديز مستنيين عرض ليفربول، ورومانو نفى إن نابولي متحمس"
+    },
+    {
+     "date": "28 ديسمبر",
+     "text": "فوت ميركاتو: بالدي موافق على ليفربول والكلام مع وكيله يبدأ قريب، وSport: مينديز بيقابل لابورتا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
+    },
+    {
+     "name": "Sport",
+     "url": "https://www.sport.es/es/barca/"
+    },
+    {
+     "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "TV3 / ESPN (عبر Indkast)",
+     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
+    },
+    {
+     "name": "TEAMtalk",
+     "url": "https://teamtalk.com/liverpool/barcelona-alejandro-balde-expected-agree-january-transfer"
+    },
+    {
+     "name": "The Times / Foot Mercato / TEAMtalk (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-28-december-2026.html"
+    },
+    {
+     "name": "Sport / Standard (عبر dave.sport)",
+     "url": "https://dave.sport/news/liverpool-transfer-news-27-december-2026"
+    }
+   ],
+   "updatedLabel": "28 ديسمبر"
   },
   {
    "id": "simakan-new-mun",
@@ -383,72 +469,6 @@
    "from": "النصر"
   },
   {
-   "id": "balde-exit-bar",
-   "player": "أليخاندرو بالدي",
-   "position": "ظهير أيسر",
-   "age": 23,
-   "from": "برشلونة",
-   "fromColor": "#A50044",
-   "to": "غير محدد (مانشستر يونايتد / ليفربول / روما)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "talks",
-   "summary": "بالدي بعيد عن حسابات فليك، ورومانو قال قبل كده إن خروجه في يناير وارد. TEAMtalk بيقول إن اللاعب ووكيله خورخي مينديز مستنيين عرض ليفربول، ولو جه متوقع يوافق، وكان فيه كلام استكشافي بين الطرفين. يونايتد مهتم كمان. رومانو استبعد كلام نابولي عن صفقة بـ20 مليون يورو. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "18 نوفمبر",
-     "text": "رومانو: خروج بالدي في يناير جدّي"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "رومانو: لسه فيه احتمالات تحرك في يناير، ويونايتد وليفربول وروما في الصورة"
-    },
-    {
-     "date": "7 ديسمبر",
-     "text": "Sport: ديكو مش هيضم حد في يناير غير لو اتفضى مكان، وبالدي من المرشحين للخروج"
-    },
-    {
-     "date": "16 ديسمبر",
-     "text": "TEAMtalk وموندو ديبورتيفو: ليفربول اتكلم تاني مع معسكر بالدي"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "بالدي لـTV3 عن مستقبله: \"اللي هيحصل هيحصل\"، وليفربول ويونايتد لسه مهتمين"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "TEAMtalk: بالدي ووكيله مينديز مستنيين عرض ليفربول، ورومانو نفى إن نابولي متحمس"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/fabrizio-romano-news-berradas-man-utd-future-rayan-transfer-call-balde-possibilities"
-    },
-    {
-     "name": "Sport",
-     "url": "https://www.sport.es/es/barca/"
-    },
-    {
-     "name": "Mundo Deportivo / TEAMtalk (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    },
-    {
-     "name": "TV3 / ESPN (عبر Indkast)",
-     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
-    },
-    {
-     "name": "TEAMtalk",
-     "url": "https://teamtalk.com/liverpool/barcelona-alejandro-balde-expected-agree-january-transfer"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر"
-  },
-  {
    "id": "odegaard-renewal-ars",
    "player": "مارتن أوديجارد",
    "position": "وسط هجومي",
@@ -485,6 +505,88 @@
     }
    ],
    "updatedLabel": "20 ديسمبر"
+  },
+  {
+   "id": "rashford-new-bay",
+   "player": "ماركوس راشفورد",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "بايرن ميونخ",
+   "toColor": "#DC052D",
+   "fee": "",
+   "status": "rumour",
+   "summary": "ذا تايمز بتقول إن بايرن ميونخ اتواصل مع وكلاء راشفورد، بعد ما ذا أثلتيك ذكرته يوم قبلها ضمن المرشحين للهجوم. فيه تقارير كمان إن باريس سان جيرمان دخل على الخط. لسه مفيش عرض رسمي أو رقم معروف، والكلام لحد دلوقتي تواصل مبدئي.",
+   "timeline": [
+    {
+     "date": "27 ديسمبر",
+     "text": "ذا أثلتيك: راشفورد من ضمن الأسماء اللي بايرن بيفكر فيها"
+    },
+    {
+     "date": "28 ديسمبر",
+     "text": "ذا تايمز: بايرن اتواصل مع وكلاء اللاعب"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Times / Foot Mercato / TEAMtalk (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-28-december-2026.html"
+    }
+   ],
+   "updatedLabel": "28 ديسمبر"
+  },
+  {
+   "id": "yildiz-new-ars",
+   "player": "كينان يلدز",
+   "position": "جناح/وسط هجومي",
+   "age": 21,
+   "from": "يوفنتوس",
+   "fromColor": "#000000",
+   "to": "أرسنال",
+   "toColor": "#EF0107",
+   "fee": "",
+   "status": "rumour",
+   "summary": "TEAMtalk بيقول إن أرسنال رجع يسأل عن يلدز كبديل لأنطونيو نوسا اللي لايبزيج رافض يبيعه في يناير. يوفنتوس مقيّمه بحوالي 84 مليون إسترليني حسب التقرير، وجازيتا بتقول إن باريس عايزه كمان واتواصل مبدئياً مع يوفنتوس. مصدر واحد ومفيش عرض.",
+   "timeline": [
+    {
+     "date": "28 ديسمبر",
+     "text": "TEAMtalk: أرسنال رجع يسأل عن يلدز، وجازيتا: باريس دخل المنافسة"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Times / Foot Mercato / TEAMtalk (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-28-december-2026.html"
+    }
+   ],
+   "updatedLabel": "28 ديسمبر"
+  },
+  {
+   "id": "minteh-new-liv",
+   "player": "يانكوبا مينتيه",
+   "position": "جناح",
+   "age": 22,
+   "from": "برايتون",
+   "fromColor": "#0057B8",
+   "to": "ليفربول",
+   "toColor": "#C8102E",
+   "fee": "",
+   "status": "rumour",
+   "summary": "تقارير بتقول إن ليفربول طلب من برايتون سعر محدّث لمينتيه، والصحفي الجامبي فوداي ماني قال إن برايتون رد برقم مش معلن. ليفربول كان قدّم عرضين في الصيف حسب التقارير. لسه مفيش عرض جديد مؤكد.",
+   "timeline": [
+    {
+     "date": "28 ديسمبر",
+     "text": "ليفربول طلب سعر محدّث من برايتون، وبرايتون رد برقم مش معلن"
+    }
+   ],
+   "sources": [
+    {
+     "name": "dave.sport",
+     "url": "https://dave.sport/news/liverpool-transfer-news-27-december-2026"
+    }
+   ],
+   "updatedLabel": "28 ديسمبر"
   },
   {
    "id": "scott-new-che",
@@ -1265,108 +1367,6 @@
     },
     {
      "name": "TEAMtalk / BBC Gossip (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "tillman-new-mun",
-   "player": "مالك تيلمان",
-   "position": "وسط هجومي",
-   "age": 24,
-   "from": "باير ليفركوزن",
-   "fromColor": "#E32221",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "يونايتد بيفكر في الأمريكي تيلمان، وبوكيتينو معجب بيه حسب التقارير. TEAMtalk بيقول إن ليفركوزن مستعد يسمع عروض وقيمته حوالي 45 مليون يورو، وفولهام وبورنموث كمان بيتابعوا. مفيش عرض مؤكد لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "3 ديسمبر",
-     "text": "تقارير: تيلمان قال \"آه\" لانتقال يناير ليونايتد"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "TEAMtalk: يونايتد متابعه وليفركوزن هيسمع العروض، وقيمته حوالي 45 مليون يورو، وفولهام وبورنموث بيتابعوا"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-malik-tillman-bayer-leverkusen-january-2027"
-    },
-    {
-     "name": "TEAMtalk (عبر Evening Standard)",
-     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "baena-new-ars",
-   "player": "أليكس باينا",
-   "position": "جناح / صانع ألعاب",
-   "age": 25,
-   "from": "أتلتيكو مدريد",
-   "fromColor": "#CB3524",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "TEAMtalk قال إن أندريا بيرتا المدير الرياضي لأرسنال اتكلم مباشرة مع أتلتيكو على باينا، وتقارير إيطالية بتقول إن أرسنال مستعد يدفع الشرط الجزائي اللي حوالي 80 مليون يورو، ويوفنتوس كمان مهتم. أتلتيكو مش متحمس يبيع في نص الموسم، ولسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "TEAMtalk: بيرتا اتكلم مع أتلتيكو على باينا، وأتلتيكو رافض البيع في يناير"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "توتو يوفي (عن طريق الإيفنينج ستاندرد): أرسنال مستعد يدفع الشرط الجزائي 80 مليون يورو، ويوفنتوس كمان في السباق"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TEAMtalk (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    },
-    {
-     "name": "TuttoJuve (عبر Evening Standard)",
-     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "kone-new-che",
-   "player": "مانو كونيه",
-   "position": "وسط",
-   "age": 25,
-   "from": "روما",
-   "fromColor": "#8E1F2F",
-   "to": "تشيلسي",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "اهتمام تشيلسي بلاعب وسط روما الفرنساوي رجع تاني بعد محاولة الصيف اللي فات. TEAMtalk بيقول إن تشيلسي قدّم عرض حوالي 50 مليون إسترليني، لكن روما مش هيبيع قبل ما يلاقي بديل، وتقارير إيطالية بتقول إنه عايز 60 مليون يورو على الأقل. العرض مش متأكد من مصدر تاني.",
-   "timeline": [
-    {
-     "date": "17 ديسمبر",
-     "text": "لا ريبوبليكا: تشيلسي رجع يفكر في كونيه"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "TEAMtalk: تشيلسي قدّم عرض 50 مليون إسترليني، وروما عايز يجيب بديل الأول"
-    }
-   ],
-   "sources": [
-    {
-     "name": "La Repubblica (عبر Indkast)",
-     "url": "https://indkast.dk/torsdagens-internationale-rygter-mbappe-barcelona-og-chelsea/"
-    },
-    {
-     "name": "TEAMtalk (عبر The False 9)",
      "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
     }
    ],
