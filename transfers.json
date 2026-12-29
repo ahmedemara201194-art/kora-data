@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T12:15:00+02:00",
- "updatedLabel": "التلات 12:15 م",
+ "updated": "2026-12-29T20:15:00+02:00",
+ "updatedLabel": "التلات 8:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -359,7 +359,7 @@
    "toColor": "#C8102E",
    "fee": "",
    "status": "talks",
-   "summary": "بالدي بعيد عن حسابات فليك. فوت ميركاتو بيقول إنه مفتوح للانتقال لليفربول والمفاوضات مع وكيله هتبدأ خلال أيام، وSport قالت إن خورخي مينديز بيقابل لابورتا يوم 28 ديسمبر. برشلونة مقيّمه بحوالي 30 مليون يورو وعايز بيع نهائي، بينما ليفربول بيفكر في إعارة. يونايتد متابع كمان. لسه مفيش عرض رسمي.",
+   "summary": "بالدي بعيد عن حسابات فليك. فوت ميركاتو بيقول إنه مفتوح للانتقال لليفربول والمفاوضات مع وكيله هتبدأ خلال أيام، وSport قالت إن خورخي مينديز بيقابل لابورتا يوم 28 ديسمبر. برشلونة مقيّمه بحوالي 30 مليون يورو وعايز بيع نهائي، بينما ليفربول بيفكر في إعارة. يونايتد متابع كمان. لسه مفيش عرض رسمي. آخر كلام من TEAMtalk إن بالدي نفسه مستعد يفضل في برشلونة لو مفيش عرض مناسب.",
    "timeline": [
     {
      "date": "18 نوفمبر",
@@ -388,6 +388,10 @@
     {
      "date": "28 ديسمبر",
      "text": "فوت ميركاتو: بالدي موافق على ليفربول والكلام مع وكيله يبدأ قريب، وSport: مينديز بيقابل لابورتا"
+    },
+    {
+     "date": "29 ديسمبر",
+     "text": "TEAMtalk: ليفربول ويونايتد مهتمين، بس بالدي مستعد يكمل في برشلونة"
     }
    ],
    "sources": [
@@ -428,7 +432,7 @@
      "url": "https://www.goal.com/en/news/balde-picks-english-giants-but-obstacle-sparks-dispute-with-barcelona/blta5b59eb126eecac9"
     }
    ],
-   "updatedLabel": "28 ديسمبر"
+   "updatedLabel": "29 ديسمبر"
   },
   {
    "id": "simakan-new-mun",
@@ -519,6 +523,198 @@
    "updatedLabel": "20 ديسمبر"
   },
   {
+   "id": "aitnouri-exit-mci",
+   "player": "ريان آيت نوري",
+   "position": "ظهير أيسر",
+   "age": 25,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "غير محدد (أتلتيكو مدريد / روما / يوفنتوس)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. حسب عمود شائعات BBC النهارده، أتلتيكو مدريد دخل الصورة جنب روما. قبل كده كوريري ديلو سبورت قالت إن يوفنتوس فتح كلام مع سيتي وإن ميلان حاطه في أهدافه. مفيش رقم معروف ولا عرض مؤكد. وفي 29 ديسمبر سكاي رجعت قالت إن يوفنتوس لسه مهتم.",
+   "timeline": [
+    {
+     "date": "16 ديسمبر",
+     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "كوريري ديلو سبورت (عن طريق عمود BBC): يوفنتوس فتح كلام مع سيتي عشان يناير"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "توتو ميركاتو: روما عايز آيت نوري ومعاه جيتنز (تشيلسي) في يناير"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "عمود BBC: أتلتيكو مدريد وروما مهتمين بضمه في يناير"
+    },
+    {
+     "date": "29 ديسمبر",
+     "text": "سكاي (عن طريق عمود BBC): يوفنتوس مهتم بيه جنب دورجو بتاع يونايتد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر Dave.sport)",
+     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "Corriere dello Sport (عبر BBC Gossip / The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    },
+    {
+     "name": "Tuttomercatoweb / BBC Gossip (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-21-december-2026.html"
+    },
+    {
+     "name": "BBC Gossip (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/gossip-european-clubs-eye-ait-080009430.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
+   "id": "fernandez-new-eve",
+   "player": "روبرتو فرنانديز",
+   "position": "مهاجم",
+   "age": 24,
+   "from": "إسبانيول",
+   "fromColor": "#007FC8",
+   "to": "إيفرتون",
+   "toColor": "#003399",
+   "fee": "شرط جزائي 29 مليون إسترليني (حسب التقارير)",
+   "status": "rumour",
+   "summary": "التلجراف والتايمز قالوا إن إيفرتون مستعد يدفع الشرط الجزائي لمهاجم إسبانيول، اللي بيتقال إنه حوالي 29 مليون إسترليني. الديلي ميل قالت إنه اتعرض على مانشستر يونايتد، وتوتنهام وأرسنال بصّوا عليه. لسه مفيش اتفاق ولا عرض رسمي متأكد.",
+   "timeline": [
+    {
+     "date": "29 ديسمبر",
+     "text": "التلجراف والتايمز: إيفرتون جاهز يفعّل الشرط الجزائي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Telegraph / The Times / Daily Mail (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-29-december-2026.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
+   "id": "carreras-exit-rma",
+   "player": "ألفارو كاريراس",
+   "position": "ظهير أيسر",
+   "age": 23,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ليفربول / تشيلسي / روما",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جريدة Sport الإسبانية قالت إن ليفربول وتشيلسي وروما مهتمين بظهير ريال مدريد الأيسر. الخبر من مصدر واحد ومفيش عرض ولا مفاوضات متأكدة، ولا رقم معروف.",
+   "timeline": [
+    {
+     "date": "29 ديسمبر",
+     "text": "Sport (عن طريق عمود BBC): ليفربول وتشيلسي وروما مهتمين"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sport (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-29-december-2026.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
+   "id": "cherki-exit-mci",
+   "player": "ريان شرقي",
+   "position": "صانع ألعاب",
+   "age": 23,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "غير محدد",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "ليكيب الفرنسية قالت إن شرقي بيفكر يسيب مانشستر سيتي بعد ما فقد مكانه الأساسي، وممكن يكون في يناير. مفيش نادي محدد ولا عرض لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "29 ديسمبر",
+     "text": "ليكيب (عن طريق سكاي): شرقي بيفكر في الرحيل بعد ما خسر مكانه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "L'Equipe (عبر Sky Paper Talk و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-29-december-2026.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
+   "id": "amad-exit-mun",
+   "player": "أماد ديالو",
+   "position": "جناح",
+   "age": 24,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "غير محدد (ميلان / أتلتيكو / باريس)",
+   "toColor": "#555555",
+   "fee": "",
+   "status": "rumour",
+   "summary": "الديلي ميل قالت إن ميلان وأتلتيكو مدريد وكذا نادي إنجليزي بيتابعوا أماد، وذا صن ضافت باريس سان جيرمان، وتوك سبورت قالت سندرلاند. التقارير بتقول إن يونايتد ممكن يسمح برحيله، بس مفيش عرض متأكد.",
+   "timeline": [
+    {
+     "date": "29 ديسمبر",
+     "text": "الميل وذا صن: ميلان وأتلتيكو وباريس بيتابعوه ويونايتد ممكن يسمح بخروجه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Mail / The Sun (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/man-utd-transfer-news-today-29-december-2026.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
+   "id": "donnarumma-exit-mci",
+   "player": "جانلويجي دوناروما",
+   "position": "حارس مرمى",
+   "age": 27,
+   "from": "مانشستر سيتي",
+   "fromColor": "#6CABDD",
+   "to": "إنتر ميلان",
+   "toColor": "#0068A8",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جازيتا ديلو سبورت قالت إن دوناروما مفتوح للرجوع لإيطاليا، والديلي ميل قالت إن إنتر عمل استفسارات أولية عشان الصيف. لسه كلام اهتمام بس ومفيش أي تواصل رسمي مع سيتي.",
+   "timeline": [
+    {
+     "date": "29 ديسمبر",
+     "text": "جازيتا والميل: إنتر بيستفسر عنه لصفقة في الصيف"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Gazzetta dello Sport / Daily Mail (عبر BBC Gossip و The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-29-december-2026.html"
+    }
+   ],
+   "updatedLabel": "29 ديسمبر"
+  },
+  {
    "id": "rashford-new-bay",
    "player": "ماركوس راشفورد",
    "position": "مهاجم",
@@ -601,6 +797,40 @@
    "updatedLabel": "28 ديسمبر"
   },
   {
+   "id": "mateta-new-mun",
+   "player": "جان فيليب ماتيتا",
+   "position": "مهاجم",
+   "age": 29,
+   "from": "كريستال بالاس",
+   "fromColor": "#1B458F",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو أكد إن اسم ماتيتا اتطرح على يونايتد عن طريق وكلاء، واللاعب نفسه متحمس للانتقال لأولد ترافورد. ذا صن (عبر سكاي) قالت إن يونايتد اتكلم مع معسكر اللاعب، وإنه منفتح جداً على النقلة. بس بالاس مش عايز يبيعه في يناير رغم إن عقده بيخلص الصيف الجاي. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "21 ديسمبر",
+     "text": "رومانو: ماتيتا اتعرض على يونايتد ومتحمس للنقلة، وبالاس رافض البيع في يناير"
+    },
+    {
+     "date": "25 ديسمبر",
+     "text": "ذا صن: يونايتد اتكلم مع معسكر ماتيتا واللاعب منفتح جداً على الانتقال"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر UtdReport / LiveScore)",
+     "url": "https://www.livescore.com/en/news/football/premier-league/i-can-confirm-romano-verifies-man-utd-interest-in-premier-league-attacker-whos-keen-on-old-trafford-move-in-jan-utdreport/"
+    },
+    {
+     "name": "The Sun (عبر Sky Sports Paper Talk)",
+     "url": "https://www.skysports.com/football/news/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk"
+    }
+   ],
+   "updatedLabel": "25 ديسمبر"
+  },
+  {
    "id": "scott-new-che",
    "player": "أليكس سكوت",
    "position": "وسط",
@@ -665,64 +895,6 @@
     }
    ],
    "updatedLabel": "24 ديسمبر"
-  },
-  {
-   "id": "aitnouri-exit-mci",
-   "player": "ريان آيت نوري",
-   "position": "ظهير أيسر",
-   "age": 25,
-   "from": "مانشستر سيتي",
-   "fromColor": "#6CABDD",
-   "to": "غير محدد (أتلتيكو مدريد / روما / يوفنتوس)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "فابريزيو رومانو قال إن آيت نوري متوقع يمشي من مانشستر سيتي في يناير. حسب عمود شائعات BBC النهارده، أتلتيكو مدريد دخل الصورة جنب روما. قبل كده كوريري ديلو سبورت قالت إن يوفنتوس فتح كلام مع سيتي وإن ميلان حاطه في أهدافه. مفيش رقم معروف ولا عرض مؤكد.",
-   "timeline": [
-    {
-     "date": "16 ديسمبر",
-     "text": "رومانو: آيت نوري متوقع يسيب سيتي في يناير"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "كوريري ديلو سبورت: آيت نوري ضمن قايمة ميلان لشهر يناير"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "كوريري ديلو سبورت (عن طريق عمود BBC): يوفنتوس فتح كلام مع سيتي عشان يناير"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "توتو ميركاتو: روما عايز آيت نوري ومعاه جيتنز (تشيلسي) في يناير"
-    },
-    {
-     "date": "23 ديسمبر",
-     "text": "عمود BBC: أتلتيكو مدريد وروما مهتمين بضمه في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر Dave.sport)",
-     "url": "https://dave.sport/news/january-transfer-rumours-16-december-2026/"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Corriere dello Sport)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    },
-    {
-     "name": "Corriere dello Sport (عبر BBC Gossip / The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    },
-    {
-     "name": "Tuttomercatoweb / BBC Gossip (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-21-december-2026.html"
-    },
-    {
-     "name": "BBC Gossip (عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/soccer/articles/gossip-european-clubs-eye-ait-080009430.html"
-    }
-   ],
-   "updatedLabel": "23 ديسمبر"
   },
   {
    "id": "ngumoha-exit-liv",
@@ -991,40 +1163,6 @@
    "updatedLabel": "22 ديسمبر"
   },
   {
-   "id": "mateta-new-mun",
-   "player": "جان فيليب ماتيتا",
-   "position": "مهاجم",
-   "age": 29,
-   "from": "كريستال بالاس",
-   "fromColor": "#1B458F",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "رومانو أكد إن اسم ماتيتا اتطرح على يونايتد عن طريق وكلاء، واللاعب نفسه متحمس للانتقال لأولد ترافورد. ذا صن (عبر سكاي) قالت إن يونايتد اتكلم مع معسكر اللاعب، وإنه منفتح جداً على النقلة. بس بالاس مش عايز يبيعه في يناير رغم إن عقده بيخلص الصيف الجاي. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "21 ديسمبر",
-     "text": "رومانو: ماتيتا اتعرض على يونايتد ومتحمس للنقلة، وبالاس رافض البيع في يناير"
-    },
-    {
-     "date": "25 ديسمبر",
-     "text": "ذا صن: يونايتد اتكلم مع معسكر ماتيتا واللاعب منفتح جداً على الانتقال"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر UtdReport / LiveScore)",
-     "url": "https://www.livescore.com/en/news/football/premier-league/i-can-confirm-romano-verifies-man-utd-interest-in-premier-league-attacker-whos-keen-on-old-trafford-move-in-jan-utdreport/"
-    },
-    {
-     "name": "The Sun (عبر Sky Sports Paper Talk)",
-     "url": "https://www.skysports.com/football/news/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk"
-    }
-   ],
-   "updatedLabel": "25 ديسمبر"
-  },
-  {
    "id": "zirkzee-exit-mun",
    "player": "جوشوا زيركزي",
    "position": "مهاجم",
@@ -1239,184 +1377,6 @@
     }
    ],
    "updatedLabel": "20 ديسمبر"
-  },
-  {
-   "id": "chiesa-exit-liv",
-   "player": "فيديريكو كييزا",
-   "position": "جناح",
-   "age": 29,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "غير محدد (لاتسيو / روما / كومو)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "الديلي ميرور بتقول إن كييزا قرر يمشي من ليفربول في يناير، وجازيتا كانت قالت إنه عايز إعارة ويرجع إيطاليا. لاتسيو وروما وكومو مهتمين، وتوتوسبورت دخّلت نابولي. عقده لحد 2028، ومفيش اتفاق مع أي نادي لحد دلوقتي.",
-   "timeline": [
-    {
-     "date": "19 ديسمبر",
-     "text": "جازيتا (عن طريق عمود BBC): كييزا عايز إعارة في يناير ولاتسيو وروما وكومو مهتمين"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "الديلي ميرور: كييزا قرر يسيب ليفربول في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Gazzetta dello Sport (عبر BBC Gossip / The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    },
-    {
-     "name": "Sky Sports Paper Talk",
-     "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر"
-  },
-  {
-   "id": "szoboszlai-new-rma",
-   "player": "دومينيك سوبوسلاي",
-   "position": "وسط",
-   "age": 26,
-   "fromColor": "#C8102E",
-   "to": "ريال مدريد / بايرن ميونخ",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "rumour",
-   "summary": "TEAMtalk (نقلته ESPN) بيقول إن ريال مدريد وبايرن بيتابعوا سوبوسلاي. الموضوع متابعة بس: مفيش أي إشارة إن اللاعب عايز يمشي، وهو مجدد مع ليفربول السنة دي لحد 2031. مفيش عرض ولا سعر.",
-   "timeline": [
-    {
-     "date": "20 ديسمبر",
-     "text": "TEAMtalk: ريال مدريد وبايرن بيتابعوا سوبوسلاي"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk (عن TEAMtalk)",
-     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر",
-   "from": "ليفربول"
-  },
-  {
-   "id": "haaland-new-bar",
-   "player": "إيرلينج هالاند",
-   "position": "مهاجم",
-   "age": 26,
-   "from": "مانشستر سيتي",
-   "fromColor": "#6CABDD",
-   "to": "برشلونة",
-   "toColor": "#A50044",
-   "fee": "",
-   "status": "rumour",
-   "summary": "برشلونة حسب Foot Mercato فتح كلام مع وكيلة هالاند عشان الصيف، وماركا بتقول إن البارسا هيتحرك بجد لو مانشستر سيتي خد عقوبة كبيرة في قضيته مع البريميرليج. ماركا قدّرت التكلفة بحوالي 200 مليون يورو وراتب 30 مليون في السنة، وده رقم صعب على برشلونة. ريال مدريد وأرسنال مهتمين، وعقده لحد 2034، ومفيش أي كلام مع سيتي.",
-   "timeline": [
-    {
-     "date": "12 ديسمبر",
-     "text": "Football Insider: هالاند يفضّل برشلونة لو خرج من سيتي"
-    },
-    {
-     "date": "16 ديسمبر",
-     "text": "Foot Mercato: برشلونة فتح كلام مع وكيلة هالاند عشان الصيف"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "ماركا: برشلونة هيتحرك لو سيتي اتعاقب بشدة، والصفقة حوالي 200 مليون يورو"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "موندو ديبورتيفو: هالاند أولوية برشلونة للصيف قبل جوليان ألفاريز"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city"
-    },
-    {
-     "name": "Foot Mercato (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Marca)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    },
-    {
-     "name": "Mundo Deportivo (عبر Evening Standard)",
-     "url": "https://khanlist.com/story/transfer-news-live-arsenal-agree-nusa-deal-chelsea-rival-7e627187"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "bruno-exit-mun",
-   "player": "برونو فيرنانديز",
-   "position": "وسط هجومي",
-   "age": 32,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "غير محدد (بايرن / ميلان / جالطة سراي)",
-   "toColor": "#888888",
-   "fee": "",
-   "status": "rumour",
-   "summary": "ديفيد أورنستين قال إن فيه فرصة كبيرة إن برونو يمشي من يونايتد في 2027، والصيف أقرب من يناير. TEAMtalk بيقول إن يونايتد رافض بيعه في يناير بأي سعر، وإن فيه شرط جزائي حوالي 65 مليون يورو للأندية برا إنجلترا. بايرن وميلان وجالطة سراي مهتمين حسب التقارير، ورومانو قال إن بقاءه مش مضمون. لسه مفيش عرض.",
-   "timeline": [
-    {
-     "date": "2 ديسمبر",
-     "text": "أورنستين: فرصة كبيرة يرحل في 2027، والصيف أقرب من يناير"
-    },
-    {
-     "date": "12 ديسمبر",
-     "text": "رومانو: التمديد لـ2028 كان تفعيل بند تلقائي، وبقاءه مش مضمون"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "TEAMtalk: يونايتد مش هيبيعه في يناير بأي سعر، وبايرن وميلان مهتمين، وفيه شرط 65 مليون يورو للأندية برا إنجلترا"
-    }
-   ],
-   "sources": [
-    {
-     "name": "David Ornstein / The Athletic (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/david-ornstein-worrying-update-bruno-fernandes-man-utd-future"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/nico-paz-to-man-utd-fabrizio-romano-confirms-2027-move-likely"
-    },
-    {
-     "name": "TEAMtalk / BBC Gossip (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
-  },
-  {
-   "id": "alvarez-new-che",
-   "player": "جوليان ألفاريز",
-   "position": "مهاجم",
-   "age": 26,
-   "from": "أتلتيكو مدريد",
-   "fromColor": "#CB3524",
-   "to": "تشيلسي / أرسنال",
-   "toColor": "#034694",
-   "fee": "",
-   "status": "rumour",
-   "summary": "Football365 بيقول إن وسيط ألفاريز بلّغ تشيلسي إنه حر يقدّم عرض، وأرسنال كمان مهتم. برشلونة حاطه بعد هالاند في أولوياته للصيف حسب موندو ديبورتيفو. مفيش عرض رسمي، والخبر من مصدر واحد.",
-   "timeline": [
-    {
-     "date": "19 ديسمبر",
-     "text": "Football365: وسيط ألفاريز قال لتشيلسي إنه يقدر يقدّم عرض"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Football365 (عبر Evening Standard)",
-     "url": "https://khanlist.com/story/transfer-news-live-arsenal-plot-pound67m-bid-alvarez-wants-4433c9ba"
-    }
-   ],
-   "updatedLabel": "19 ديسمبر"
   }
  ]
 }
