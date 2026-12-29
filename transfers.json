@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T20:15:00+02:00",
- "updatedLabel": "الاتنين 8:15 م",
+ "updated": "2026-12-29T12:15:00+02:00",
+ "updatedLabel": "التلات 12:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -258,6 +258,10 @@
      "text": "سكاي: المفاوضات مع ريال مدريد ماشية كويس بعد ما أعلن رحيله عن يونايتد"
     },
     {
+     "date": "25 ديسمبر",
+     "text": "جول نقلاً عن سكاي: مدريد وافق على شرطين يونايتد (مبلغ أعلى من تعويض فيفا + نسبة من البيع الجاي)، والصفقة لسه مخلصتش"
+    },
+    {
      "date": "26 ديسمبر",
      "text": "رومانو: الاتفاق مع اللاعب خلص، وفاضل بس الاتفاق على مبلغ التعويض قبل الـhere we go"
     }
@@ -302,6 +306,10 @@
     {
      "name": "Fabrizio Romano (عبر TEAMtalk)",
      "url": "https://www.teamtalk.com/news/jj-gabriel-manchester-united-real-madrid-january-2027-transfer"
+    },
+    {
+     "name": "Sky Sports (عبر GOAL)",
+     "url": "https://www.goal.com/en/news/two-conditions-drive-up-real-madrid-s-bill-for-jj-gabriel/blt27553540d0882ff2"
     }
    ],
    "updatedLabel": "28 ديسمبر"
