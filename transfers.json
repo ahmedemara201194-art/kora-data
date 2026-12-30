@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T12:15:00+02:00",
- "updatedLabel": "الأربع 12:15 م",
+ "updated": "2026-12-30T20:15:00+02:00",
+ "updatedLabel": "الأربع 8:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -731,6 +731,178 @@
    "age": 28
   },
   {
+   "id": "zirkzee-exit-mun",
+   "player": "جوشوا زيركزي",
+   "position": "مهاجم",
+   "age": 25,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "كومو / بايرن ميونخ",
+   "toColor": "#DC052D",
+   "fee": "",
+   "status": "rumour",
+   "summary": "كومو لسه عايزه، بس حسب الصحافة الإيطالية يونايتد مش موافق على فكرة الإعارة وعايز بيع. بايرن كان بيفكر فيه بعد إصابة هاري كين والسعر المتداول حوالي 30 مليون يورو. ذا صن قالت قبل كده إن يونايتد مستعد يبيعه في يناير. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "11 ديسمبر",
+     "text": "سكيرا: كومو فتح كلام مع وكيل زيركزي لصفقة في يناير"
+    },
+    {
+     "date": "16 ديسمبر",
+     "text": "ذا صن: يونايتد مستعد يسيب زيركزي في يناير"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "كالتشيو ميركاتو: بايرن بيفكر فيه بديل لهاري كين المصاب، والسعر حوالي 30 مليون يورو"
+    },
+    {
+     "date": "29 ديسمبر",
+     "text": "الصحافة الإيطالية: كومو لسه عايزه، ويونايتد رافض الإعارة"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FootballTransfers (عن نيكولو سكيرا)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-joshua-zirkzee-como-agent-talks-january-2027"
+    },
+    {
+     "name": "The Sun (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+    },
+    {
+     "name": "Goal (التغطية المباشرة)",
+     "url": "https://www.goal.com/en-in/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+    }
+   ],
+   "updatedLabel": "30 ديسمبر"
+  },
+  {
+   "id": "endrick-new-mil",
+   "player": "إندريك",
+   "position": "مهاجم",
+   "age": 20,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ميلان",
+   "toColor": "#FB090B",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جازيتا قالت إن ميلان لسه بيطارد إندريك وبيتكلم عن صفقة حوالي 70 مليون يورو، بس مدرب ريال مدريد مش عايز يفرط فيه. بليتنبرج كان قال إن ميلان اتفق مع اللاعب على الشروط الشخصية، وفيه كلام من مصدر واحد عن عرض إعارة من ليفربول. مفيش اتفاق مع مدريد.",
+   "timeline": [
+    {
+     "date": "15 نوفمبر",
+     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
+    },
+    {
+     "date": "6 ديسمبر",
+     "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
+    },
+    {
+     "date": "17 ديسمبر",
+     "text": "جازيتا: إندريك عايز يمشي، وميلان مستعد بـ60 مليون + متغيرات وممكن يوصل 80"
+    },
+    {
+     "date": "20 ديسمبر",
+     "text": "بليتنبرج: ميلان اتفق مع اللاعب، بس ريال مدريد قافل الباب والأمل ضعيف"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "سيباستيان فيدال: ليفربول قدّم عرض إعارة لريال مدريد (مصدر واحد)"
+    },
+    {
+     "date": "28 ديسمبر",
+     "text": "جازيتا: ميلان مكمل والصفقة حوالي 70 مليون يورو، ومدريد لسه مقاوم"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
+    },
+    {
+     "name": "ESPN Transfer Talk (عن Gazzetta dello Sport)",
+     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    },
+    {
+     "name": "OneFootball (عبر Yahoo Sports)",
+     "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
+    },
+    {
+     "name": "Goal (عن Gazzetta dello Sport)",
+     "url": "https://www.goal.com/en-in/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+    }
+   ],
+   "updatedLabel": "30 ديسمبر"
+  },
+  {
+   "id": "garnacho-exit-che",
+   "player": "أليخاندرو جارناتشو",
+   "position": "جناح",
+   "age": 22,
+   "from": "تشيلسي (معار لأستون فيلا)",
+   "fromColor": "#034694",
+   "to": "روما",
+   "toColor": "#8E1F2F",
+   "fee": "",
+   "status": "rumour",
+   "summary": "جازيتا قالت إن روما بيفكر في جارناتشو المعار حالياً لأستون فيلا، والفكرة المطروحة إن تشيلسي ياخد أولوية شراء مانو كونيه في الصيف. تشيلسي مش هيرجّعه من الإعارة غير لو فيه نقلة جاهزة. قبلها اتقال إن وكلاءه عرضوه على بايرن وباريس وروما. لسه مفيش عرض رسمي.",
+   "timeline": [
+    {
+     "date": "28 ديسمبر",
+     "text": "تقارير: تشيلسي بيدوّر له على نادي، ووكلاءه عرضوه على بايرن وباريس وروما"
+    },
+    {
+     "date": "29 ديسمبر",
+     "text": "جازيتا: روما بيفكر فيه مع أولوية شراء كونيه لتشيلسي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Goal (عن Gazzetta dello Sport)",
+     "url": "https://www.goal.com/en-in/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
+    }
+   ],
+   "updatedLabel": "30 ديسمبر"
+  },
+  {
+   "id": "tomori-new-mun",
+   "player": "فيكايو توموري",
+   "position": "قلب دفاع",
+   "age": 29,
+   "from": "ميلان",
+   "fromColor": "#FB090B",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو قال إن توموري اتعرض على مانشستر يونايتد، وعقده مع ميلان بيخلص الصيف الجاي. يونايتد لسه ماخدش قرار، وهو أصلاً بيدوّر على قلب دفاع وعمل اتصال بخصوص سيماكان. مفيش مفاوضات رسمية.",
+   "timeline": [
+    {
+     "date": "30 ديسمبر",
+     "text": "رومانو: توموري اتعرض على يونايتد، والنادي لسه ماقررش"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
+    }
+   ],
+   "updatedLabel": "30 ديسمبر"
+  },
+  {
    "id": "aitnouri-exit-mci",
    "player": "ريان آيت نوري",
    "position": "ظهير أيسر",
@@ -1233,102 +1405,6 @@
    "updatedLabel": "22 ديسمبر"
   },
   {
-   "id": "zirkzee-exit-mun",
-   "player": "جوشوا زيركزي",
-   "position": "مهاجم",
-   "age": 25,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "بايرن ميونخ / كومو",
-   "toColor": "#DC052D",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بايرن دخل على الخط: كالتشيو ميركاتو بيقول إنه بيفكر في زيركزي كحل سريع في يناير بعد إصابة هاري كين، والسعر حوالي 30 مليون يورو. قبلها سكيرا قال إن كومو فتح كلام مبدئي مع وكيله وبيجهز إعارة بأوبشن شراء. يونايتد مستعد يبيعه في يناير حسب ذا صن. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "11 ديسمبر",
-     "text": "سكيرا: كومو فتح كلام مع وكيل زيركزي لصفقة في يناير"
-    },
-    {
-     "date": "16 ديسمبر",
-     "text": "ذا صن: يونايتد مستعد يسيب زيركزي في يناير"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "كالتشيو ميركاتو: بايرن بيفكر فيه بديل لهاري كين المصاب، والسعر حوالي 30 مليون يورو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "FootballTransfers (عن نيكولو سكيرا)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-transfer-news-joshua-zirkzee-como-agent-talks-january-2027"
-    },
-    {
-     "name": "The Sun (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-16-december-arsenal-chelsea-man-utd-erling-haaland-alex-baena-alejandro-balde"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر"
-  },
-  {
-   "id": "endrick-new-mil",
-   "player": "إندريك",
-   "position": "مهاجم",
-   "age": 20,
-   "from": "ريال مدريد",
-   "fromColor": "#FEBE10",
-   "to": "ميلان",
-   "toColor": "#FB090B",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بليتنبرج من سكاي ألمانيا قال إن ميلان اتفق مع إندريك على الشروط الشخصية، بس ريال مدريد رافض يسيبه. الصحافة اتكلمت عن عرض من ميلان بين 60 و80 مليون يورو. الجديد إن الصحفي سيباستيان فيدال بيقول إن ليفربول قدّم عرض إعارة، والخبر لسه من مصدر واحد. مفيش اتفاق مع مدريد.",
-   "timeline": [
-    {
-     "date": "15 نوفمبر",
-     "text": "جازيتا (عبر ESPN): ميلان عايز إندريك إعارة بخيار شراء"
-    },
-    {
-     "date": "6 ديسمبر",
-     "text": "رومانو: ميلان هيعمل اللي يقدر عليه، وريال لسه متردد"
-    },
-    {
-     "date": "17 ديسمبر",
-     "text": "جازيتا: إندريك عايز يمشي، وميلان مستعد بـ60 مليون + متغيرات وممكن يوصل 80"
-    },
-    {
-     "date": "20 ديسمبر",
-     "text": "بليتنبرج: ميلان اتفق مع اللاعب، بس ريال مدريد قافل الباب والأمل ضعيف"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "سيباستيان فيدال: ليفربول قدّم عرض إعارة لريال مدريد (مصدر واحد)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-7-december-arsenal-chelsea-man-utd-alex-scott-gustavo-varela-jobe-bellingham"
-    },
-    {
-     "name": "ESPN Transfer Talk (عن Gazzetta dello Sport)",
-     "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    },
-    {
-     "name": "OneFootball (عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر"
-  },
-  {
    "id": "rodrygo-renewal-rma",
    "player": "رودريجو",
    "position": "جناح",
@@ -1353,62 +1429,6 @@
    ],
    "updatedLabel": "21 ديسمبر",
    "from": "ريال مدريد"
-  },
-  {
-   "id": "kroupi-new-bar",
-   "player": "إيلي جونيور كروبي",
-   "position": "مهاجم",
-   "fromColor": "#DA291C",
-   "to": "برشلونة",
-   "toColor": "#A50044",
-   "fee": "",
-   "status": "rumour",
-   "summary": "صحيفة سبورت بتقول إن باريس سان جيرمان خرج من سباق كروبي، وده بيفتح الطريق قدام برشلونة. المشكلة في السعر: بورنموث عايز أكتر من 100 مليون إسترليني حسب التقرير. مفيش عرض ولا مفاوضات مؤكدة، والميرور كانت ربطته بأرسنال كمان.",
-   "timeline": [
-    {
-     "date": "21 ديسمبر",
-     "text": "سبورت: باريس انسحب، وبورنموث عايز أكتر من 100 مليون إسترليني"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
-    },
-    {
-     "name": "OneFootball (عبر Yahoo Sports)",
-     "url": "https://sports.yahoo.com/soccer/articles/transfer-round-21-december-163400798.html"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر",
-   "from": "بورنموث",
-   "age": 21
-  },
-  {
-   "id": "watkins-new-ars",
-   "player": "أولي واتكينز",
-   "position": "مهاجم",
-   "age": 31,
-   "from": "الهلال",
-   "fromColor": "#005BAC",
-   "to": "غير محدد (أرسنال / مانشستر يونايتد / توتنهام / إيفرتون)",
-   "toColor": "#555555",
-   "fee": "",
-   "status": "rumour",
-   "summary": "الديلي ميل بتقول إن أرسنال ناقش داخلياً فكرة ضم واتكينز في يناير، وإن يونايتد وتوتنهام وإيفرتون كمان عملوا كلام مبدئي. واتكينز راح الهلال من أستون فيلا الصيف اللي فات. مفيش عرض رسمي ولا مبلغ متداول، والموضوع لسه في مرحلة الاهتمام.",
-   "timeline": [
-    {
-     "date": "20 ديسمبر",
-     "text": "ديلي ميل: أرسنال ويونايتد وتوتنهام وإيفرتون عملوا مناقشات مبدئية بخصوص واتكينز"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Daily Mail (عبر Brit Brief)",
-     "url": "https://britbrief.co.uk/sports/football/transfer-news-live-arsenal-striker-talks-man-utd-boost-chelsea-liverpool.html"
-    }
-   ],
-   "updatedLabel": "20 ديسمبر"
   }
  ]
 }
