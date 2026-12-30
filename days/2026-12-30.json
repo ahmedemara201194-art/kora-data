@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-30",
+ "label": "الأربع 30 ديسمبر",
+ "short": "الأربع 30",
+ "pressers": [],
+ "news": [
+  {
+   "id": "leeds-thrash-hull",
+   "comp": "الدوري الإنجليزي",
+   "color": "#1D428A",
+   "title": "ليدز يكتسح هال 5-0 ويطلع رابع",
+   "summary": "ليدز كسر سلسلة هال من غير هزيمة في ملعبه بخماسية، منهم دبل لأنتون شتاخ في الآخر. ليدز بقى رابع بـ30 نقطة من 18 ماتش.",
+   "source": "Arab News (Reuters)",
+   "time": "امبارح 11:47 م",
+   "url": "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228"
+  },
+  {
+   "id": "everton-city-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "سيتي يتعطل عند إيفرتون من غير أهداف",
+   "summary": "ماريسكا شال دوناروما وبدأ بروي في أول ماتش ليه في البريميرليج، وروي أنقذ نقطة بتصديات حلوة. سيتي بقى بـ35 نقطة، ورا أرسنال بـ3 ولعب ماتش زيادة.",
+   "source": "Sky Sports",
+   "time": "امبارح بالليل",
+   "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+  },
+  {
+   "id": "spurs-brighton-draw",
+   "comp": "الدوري الإنجليزي",
+   "color": "#0057B8",
+   "title": "برايتون يتعادل مع توتنهام ويطلع تاني مؤقتاً",
+   "summary": "مرموش سجل لتوتنهام في الدقيقة 4، وكوستولاس عادل قبل نص الوقت. برايتون بقى تاني مؤقتاً بـ34 نقطة، وتوتنهام فضل في المركز 11.",
+   "source": "Arab News (Reuters)",
+   "time": "امبارح 11:47 م",
+   "url": "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228"
+  },
+  {
+   "id": "arsenal-at-fulham",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال عند فولهام الليلة عشان يوسّع الفرق",
+   "summary": "المتصدر عنده 38 نقطة وفرق 3 بس عن سيتي بعد تعادل امبارح. الماتش الساعة 9:30 م بتوقيت القاهرة، والفوز يخلي الفرق 6 نقط.",
+   "source": "Football Web Pages",
+   "time": "النهارده",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261230"
+  },
+  {
+   "id": "villa-liverpool-tonight",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "ليفربول عند أستون فيلا في قمة الليلة",
+   "summary": "ليفربول بـ30 نقطة وفيلا بـ28، والفايز هيضغط على مراكز الأبطال بعد ما ليدز خطف الرابع. الماتش 10:15 م بتوقيت القاهرة.",
+   "source": "Football Web Pages",
+   "time": "النهارده",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261230"
+  },
+  {
+   "id": "chelsea-utd-tonight",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي عند إبسويتش ويونايتد ضد سندرلاند",
+   "summary": "7 ماتشات في البريميرليج الليلة. تشيلسي يلعب عند إبسويتش 10:15 م، ومانشستر يونايتد يستضيف سندرلاند 9:30 م.",
+   "source": "Football Web Pages",
+   "time": "النهارده",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261230"
+  },
+  {
+   "id": "endrick-milan-rejected",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "ريال مدريد يرفض عروض ميلان لإندريك",
+   "summary": "حسب جول، ميلان قدّم عروض كبيرة عشان يشتري إندريك نهائي، بس الريال رفض وعايزه يفضل في يناير. لسه مفيش تأكيد رسمي.",
+   "source": "Goal عبر LiveScore",
+   "time": "امبارح",
+   "url": "https://www.livescore.com/en/news/football/team/real-madrid/daily/tuesday-real-madrid-daily-news-20261229/"
+  },
+  {
+   "id": "joan-garcia-mask",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "خوان جارسيا بيتمرن بماسك قبل الديربي",
+   "summary": "حارس برشلونة اتمرن بماسك واقي بعد كسر في الأنف في ماتش ريال سوسيداد. لسه مش واضح هيلحق ديربي إسبانيول يوم السبت ولا لأ.",
+   "source": "World Soccer Talk",
+   "time": "امبارح",
+   "url": "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-29-2026/"
+  },
+  {
+   "id": "balde-staying",
+   "comp": "سوق الانتقالات",
+   "color": "#A50044",
+   "title": "مينديش: بالدي مكمل في برشلونة",
+   "summary": "وكيل بالدي قال لموندو ديبورتيفو إن اللاعب باقي في برشلونة، وده بيقفل الباب قدام اهتمام ليفربول. مفيش مفاوضات اتفتحت بين الناديين.",
+   "source": "Yahoo Sports",
+   "time": "امبارح",
+   "url": "https://sports.yahoo.com/soccer/articles/liverpool-dealt-knockout-blow-pursuit-095000830.html"
+  },
+  {
+   "id": "garnacho-roma-rumour",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "شائعة: روما عايز جارناتشو",
+   "summary": "حسب جازيتا ديلو سبورت، روما مستعد ياخد جارناتشو لاعب تشيلسي المعار لأستون فيلا. لسه كلام صحافة ومفيش عرض رسمي معلن.",
+   "source": "Goal",
+   "time": "امبارح",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+  },
+  {
+   "id": "pinto-utd-rumour",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "شائعة: تياجو بينتو مدير رياضي ليونايتد؟",
+   "summary": "كوريري ديلو سبورت بتقول إن بينتو جاهز يسيب بورنموث لمانشستر يونايتد. الصحافة الإنجليزية لحد دلوقتي مقللة من الكلام ده.",
+   "source": "Goal",
+   "time": "امبارح بالليل",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "هال سيتي",
+   "away": "ليدز يونايتد",
+   "hs": 0,
+   "as": 5,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "توتنهام",
+   "away": "برايتون",
+   "hs": 1,
+   "as": 1,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "إيفرتون",
+   "away": "مانشستر سيتي",
+   "hs": 0,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "كوفنتري",
+   "away": "برينتفورد",
+   "status": "scheduled",
+   "time": "9:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "كريستال بالاس",
+   "away": "بورنموث",
+   "status": "scheduled",
+   "time": "9:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "فولهام",
+   "away": "أرسنال",
+   "status": "scheduled",
+   "time": "9:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "مانشستر يونايتد",
+   "away": "سندرلاند",
+   "status": "scheduled",
+   "time": "9:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "نيوكاسل",
+   "away": "نوتنجهام فورست",
+   "status": "scheduled",
+   "time": "9:30 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "أستون فيلا",
+   "away": "ليفربول",
+   "status": "scheduled",
+   "time": "10:15 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "إبسويتش",
+   "away": "تشيلسي",
+   "status": "scheduled",
+   "time": "10:15 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 38
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 35
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ليدز يونايتد",
+     "pts": 30
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإنجليزي",
+  "time": "10:15 م",
+  "home": "أستون فيلا",
+  "homeCode": "AVL",
+  "homeColor": "#670E36",
+  "homeNote": "28 نقطة",
+  "away": "ليفربول",
+  "awayCode": "LIV",
+  "awayColor": "#C8102E",
+  "awayNote": "30 نقطة"
+ },
+ "updatedLabel": "الأربع 9:00 ص"
+}
