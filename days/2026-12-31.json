@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-31",
+ "label": "الخميس 31 ديسمبر",
+ "short": "الخميس 31",
+ "pressers": [],
+ "news": [
+  {
+   "id": "liverpool-villa-comeback",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "ليفربول يقلب الطاولة على فيلا 5-2",
+   "summary": "فيلا كان متقدم 2-0 بأهداف توريس وماكجين، وبعد طرد مينجز ليفربول رجع وجاب خمسة عن طريق نيوني وماك أليستر وكييزا وكوماس وفيرتز.",
+   "source": "3News",
+   "time": "7:33 ص",
+   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+  },
+  {
+   "id": "arsenal-fulham-six-clear",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DB0007",
+   "title": "أرسنال يكسب فولهام ويبعد بـ6 نقط",
+   "summary": "باسي قدّم فولهام بدري، لكن هينكابي وتزوليس قلبوها 2-1، وأرسنال بقى 41 نقطة قدام سيتي بـ35.",
+   "source": "3News",
+   "time": "7:33 ص",
+   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+  },
+  {
+   "id": "chelsea-thrash-ipswich",
+   "comp": "الدوري الإنجليزي",
+   "color": "#034694",
+   "title": "تشيلسي يكتسح إبسويتش برباعية",
+   "summary": "كايسيدو جاب جون وروجرز سجل، وتشيلسي كسب 4-0 برا بيته وطلع لـ29 نقطة.",
+   "source": "3News",
+   "time": "7:33 ص",
+   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+  },
+  {
+   "id": "united-beat-sunderland",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "يونايتد يكسب سندرلاند 2-0",
+   "summary": "راشفورد سجل في الدقيقة التانية وبرونو زوّد، ويونايتد بيحاول يبعد عن منطقة الهبوط.",
+   "source": "3News",
+   "time": "7:33 ص",
+   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+  },
+  {
+   "id": "donnarumma-benched-rulli",
+   "comp": "الدوري الإنجليزي",
+   "color": "#6CABDD",
+   "title": "دوناروما على الدكة ورولي يلمع",
+   "summary": "ماريسكا قال إن رولي عمل له حيرة في اختيار الحارس بعد أداه الكويس في التعادل مع إيفرتون.",
+   "source": "ESPN",
+   "time": "5:44 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton"
+  },
+  {
+   "id": "city-january-fix",
+   "comp": "سوق الانتقالات",
+   "color": "#6CABDD",
+   "title": "سيتي محتاج تدعيم في يناير.. بس مين يجي؟",
+   "summary": "تحليل لمارك أوجدن: ماريسكا ممكن يضطر يعتمد على اللي عنده في سباق اللقب لو مفيش صفقات.",
+   "source": "ESPN",
+   "time": "1:40 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers"
+  },
+  {
+   "id": "vini-barca-story",
+   "comp": "الدوري الإسباني",
+   "color": "#FEBE10",
+   "title": "فينيسيوس لبرشلونة؟ القصة مش زي ما هي باينة",
+   "summary": "ESPN بتفحص تقرير في الصحافة الكتالونية بيقول إن فينيسيوس اتعرض على برشلونة، وبتسأل لو الكلام ده حقيقي أصلاً.",
+   "source": "ESPN",
+   "time": "5:44 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank"
+  },
+  {
+   "id": "psg-amad-diallo",
+   "comp": "سوق الانتقالات",
+   "color": "#DA291C",
+   "title": "شائعة: باريس عايز أماد ديالو",
+   "summary": "حسب ESPN، يونايتد ممكن يسيب أماد يمشي في يناير وباريس سان جيرمان زوّد اهتمامه بيه.",
+   "source": "ESPN",
+   "time": "12:16 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo"
+  },
+  {
+   "id": "chelsea-midfield-target",
+   "comp": "سوق الانتقالات",
+   "color": "#034694",
+   "title": "تشيلسي بيدوّر على بديل إنزو",
+   "summary": "بعد رحيل إنزو فرنانديز في الصيف، تشيلسي عايز لاعب وسط في يناير وESPN بتستعرض الخيارات.",
+   "source": "ESPN",
+   "time": "12:06 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window"
+  },
+  {
+   "id": "marmoush-de-zerbi",
+   "comp": "الدوري الإنجليزي",
+   "color": "#4A5670",
+   "title": "مرموش يسجل ويكسب مدح دي زيربي",
+   "summary": "بعد ما انتقده علناً، دي زيربي عجبه رد فعل مرموش اللي سجل في التعادل 1-1 مع برايتون.",
+   "source": "ESPN",
+   "time": "5:44 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi"
+  },
+  {
+   "id": "santos-diogenes-missing",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "حارس سانتوس ديوجينيس مفقود بعد حادث مركب",
+   "summary": "شرطة ريو قالت إن الحارس مفقود بعد حادث مركب قريب من ريو دي جانيرو، والبحث لسه مستمر.",
+   "source": "ESPN",
+   "time": "5:44 ص",
+   "url": "https://www.espn.com/soccer/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "فولهام",
+   "away": "أرسنال",
+   "hs": 1,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "أستون فيلا",
+   "away": "ليفربول",
+   "hs": 2,
+   "as": 5,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "إبسويتش",
+   "away": "تشيلسي",
+   "hs": 0,
+   "as": 4,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "مانشستر يونايتد",
+   "away": "سندرلاند",
+   "hs": 2,
+   "as": 0,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "نيوكاسل",
+   "away": "نوتنجهام فورست",
+   "hs": 2,
+   "as": 2,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "كوفنتري",
+   "away": "برينتفورد",
+   "hs": 1,
+   "as": 3,
+   "status": "final"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 18",
+   "home": "كريستال بالاس",
+   "away": "بورنموث",
+   "hs": 0,
+   "as": 2,
+   "status": "final"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 41
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 35
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ليفربول",
+     "pts": 33
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "updatedLabel": "الخميس 9:10 ص"
+}
