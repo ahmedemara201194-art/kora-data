@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:15:00+02:00",
- "updatedLabel": "الجمعة 12:15 م",
+ "updated": "2027-01-01T20:15:00+02:00",
+ "updatedLabel": "الجمعة 8:15 م",
  "items": [
   {
    "id": "richarlison-new-mun",
@@ -335,6 +335,48 @@
    "from": "أرسنال"
   },
   {
+   "id": "garnacho-exit-che",
+   "player": "أليخاندرو جارناتشو",
+   "position": "جناح",
+   "age": 22,
+   "from": "تشيلسي (معار لأستون فيلا)",
+   "fromColor": "#034694",
+   "to": "روما",
+   "toColor": "#8E1F2F",
+   "fee": "",
+   "status": "talks",
+   "summary": "رومانو قال إن روما اتواصل مع وكلاء جارناتشو بخصوص انتقاله، وتشيلسي مش ناوي يرجّعه تاني. اللاعب معار حالياً لأستون فيلا، وقبلها جازيتا قالت إن روما بيفكر يعرض على تشيلسي أولوية شراء مانو كونيه في الصيف كجزء من الكلام. لسه مفيش عرض رسمي ولا مبلغ معروف.",
+   "timeline": [
+    {
+     "date": "28 ديسمبر",
+     "text": "تقارير: تشيلسي بيدوّر له على نادي، ووكلاءه عرضوه على بايرن وباريس وروما"
+    },
+    {
+     "date": "29 ديسمبر",
+     "text": "جازيتا: روما بيفكر فيه مع أولوية شراء كونيه لتشيلسي"
+    },
+    {
+     "date": "1 يناير",
+     "text": "رومانو: روما اتواصل مع وكلاء جارناتشو، وتشيلسي مش ناوي يرجّعه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Goal (عن Gazzetta dello Sport)",
+     "url": "https://www.goal.com/en-in/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
+    },
+    {
+     "name": "Fabrizio Romano (عبر theScore)",
+     "url": "https://www.thescore.com/epl/news/3596899/latest-transfer-news-and-rumors-psg-ready-to-spend-big-again"
+    }
+   ],
+   "updatedLabel": "1 يناير"
+  },
+  {
    "id": "mateta-new-mun",
    "player": "جان فيليب ماتيتا",
    "position": "مهاجم",
@@ -463,6 +505,172 @@
     }
    ],
    "updatedLabel": "20 ديسمبر"
+  },
+  {
+   "id": "ngumoha-exit-liv",
+   "player": "ريو نجوموها",
+   "position": "جناح",
+   "age": 18,
+   "from": "ليفربول",
+   "fromColor": "#C8102E",
+   "to": "بايرن ميونخ",
+   "toColor": "#DC052D",
+   "fee": "",
+   "status": "rumour",
+   "summary": "بليتنبرج قال إن بايرن قدّم طلب رسمي لليفربول عشان نجوموها، وبايرن عايزه في يناير بس مستعد يستنى للصيف. قبلها سكاي ألمانيا قالت إن فيه اتفاق مبدئي مع معسكر اللاعب. ليفربول عايز يجدد له وسكاي قالت إنه مش هيقبل أي تحرك في يناير. عقده لحد يونيو 2028، والصفقة ممكن توصل 70 مليون يورو حسب بليتنبرج.",
+   "timeline": [
+    {
+     "date": "20 ديسمبر",
+     "text": "سكاي ألمانيا: بايرن اتفق مع وكلاء اللاعب على العقد ومستني موافقة ليفربول"
+    },
+    {
+     "date": "21 ديسمبر",
+     "text": "إيراولا: عايزين نحافظ عليه، وبليتنبرج: لو رفض التجديد بايرن هيتفاوض على صفقة ممكن توصل 70 مليون يورو"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: ليفربول مش هيقبل أي تحرك من بايرن في يناير"
+    },
+    {
+     "date": "1 يناير",
+     "text": "بليتنبرج: بايرن عمل تحرك رسمي، وعايزه في يناير أو الصيف"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Football Muse (نقلاً عن سكاي ألمانيا)",
+     "url": "https://www.footballmuse.com/transfers/bayern-munich-ready-to-move-for-liverpools-rio-ngumoha-if-january-deal-gets-green-light"
+    },
+    {
+     "name": "ESPN Transfer Talk",
+     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+    },
+    {
+     "name": "Sky Sports / talkSPORT (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/rio-ngumoha-bayern-munich-iraola-liverpool-keep-him-21-december.html"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    },
+    {
+     "name": "Florian Plettenberg (عبر theScore)",
+     "url": "https://www.thescore.com/epl/news/3596899/latest-transfer-news-and-rumors-psg-ready-to-spend-big-again"
+    }
+   ],
+   "updatedLabel": "1 يناير"
+  },
+  {
+   "id": "pavlidis-new-bar",
+   "player": "فانجيليس بافليديس",
+   "position": "مهاجم",
+   "age": 28,
+   "from": "بنفيكا",
+   "fromColor": "#E30613",
+   "to": "برشلونة / مانشستر يونايتد / توتنهام",
+   "toColor": "#A50044",
+   "fee": "",
+   "status": "rumour",
+   "summary": "ذا صن قالت إن برشلونة ومانشستر يونايتد وتوتنهام مهتمين بمهاجم بنفيكا اليوناني. اللاعب عايز يكمل الموسم في البرتغال، فالأندية غالباً هتستنى للصيف. مفيش عرض ولا مبلغ معروف.",
+   "timeline": [
+    {
+     "date": "1 يناير",
+     "text": "ذا صن: برشلونة ويونايتد وتوتنهام مهتمين، واللاعب عايز يكمل الموسم مع بنفيكا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Sun (عبر theScore)",
+     "url": "https://www.thescore.com/epl/news/3596899/latest-transfer-news-and-rumors-psg-ready-to-spend-big-again"
+    }
+   ],
+   "updatedLabel": "1 يناير"
+  },
+  {
+   "id": "lewisskelly-exit-ars",
+   "player": "مايلز لويس-سكيلي",
+   "position": "ظهير / وسط",
+   "age": 20,
+   "from": "أرسنال",
+   "fromColor": "#EF0107",
+   "to": "تشيلسي / يونايتد / ليفربول / سيتي",
+   "toColor": "#034694",
+   "fee": "",
+   "status": "rumour",
+   "summary": "TEAMtalk قال إن لويس-سكيلي متضايق من قلة دقايق اللعب مع أرسنال، وإن تشيلسي ويونايتد وليفربول وسيتي بيتابعوا موقفه. مفيش مفاوضات أو عرض مؤكد، وأرسنال ماتكلمش عن بيعه.",
+   "timeline": [
+    {
+     "date": "1 يناير",
+     "text": "TEAMtalk: متضايق من قلة اللعب، و4 أندية كبيرة بتتابعه"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TEAMtalk (عبر theScore)",
+     "url": "https://www.thescore.com/epl/news/3596899/latest-transfer-news-and-rumors-psg-ready-to-spend-big-again"
+    }
+   ],
+   "updatedLabel": "1 يناير"
+  },
+  {
+   "id": "tomori-new-mun",
+   "player": "فيكايو توموري",
+   "position": "قلب دفاع",
+   "age": 29,
+   "from": "ميلان",
+   "fromColor": "#FB090B",
+   "to": "مانشستر يونايتد",
+   "toColor": "#DA291C",
+   "fee": "",
+   "status": "rumour",
+   "summary": "رومانو قال إن توموري اتعرض على مانشستر يونايتد، بس هو مش شايف إن يونايتد بيتحرك أو بيضغط في مفاوضات. عقده مع ميلان بيخلص يونيو 2027 ومن أول يناير يقدر يتفاوض على عقد مبدئي مع أندية برا إيطاليا. talkSPORT قالت إن يونايتد مهتم، وميلان عايز يجدد له.",
+   "timeline": [
+    {
+     "date": "30 ديسمبر",
+     "text": "رومانو: توموري اتعرض على يونايتد، والنادي لسه ماقررش"
+    },
+    {
+     "date": "31 ديسمبر",
+     "text": "رومانو: يونايتد مش بيضغط للتعاقد معاه، وtalkSPORT: النادي مهتم وميلان عايز يجدد"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
+    },
+    {
+     "name": "Fabrizio Romano / talkSPORT (عبر Football365)",
+     "url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star"
+    }
+   ],
+   "updatedLabel": "31 ديسمبر"
+  },
+  {
+   "id": "bellingham-renewal-rma",
+   "player": "جود بيلينجهام",
+   "position": "وسط",
+   "age": 23,
+   "from": "ريال مدريد",
+   "fromColor": "#FEBE10",
+   "to": "ريال مدريد (تجديد)",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "rumour",
+   "summary": "صحيفة AS قالت إن بيلينجهام هيمضي تمديد لعقده مع ريال مدريد لحد 2032. مفيش تفاصيل عن الراتب، والنادي لسه ماعلقش. الخبر من مصدر واحد لحد دلوقتي.",
+   "timeline": [
+    {
+     "date": "31 ديسمبر",
+     "text": "AS: بيلينجهام هيجدد لحد 2032"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AS (عبر theScore)",
+     "url": "https://www.thescore.com/epl/news/3596899/latest-transfer-news-and-rumors-psg-ready-to-spend-big-again"
+    }
+   ],
+   "updatedLabel": "31 ديسمبر"
   },
   {
    "id": "balde-exit-bar",
@@ -859,74 +1067,6 @@
    "updatedLabel": "30 ديسمبر"
   },
   {
-   "id": "garnacho-exit-che",
-   "player": "أليخاندرو جارناتشو",
-   "position": "جناح",
-   "age": 22,
-   "from": "تشيلسي (معار لأستون فيلا)",
-   "fromColor": "#034694",
-   "to": "روما",
-   "toColor": "#8E1F2F",
-   "fee": "",
-   "status": "rumour",
-   "summary": "جازيتا قالت إن روما بيفكر في جارناتشو المعار حالياً لأستون فيلا، والفكرة المطروحة إن تشيلسي ياخد أولوية شراء مانو كونيه في الصيف. تشيلسي مش هيرجّعه من الإعارة غير لو فيه نقلة جاهزة. قبلها اتقال إن وكلاءه عرضوه على بايرن وباريس وروما. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "28 ديسمبر",
-     "text": "تقارير: تشيلسي بيدوّر له على نادي، ووكلاءه عرضوه على بايرن وباريس وروما"
-    },
-    {
-     "date": "29 ديسمبر",
-     "text": "جازيتا: روما بيفكر فيه مع أولوية شراء كونيه لتشيلسي"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Goal (عن Gazzetta dello Sport)",
-     "url": "https://www.goal.com/en-in/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
-    }
-   ],
-   "updatedLabel": "30 ديسمبر"
-  },
-  {
-   "id": "tomori-new-mun",
-   "player": "فيكايو توموري",
-   "position": "قلب دفاع",
-   "age": 29,
-   "from": "ميلان",
-   "fromColor": "#FB090B",
-   "to": "مانشستر يونايتد",
-   "toColor": "#DA291C",
-   "fee": "",
-   "status": "rumour",
-   "summary": "رومانو قال إن توموري اتعرض على مانشستر يونايتد، بس هو مش شايف إن يونايتد بيتحرك أو بيضغط في مفاوضات. عقده مع ميلان بيخلص يونيو 2027 ومن أول يناير يقدر يتفاوض على عقد مبدئي مع أندية برا إيطاليا. talkSPORT قالت إن يونايتد مهتم، وميلان عايز يجدد له.",
-   "timeline": [
-    {
-     "date": "30 ديسمبر",
-     "text": "رومانو: توموري اتعرض على يونايتد، والنادي لسه ماقررش"
-    },
-    {
-     "date": "31 ديسمبر",
-     "text": "رومانو: يونايتد مش بيضغط للتعاقد معاه، وtalkSPORT: النادي مهتم وميلان عايز يجدد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/transfer-rumours-30-december-arsenal-chelsea-man-utd-jean-philippe-mateta-fabian-rieder-alejandro-garnacho"
-    },
-    {
-     "name": "Fabrizio Romano / talkSPORT (عبر Football365)",
-     "url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star"
-    }
-   ],
-   "updatedLabel": "31 ديسمبر"
-  },
-  {
    "id": "aitnouri-exit-mci",
    "player": "ريان آيت نوري",
    "position": "ظهير أيسر",
@@ -1163,52 +1303,6 @@
    "updatedLabel": "24 ديسمبر"
   },
   {
-   "id": "ngumoha-exit-liv",
-   "player": "ريو نجوموها",
-   "position": "جناح",
-   "age": 18,
-   "from": "ليفربول",
-   "fromColor": "#C8102E",
-   "to": "بايرن ميونخ",
-   "toColor": "#DC052D",
-   "fee": "",
-   "status": "rumour",
-   "summary": "بايرن عنده اتفاق مبدئي مع معسكر نجوموها حسب سكاي ألمانيا، وtalkSPORT بتقول إنه واثق يضمه في يناير أو الصيف. إيراولا مدرب ليفربول رد إن النادي عايز يحافظ عليه، والتجديد شغال بس لسه من غير اتفاق. عقده لحد يونيو 2028. لو رفض التجديد، بايرن هيفتح كلام مع ليفربول على صفقة ممكن توصل 70 مليون يورو حسب بليتنبرج.",
-   "timeline": [
-    {
-     "date": "20 ديسمبر",
-     "text": "سكاي ألمانيا: بايرن اتفق مع وكلاء اللاعب على العقد ومستني موافقة ليفربول"
-    },
-    {
-     "date": "21 ديسمبر",
-     "text": "إيراولا: عايزين نحافظ عليه، وبليتنبرج: لو رفض التجديد بايرن هيتفاوض على صفقة ممكن توصل 70 مليون يورو"
-    },
-    {
-     "date": "23 ديسمبر",
-     "text": "سكاي: ليفربول مش هيقبل أي تحرك من بايرن في يناير"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Football Muse (نقلاً عن سكاي ألمانيا)",
-     "url": "https://www.footballmuse.com/transfers/bayern-munich-ready-to-move-for-liverpools-rio-ngumoha-if-january-deal-gets-green-light"
-    },
-    {
-     "name": "ESPN Transfer Talk",
-     "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
-    },
-    {
-     "name": "Sky Sports / talkSPORT (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/rio-ngumoha-bayern-munich-iraola-liverpool-keep-him-21-december.html"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-    }
-   ],
-   "updatedLabel": "23 ديسمبر"
-  },
-  {
    "id": "nusa-new-ars",
    "player": "أنطونيو نوسا",
    "position": "جناح",
@@ -1375,84 +1469,6 @@
     }
    ],
    "updatedLabel": "23 ديسمبر"
-  },
-  {
-   "id": "pochettino-exit-mun",
-   "player": "ماوريسيو بوكيتينو",
-   "position": "مدرب",
-   "age": 54,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "مستقبله غامض (إيدي هاو مطروح)",
-   "toColor": "#241F20",
-   "fee": "",
-   "status": "rumour",
-   "summary": "إل باييس الإسبانية قالت إن مستشاري إينيوس بيضغطوا على راتكليف عشان يقيل بوكيتينو ويجيب إيدي هاو، خوفاً من شبح الهبوط. بوكيتينو كسب ماتش واحد بس من 8 في كل البطولات من ساعة ما خلف كاريك. في المقابل الصحفي كريستيان فاكيرو نفى وجود أي كلام عن إقالة، وقال إن الإدارة مش مبسوطة بالبداية بس لسه واثقة في مشروعه.",
-   "timeline": [
-    {
-     "date": "22 ديسمبر",
-     "text": "إل باييس: مستشارين إينيوس عايزين إقالة بوكيتينو وتعيين هاو، وفاكيرو بينفي"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Football365",
-     "url": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen"
-    }
-   ],
-   "updatedLabel": "22 ديسمبر"
-  },
-  {
-   "id": "froholdt-new-ars",
-   "player": "فيكتور فروهولدت",
-   "position": "وسط",
-   "age": 20,
-   "from": "بورتو",
-   "fromColor": "#00428C",
-   "to": "أرسنال",
-   "toColor": "#EF0107",
-   "fee": "",
-   "status": "rumour",
-   "summary": "حسب جريدة كوريو دا مانيا البرتغالية (عبر ESPN)، أرسنال بيفكر يقدم عرض للاعب الوسط الدنماركي، يا في يناير يا آخر الموسم. بورتو رفع الشرط الجزائي من 85 لـ100 مليون يورو، وعقده لحد 2031، والنادي مش ناوي يبيعه في يناير غير لو حد دفع الشرط. لسه مفيش عرض رسمي.",
-   "timeline": [
-    {
-     "date": "22 ديسمبر",
-     "text": "كوريو دا مانيا: أرسنال بيدرس عرض، وبورتو رفع الشرط الجزائي لـ100 مليون يورو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN Transfer Talk (عن Correio da Manhã)",
-     "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
-    }
-   ],
-   "updatedLabel": "22 ديسمبر"
-  },
-  {
-   "id": "rodrygo-renewal-rma",
-   "player": "رودريجو",
-   "position": "جناح",
-   "age": 25,
-   "fromColor": "#FEBE10",
-   "to": "ريال مدريد (تجديد)",
-   "toColor": "#FEBE10",
-   "fee": "",
-   "status": "rumour",
-   "summary": "كادينا سير (أنطون ميانا) بتقول إن ريال مدريد بيجهز عرض تجديد لرودريجو، اللي قرّب يرجع من إصابة طويلة. عقده الحالي لحد صيف 2028. لسه مفيش تفاصيل عن المدة أو الراتب، ومفيش اتفاق.",
-   "timeline": [
-    {
-     "date": "21 ديسمبر",
-     "text": "كادينا سير: ريال مدريد بيجهز عرض تجديد لرودريجو"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Cadena SER (عبر Madrid Universal / Yahoo Sports)",
-     "url": "https://sports.yahoo.com/soccer/articles/real-madrid-preparing-renewal-offer-153100335.html"
-    }
-   ],
-   "updatedLabel": "21 ديسمبر",
-   "from": "ريال مدريد"
   }
  ]
 }
