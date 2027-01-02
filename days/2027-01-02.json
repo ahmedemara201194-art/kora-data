@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-02",
+ "label": "السبت 2 يناير",
+ "short": "السبت 2",
+ "pressers": [],
+ "news": [
+  {
+   "id": "yamal-fit-derby",
+   "comp": "الدوري الإسباني",
+   "color": "#A50044",
+   "title": "فليك: لامين يامال جاهز لديربي إسبانيول",
+   "summary": "هانزي فليك أكد إن لامين يامال جاهز يبدأ ديربي كتالونيا قدام إسبانيول النهارده. برشلونة داخل الماتش متصدر الليجا بـ51 نقطة.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby"
+  },
+  {
+   "id": "jj-gabriel-real-madrid",
+   "comp": "سوق الانتقالات",
+   "color": "#FEBE10",
+   "title": "الموهبة جي جي جابرييل في ريال مدريد",
+   "summary": "الولد اللي عنده 16 سنة ساب مانشستر يونايتد وانضم لريال مدريد بعد ما أصرّ على الرحيل. ESPN بتشرح ليه النادي الملكي كان عايزه بالشكل ده.",
+   "source": "ESPN",
+   "time": "5:39 م",
+   "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel"
+  },
+  {
+   "id": "liverpool-nguessan",
+   "comp": "سوق الانتقالات",
+   "color": "#C8102E",
+   "title": "ليفربول يخلّص أول صفقة في يناير",
+   "summary": "ليفربول ضم جناح سانت إتيان ديليان نجيسان بـ5 مليون يورو، واللاعب هيكمل الموسم معار في بريست. دي أول صفقة في الدوري الإنجليزي في ميركاتو يناير.",
+   "source": "FootballTransfers",
+   "time": "امبارح",
+   "url": "https://www.livescore.com/en/news/football/premier-league/premier-league-january-transfers-2027-all-the-done-deals-footballtransfers/"
+  },
+  {
+   "id": "chiesa-could-leave",
+   "comp": "الدوري الإنجليزي",
+   "color": "#C8102E",
+   "title": "إيراولا: كييزا ممكن يمشي رغم هدفه",
+   "summary": "مدرب ليفربول قال إن فيديريكو كييزا لسه ممكن يرحل في يناير، رغم إنه عمل الفرق قدام أستون فيلا. ليفربول بيقابل كوفنتري النهارده 5 م.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave"
+  },
+  {
+   "id": "pochettino-united-criticism",
+   "comp": "الدوري الإنجليزي",
+   "color": "#DA291C",
+   "title": "بوكيتينو: لازم يونايتد يتقبّل نقد نجومه القدام",
+   "summary": "بوكيتينو طالب لاعيبة مانشستر يونايتد يتقبلوا كلام أساطير النادي. يونايتد في المركز 15 وبيزور برايتون النهارده 2:30 م.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+  },
+  {
+   "id": "pavlidis-rumor",
+   "comp": "سوق الانتقالات",
+   "color": "#4A5670",
+   "title": "شائعة: برشلونة ويونايتد عينهم على بافليديس",
+   "summary": "حسب تقارير جمعتها ESPN، برشلونة ومانشستر يونايتد بيراقبوا مهاجم بنفيكا فانجيليس بافليديس. ويونايتد كمان متابع موقف لويس-سكيلي في أرسنال.",
+   "source": "ESPN",
+   "time": "6:16 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis"
+  },
+  {
+   "id": "ronaldo-nassr-hilal",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "النصر يخسر قمة الهلال ورونالدو يخرج",
+   "summary": "النصر خسر 1-0 قدام الهلال منافسه على لقب الدوري السعودي، ورونالدو خرج تبديل في آخر الماتش. خسارة بتعقّد حسابات اللقب.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal"
+  },
+  {
+   "id": "arthur-sales-rip",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "وفاة آرثر ساليس مهاجم صن داونز",
+   "summary": "ماميلودي صن داونز أعلن وفاة مهاجمه البرازيلي آرثر ساليس عن 24 سنة، بعد 13 يوم من إصابة في الراس في التمرين. ربنا يصبّر أهله وزمايله.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+  },
+  {
+   "id": "alexis-sanchez-montreal",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "أليكسيس سانشيز يفسخ عقده مع مونتريال",
+   "summary": "مونتريال وأليكسيس سانشيز اتفقوا على إنهاء العقد، وتقارير بتقول إنه رايح لجامعة تشيلي. النجم التشيلي ممكن يرجع بلده.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile"
+  },
+  {
+   "id": "wrexham-parkinson-1000",
+   "comp": "باقي العالم",
+   "color": "#4A5670",
+   "title": "ريكسهام يخسر في الماتش الألف لباركينسون",
+   "summary": "بولتون كسب ريكسهام 2-1 وبوّظ احتفال فيل باركينسون بماتشه رقم 1000 كمدرب. والمفارقة إن بولتون من الأندية اللي دربها قبل كده.",
+   "source": "ESPN",
+   "time": "9:53 م",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401880564"
+  }
+ ],
+ "results": [
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "برايتون",
+   "away": "مانشستر يونايتد",
+   "status": "scheduled",
+   "time": "2:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 18",
+   "home": "رايو فاليكانو",
+   "away": "أتلتيكو مدريد",
+   "status": "scheduled",
+   "time": "3:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "أرسنال",
+   "away": "إيبسويتش",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "برينتفورد",
+   "away": "كريستال بالاس",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "ليفربول",
+   "away": "كوفنتري سيتي",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "نوتنغهام فورست",
+   "away": "فولهام",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "سندرلاند",
+   "away": "هال سيتي",
+   "status": "scheduled",
+   "time": "5:00 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 18",
+   "home": "ليفانتي",
+   "away": "فالنسيا",
+   "status": "scheduled",
+   "time": "5:15 م"
+  },
+  {
+   "comp": "الدوري الإنجليزي · الجولة 19",
+   "home": "بورنموث",
+   "away": "أستون فيلا",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 18",
+   "home": "ريال سوسيداد",
+   "away": "أوساسونا",
+   "status": "scheduled",
+   "time": "7:30 م"
+  },
+  {
+   "comp": "الدوري الإسباني · الجولة 18",
+   "home": "إسبانيول",
+   "away": "برشلونة",
+   "status": "scheduled",
+   "time": "10:00 م"
+  }
+ ],
+ "standings": [
+  {
+   "comp": "قمة الدوري الإنجليزي",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "أرسنال",
+     "pts": 41
+    },
+    {
+     "pos": 2,
+     "team": "مانشستر سيتي",
+     "pts": 35
+    },
+    {
+     "pos": 3,
+     "team": "برايتون",
+     "pts": 34
+    },
+    {
+     "pos": 4,
+     "team": "ليدز يونايتد",
+     "pts": 33
+    }
+   ]
+  },
+  {
+   "comp": "قمة الدوري الإسباني",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "برشلونة",
+     "pts": 51
+    },
+    {
+     "pos": 2,
+     "team": "ريال مدريد",
+     "pts": 43
+    },
+    {
+     "pos": 3,
+     "team": "أتلتيكو مدريد",
+     "pts": 38
+    },
+    {
+     "pos": 4,
+     "team": "ريال بيتيس",
+     "pts": 31
+    }
+   ]
+  }
+ ],
+ "headline_match": {
+  "label": "قمة الليلة · الدوري الإسباني",
+  "time": "10:00 م",
+  "home": "إسبانيول",
+  "homeCode": "ESP",
+  "homeColor": "#1E5EB4",
+  "homeNote": "المركز 10 · 21 نقطة",
+  "away": "برشلونة",
+  "awayCode": "BAR",
+  "awayColor": "#A50044",
+  "awayNote": "المركز 1 · 51 نقطة"
+ },
+ "updatedLabel": "السبت 9:20 ص"
+}
