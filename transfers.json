@@ -1,7 +1,145 @@
 {
- "updated": "2027-01-01T20:15:00+02:00",
- "updatedLabel": "الجمعة 8:15 م",
+ "updated": "2027-01-02T12:15:00+02:00",
+ "updatedLabel": "السبت 12:15 م",
  "items": [
+  {
+   "id": "gabriel-new-rma",
+   "player": "جي جي جابرييل",
+   "position": "مهاجم",
+   "age": 16,
+   "from": "مانشستر يونايتد",
+   "fromColor": "#DA291C",
+   "to": "ريال مدريد",
+   "toColor": "#FEBE10",
+   "fee": "",
+   "status": "official",
+   "summary": "ريال مدريد أعلن رسمياً يوم 31 ديسمبر ضم جي جي جابرييل لأكاديمية النادي بعد اتفاق مع مانشستر يونايتد، ويونايتد أكد الرحيل بشرط التسجيل والموافقة الدولية. حسب AFP العقد لحد 2029 ومتوقع يلعب مع الفريق الرديف. المبلغ مش معلن رسمياً: AS قالت حوالي مليون يورو، وتقارير إسبانية نقلتها AFP قالت 360 ألف يورو تعويض تدريب، ويونايتد هياخد كمان نسبة من أي بيع جاي حسب ESPN.",
+   "timeline": [
+    {
+     "date": "سبتمبر",
+     "text": "جابرييل طلب فسخ تسجيله مع يونايتد والنادي رفض"
+    },
+    {
+     "date": "17 أكتوبر",
+     "text": "Sport: مدريد وبرشلونة الأقرب، ومدريد عرضه أعلى"
+    },
+    {
+     "date": "6 نوفمبر",
+     "text": "رومانو: الاتفاق الشفهي قرب، وأورنستين: التوقيع متوقع في يناير"
+    },
+    {
+     "date": "18 نوفمبر",
+     "text": "جابرييل أعلن رحيله عن يونايتد، ورومانو: here we go قريب"
+    },
+    {
+     "date": "19 نوفمبر",
+     "text": "تقارير إسبانية: عقد 3 سنين ويبدأ مع الشباب لحد يناير، والإعلان الرسمي لسه"
+    },
+    {
+     "date": "1 ديسمبر",
+     "text": "تقارير: مدريد فتح مفاوضات رسمية مع يونايتد وعايز يقفل الصفقة الأسبوع ده"
+    },
+    {
+     "date": "3 ديسمبر",
+     "text": "جول: الشروط متفق عليها بالكامل وعقد 3 سنين، وفاضل موافقة فيفا عشان سنه"
+    },
+    {
+     "date": "18 ديسمبر",
+     "text": "ذا أثلتيك: مدريد وافق يدفع ليونايتد مبلغ أعلى (بالملايين حسب التقارير) مع نسبة من أي بيع جاي، والتوتر بين الناديين هدي"
+    },
+    {
+     "date": "19 ديسمبر",
+     "text": "دان خان (سكاي): المفاوضات ماشية، ويونايتد هياخد أكتر من تعويض فيفا مع نسبة من البيع الجاي، والديلي ميل: التأكيد ممكن الأسبوع الجاي"
+    },
+    {
+     "date": "23 ديسمبر",
+     "text": "سكاي: المفاوضات مع ريال مدريد ماشية كويس بعد ما أعلن رحيله عن يونايتد"
+    },
+    {
+     "date": "25 ديسمبر",
+     "text": "جول نقلاً عن سكاي: مدريد وافق على شرطين يونايتد (مبلغ أعلى من تعويض فيفا + نسبة من البيع الجاي)، والصفقة لسه مخلصتش"
+    },
+    {
+     "date": "26 ديسمبر",
+     "text": "رومانو: الاتفاق مع اللاعب خلص، وفاضل بس الاتفاق على مبلغ التعويض قبل الـhere we go"
+    },
+    {
+     "date": "31 ديسمبر",
+     "text": "AS (عبر سبورتس إلستريتد): مدريد هيدفع حوالي مليون يورو ليونايتد والصفقة في المراحل الأخيرة"
+    },
+    {
+     "date": "31 ديسمبر",
+     "text": "رومانو: here we go، العقد اتمضى ولاعب مدريد من أول يناير. داوسون (ESPN): مبلغ كبير + نسبة بيع ليونايتد"
+    },
+    {
+     "date": "31 ديسمبر",
+     "text": "ريال مدريد ويونايتد أعلنوا الصفقة رسمياً، والعقد لحد 2029 حسب AFP"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AFP (عبر theScore)",
+     "url": "https://www.thescore.com/esp_fed/news/3697390/real-madrid-sign-teen-prodigy-jj-gabriel-from-man-united"
+    },
+    {
+     "name": "Sky Sports (عبر CNN Indonesia)",
+     "url": "https://www.cnnindonesia.com/olahraga/20270101055347-142-1445102/bursa-transfer-januari-2027-dibuka-hari-ini-siapa-datang-dan-pergi"
+    },
+    {
+     "name": "Fabrizio Romano / Rob Dawson ESPN (عبر Football365)",
+     "url": "https://www.football365.com/news/man-utd-romano-reveals-here-we-go-first-2027-transfer-real-madrid-deal-signed"
+    },
+    {
+     "name": "Fabrizio Romano / David Ornstein (عبر Football365)",
+     "url": "https://www.football365.com/news/man-utd-transfer-news-january-here-we-go-coming-jj-gabriel-fabrizio-romano"
+    },
+    {
+     "name": "Sport (عبر Football365)",
+     "url": "https://www.football365.com/news/jj-gabriel-real-madrid-decide-accepting-terms-sign-man-utd-prodigy-announcement-imminent"
+    },
+    {
+     "name": "Fabrizio Romano (عبر FootballTransfers)",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
+    },
+    {
+     "name": "Mundo Deportivo / Sport (عبر GOAL)",
+     "url": "https://www.goal.com/en/news/jj-gabriel-makes-a-new-move-before-finalising-his-real-madrid-signing/blt0c2a77ff123221a9"
+    },
+    {
+     "name": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-chelsea-man-utd-transfer-news-vinicius-jr-nico-paz-igor-matanovic-antonio-nusa-jason-wilcox-footballtransfers-recap"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.livescore.com/en/news/football/laliga/real-madrid-await-fifa-green-light-to-seal-transfer-of-ex-man-utd-wonderkid-jj-gabriel-goal/"
+    },
+    {
+     "name": "Sky Sports / Daily Mail (عبر The False 9)",
+     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
+    },
+    {
+     "name": "The Athletic (عبر Sports Illustrated)",
+     "url": "https://www.si.com/soccer/real-madrid-pay-man-utd-higher-fee-jj-gabriel"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+    },
+    {
+     "name": "Fabrizio Romano (عبر TEAMtalk)",
+     "url": "https://www.teamtalk.com/news/jj-gabriel-manchester-united-real-madrid-january-2027-transfer"
+    },
+    {
+     "name": "Sky Sports (عبر GOAL)",
+     "url": "https://www.goal.com/en/news/two-conditions-drive-up-real-madrid-s-bill-for-jj-gabriel/blt27553540d0882ff2"
+    },
+    {
+     "name": "AS (عبر Sports Illustrated)",
+     "url": "https://www.si.com/soccer/jj-gabriel-real-madrid-transfer-man-utd-unexpected-fee"
+    }
+   ],
+   "updatedLabel": "1 يناير"
+  },
   {
    "id": "richarlison-new-mun",
    "player": "ريتشارليسون",
@@ -173,132 +311,6 @@
    ],
    "updatedLabel": "23 ديسمبر",
    "from": "أرسنال"
-  },
-  {
-   "id": "gabriel-new-rma",
-   "player": "جي جي جابرييل",
-   "position": "مهاجم",
-   "age": 16,
-   "from": "مانشستر يونايتد",
-   "fromColor": "#DA291C",
-   "to": "ريال مدريد",
-   "toColor": "#FEBE10",
-   "fee": "حوالي مليون يورو (حسب AS)",
-   "status": "advanced",
-   "summary": "رومانو قال يوم 31 ديسمبر \"here we go\": جابرييل مضى عقده مع ريال مدريد وبقى لاعب في النادي من أول يناير، والاتفاق على التعويض مع يونايتد خلص من غير أي إجراءات قانونية. روب داوسون (ESPN) قال إن يونايتد هياخد مبلغ كبير بالنسبة للظروف + نسبة من أي بيع جاي، وAS قدّرت المبلغ بحوالي مليون يورو. مدة العقد مش معلنة (القواعد بتسمح بـ3 سنين كحد أقصى لسنه)، ولسه مفيش إعلان رسمي من مدريد.",
-   "timeline": [
-    {
-     "date": "سبتمبر",
-     "text": "جابرييل طلب فسخ تسجيله مع يونايتد والنادي رفض"
-    },
-    {
-     "date": "17 أكتوبر",
-     "text": "Sport: مدريد وبرشلونة الأقرب، ومدريد عرضه أعلى"
-    },
-    {
-     "date": "6 نوفمبر",
-     "text": "رومانو: الاتفاق الشفهي قرب، وأورنستين: التوقيع متوقع في يناير"
-    },
-    {
-     "date": "18 نوفمبر",
-     "text": "جابرييل أعلن رحيله عن يونايتد، ورومانو: here we go قريب"
-    },
-    {
-     "date": "19 نوفمبر",
-     "text": "تقارير إسبانية: عقد 3 سنين ويبدأ مع الشباب لحد يناير، والإعلان الرسمي لسه"
-    },
-    {
-     "date": "1 ديسمبر",
-     "text": "تقارير: مدريد فتح مفاوضات رسمية مع يونايتد وعايز يقفل الصفقة الأسبوع ده"
-    },
-    {
-     "date": "3 ديسمبر",
-     "text": "جول: الشروط متفق عليها بالكامل وعقد 3 سنين، وفاضل موافقة فيفا عشان سنه"
-    },
-    {
-     "date": "18 ديسمبر",
-     "text": "ذا أثلتيك: مدريد وافق يدفع ليونايتد مبلغ أعلى (بالملايين حسب التقارير) مع نسبة من أي بيع جاي، والتوتر بين الناديين هدي"
-    },
-    {
-     "date": "19 ديسمبر",
-     "text": "دان خان (سكاي): المفاوضات ماشية، ويونايتد هياخد أكتر من تعويض فيفا مع نسبة من البيع الجاي، والديلي ميل: التأكيد ممكن الأسبوع الجاي"
-    },
-    {
-     "date": "23 ديسمبر",
-     "text": "سكاي: المفاوضات مع ريال مدريد ماشية كويس بعد ما أعلن رحيله عن يونايتد"
-    },
-    {
-     "date": "25 ديسمبر",
-     "text": "جول نقلاً عن سكاي: مدريد وافق على شرطين يونايتد (مبلغ أعلى من تعويض فيفا + نسبة من البيع الجاي)، والصفقة لسه مخلصتش"
-    },
-    {
-     "date": "26 ديسمبر",
-     "text": "رومانو: الاتفاق مع اللاعب خلص، وفاضل بس الاتفاق على مبلغ التعويض قبل الـhere we go"
-    },
-    {
-     "date": "31 ديسمبر",
-     "text": "AS (عبر سبورتس إلستريتد): مدريد هيدفع حوالي مليون يورو ليونايتد والصفقة في المراحل الأخيرة"
-    },
-    {
-     "date": "31 ديسمبر",
-     "text": "رومانو: here we go، العقد اتمضى ولاعب مدريد من أول يناير. داوسون (ESPN): مبلغ كبير + نسبة بيع ليونايتد"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fabrizio Romano / Rob Dawson ESPN (عبر Football365)",
-     "url": "https://www.football365.com/news/man-utd-romano-reveals-here-we-go-first-2027-transfer-real-madrid-deal-signed"
-    },
-    {
-     "name": "Fabrizio Romano / David Ornstein (عبر Football365)",
-     "url": "https://www.football365.com/news/man-utd-transfer-news-january-here-we-go-coming-jj-gabriel-fabrizio-romano"
-    },
-    {
-     "name": "Sport (عبر Football365)",
-     "url": "https://www.football365.com/news/jj-gabriel-real-madrid-decide-accepting-terms-sign-man-utd-prodigy-announcement-imminent"
-    },
-    {
-     "name": "Fabrizio Romano (عبر FootballTransfers)",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-jj-gabriel-official-balde-exit-arsenal-contract-updates"
-    },
-    {
-     "name": "Mundo Deportivo / Sport (عبر GOAL)",
-     "url": "https://www.goal.com/en/news/jj-gabriel-makes-a-new-move-before-finalising-his-real-madrid-signing/blt0c2a77ff123221a9"
-    },
-    {
-     "name": "FootballTransfers",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/arsenal-chelsea-man-utd-transfer-news-vinicius-jr-nico-paz-igor-matanovic-antonio-nusa-jason-wilcox-footballtransfers-recap"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.livescore.com/en/news/football/laliga/real-madrid-await-fifa-green-light-to-seal-transfer-of-ex-man-utd-wonderkid-jj-gabriel-goal/"
-    },
-    {
-     "name": "Sky Sports / Daily Mail (عبر The False 9)",
-     "url": "https://thefalse9.com/2026/12/transfer-news-today-19-december-2026.html"
-    },
-    {
-     "name": "The Athletic (عبر Sports Illustrated)",
-     "url": "https://www.si.com/soccer/real-madrid-pay-man-utd-higher-fee-jj-gabriel"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-    },
-    {
-     "name": "Fabrizio Romano (عبر TEAMtalk)",
-     "url": "https://www.teamtalk.com/news/jj-gabriel-manchester-united-real-madrid-january-2027-transfer"
-    },
-    {
-     "name": "Sky Sports (عبر GOAL)",
-     "url": "https://www.goal.com/en/news/two-conditions-drive-up-real-madrid-s-bill-for-jj-gabriel/blt27553540d0882ff2"
-    },
-    {
-     "name": "AS (عبر Sports Illustrated)",
-     "url": "https://www.si.com/soccer/jj-gabriel-real-madrid-transfer-man-utd-unexpected-fee"
-    }
-   ],
-   "updatedLabel": "31 ديسمبر"
   },
   {
    "id": "raya-renewal-ars",
